@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T20:50:00.962111+00:00",
+  "gerado_em": "2026-12-01T10:23:31.494616+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -134,6 +134,16 @@
       "resumo": "Exibição do filme Uma em Mil, de Tiago e Jonatas Rubert, será nesta quarta-feira"
     },
     {
+      "id": "386381eae165",
+      "titulo": "Gravado em Guaíba, filme &#34;Talismã&#34; terá sessão especial e gratuita na cidade nesta terça-feira",
+      "url": "https://www.reporterguaibense.com.br/noticia/gravado-em-guaiba-filme-talisma-tera-sessao-especial-e-gratuita-na-cidade-nesta-terca-feira",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Longametragem está na programação do 24º Festival Nacional de Cinema Estudantil de Guaíba"
+    },
+    {
       "id": "572917b56d15",
       "titulo": "Câmara de Guaíba reúne especialistas e autoridades no Fórum Municipal da Esporotricose",
       "url": "https://www.reporterguaibense.com.br/noticia/camara-de-guaiba-reune-especialistas-e-autoridades-no-forum-municipal-da-esporotricose",
@@ -142,6 +152,46 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
+    },
+    {
+      "id": "ad9029c550d2",
+      "titulo": "Há mais de 270 anos, 60 casais vindos dos Açores desembarcaram à beira do Guaíba e deram origem à capital gaúcha que tem a rua chamada de a mais bonita do mundo",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQOXBmNURMc2hWcUppQm1Ydm5fdEU3UTdCbVg1Y3FkWDFFckFfdUtfcmVYT0pnRlpndndjQnRSZXZyQ3R5QVpaTGFpM2pqckxtMG5MMG5CcHhkUU1sYzdOS29TQkZJb3NuLXFTay0wZkE0NHlOd20yRG5YN2tyRzdBUWczc3M1M1V4Zm82MElIOXJNSU9JWmJlVGQ4NXBPU1M4VnVGenhCT24za3dZWmc0OHJyd1ZaRG02eW5sanRDUDA4NnVJR2d6YTQxbTFjRm95cjlrS3RPTlVjd3Rmb1hnVzdXdUU1VTdsUURZaUc2Y2tIaDJCZlctaGFvcmNMSzZZZGZxTFhpa2tqY1o1MG5GbWl3YTVBdDNvYnVRbWhDTWJTRVlMMjVaeUpCUThyNUZOc1Z3WXlMUmp0UQ?oc=5",
+      "fonte": "Canal Rural",
+      "publicado_em": "2026-12-01T07:07:00+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Há mais de 270 anos, 60 casais vindos dos Açores desembarcaram à beira do Guaíba e deram origem à capital gaúcha que tem a rua chamada de a mais bonita do mundo Canal Rural"
+    },
+    {
+      "id": "9cdb44ec7b91",
+      "titulo": "Gravado em Guaíba, filme \"Talismã\" terá sessão especial e gratuita na cidade nesta terça-feira",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDg4enVBeEhrWW5acTY5Q1hRaFl2SkZmci11THFiaGZXa0lQLXZKd2owRTVBNXJaSld6dU5MdkphUTZjM19vZ1VNbnJjVG9ZdnliSWpvNlVPWl9SSDdsV1dLZzNoRGpaa1FsUEh2Q2s1dm5nNjY5eThObC02X0swMndyUFRULTBQdWh0R0FyelBfd3BtY0J6ZVl6OHo3ZzQ5SlczcHlBVGpJR0dmU1RuUHgzMGlDM2ctY1RZY0QxaE43YklhTUV3SFVzbFhCYjRLVlE?oc=5",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": "2026-11-30T23:32:00+00:00",
+      "categoria": null,
+      "feed": "reporter",
+      "resumo": "Gravado em Guaíba, filme \"Talismã\" terá sessão especial e gratuita na cidade nesta terça-feira Repórter Guaibense"
+    },
+    {
+      "id": "96f674028030",
+      "titulo": "Record Guaíba inaugura estúdio no Natal Luz de Gramado",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTJXc0ZNM3YtZGUxYTI2NnZPaWxLazNkT1ZzUE95VUN5MFpwdmZTbC1WWHFYLW1yVTFwMjZKS2t2STJ5MjVLSndUcUF2Qy10eVJPSHpqSTRjcWp6T3BXcXlORTFkczllX244WFJrZE9ROXVMcDZpM3VJQWdPcVczSFlKSFVoYmVzZ0liMjFfVGN3V1VCZy1zd1MyeWhxekFqcVdfV1B3LV9ob2ZleEp6T3VGRnBwNnF3QWtlWUxKQUJCUQ?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-11-30T21:02:03+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Record Guaíba inaugura estúdio no Natal Luz de Gramado R7"
+    },
+    {
+      "id": "d06a6ac85d79",
+      "titulo": "Estúdio da RECORD GUAÍBA leva magia do Natal Luz a Gramado",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR1hoQkF4eWVSXzRlaExpWW1SVWdQTVFQcldQTl9NMnd0UGUweExGdTFIQkJuZGJNZ1lpalQwOHZUSUdiRXlxRDJlUThnTEhmWjlLU1F5dnFfaHk2dFVYNFhZMjB2alByakdIa3VmenM2UG9KZUNlWUhFNkVRREJtVC1vRmFocHlYLWExMHVINDNjOTh6QmQwc1dpLXVsS1FWbzNMVGJJYW9heWVMbk1NNHBMZlNNZmkxWU5iRTlBSkhtclNiOGc?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-11-30T20:45:29+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Estúdio da RECORD GUAÍBA leva magia do Natal Luz a Gramado R7"
     },
     {
       "id": "bfd3ee9d1c43",
@@ -204,14 +254,14 @@
       "resumo": "Antiga capital farroupilha, áreas preservadas às margens do Lago Guaíba e a Lagoa dos Patos definem o refúgio histórico e natural da Região Metropolitana de Porto Alegre Brasil 247"
     },
     {
-      "id": "b14e9563f1b0",
-      "titulo": "Autor de \"Inteligência como Instrumento da Fragmentação Social\", tenente-coronel é entrevistado no Guaíba Revista",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaUszRUY1dHRrbk5tX3N1azlBbVQzelZxYjR4YXd6Z0tqRFlNbWY1dEFvQWJ3YlVVSnNCMl9meDJ2V3JGTk5NSkRiRjMtYk05Tl91NlVPTEloYWdGX2o5ZUdHamFtY2MteUlBRVliTFFEdFJUNVRHVEtndDZEeVFmd2FpRXVrQ0hpNzY0Q3BPT1haeEY0aF9kdmkzd1d1RUhMOG85N2tzSEpqN3NUUk9HVzFwYUlDMWduN3hhcGtBaFRfaDBoMko1eFFza3pSZw?oc=5",
-      "fonte": "Rádio Guaíba",
-      "publicado_em": "2026-11-28T19:04:00+00:00",
+      "id": "f5da3b198dd9",
+      "titulo": "Circuito Eco CMPC acontece neste Domingo (29), em Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVU0a1hXX1hkZWd3ZzQwSmNVZy1PaTVPV1Z2dS1WWTRFSGlFVWtHbl9DUURGWDd0cTNCZDBHUkxwMFE1a0FPOHc2Qm9QY1NyLWVfWHFmWTVQbjhyYTBWUWdvc0NiMlo5NFhWeHNlRUFaUEJvQUtMendHUGpXcFMzbHpJVVAydUdDX2Jn?oc=5",
+      "fonte": "Portal Serra e Litoral",
+      "publicado_em": "2026-11-29T07:07:35+00:00",
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Autor de \"Inteligência como Instrumento da Fragmentação Social\", tenente-coronel é entrevistado no Guaíba Revista Rádio Guaíba"
+      "feed": "vizinhos",
+      "resumo": "Circuito Eco CMPC acontece neste Domingo (29), em Guaíba Portal Serra e Litoral"
     },
     {
       "id": "505ec0d87437",
@@ -222,16 +272,6 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Assembleia popular convoca mobilização neste domingo (29) em defesa do Guaíba e contra projeto da CMPC Sul 21"
-    },
-    {
-      "id": "040088c40f25",
-      "titulo": "Guaíba garante habilitação para receber recursos extras do Fundeb em 2027 após avanço na educação",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSnh5SFpEcXd5RkpxZ2dVM09UZFhickxERTlma0tMckFEdUxPY0daZHdMN2swa3VxbWpUR2JONEgwN29JWHkxMVI3NWZIdE12ZnJPU2FDd2d0YklsQm5PUDR1RnBQNnVBUjJWS0NIeHZSOHB1cDRLNkRNc1FMV2p5ZnZBekRRVlRqSFFYa1d0eWx6NlZFZmpxZ2RlY21WS1FwUzhacnZpUjMwQlRFdUxHSDRJczktS1ZpQmVqUTNQdWtzS3BOMnJoUTJHZXh3aU1lREdfd1gtS2xLaHdEdUpyZjF4Rzk2YXls?oc=5",
-      "fonte": "Portal de Camaquã",
-      "publicado_em": "2026-11-28T18:08:12+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Guaíba garante habilitação para receber recursos extras do Fundeb em 2027 após avanço na educação Portal de Camaquã"
     },
     {
       "id": "3c2175fab17f",
@@ -252,16 +292,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "A Orla do Guaíba voltará a ser o que era antes da enchente? Entenda | Gaúcha+ GZH"
-    },
-    {
-      "id": "932e2edafd58",
-      "titulo": "Record Guaíba leva varanda VIP a estúdio de Natal em Gramado",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pYnE1MFlOU1VCZXFmU21ySzJxVkktSlVDQlJLelZMWW10Ykd4SVQtWExBaEhhVHVLcThoZE16YzRqeVVKZnNXQ1BvdlRObWlySm44MkFyalp1VEMxOF9SdmEyWU1IS0RwZG1XX01hSmx2eXU1VjRqUm03OUltc2s?oc=5",
-      "fonte": "Live MKT News",
-      "publicado_em": "2026-11-27T21:15:06+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Record Guaíba leva varanda VIP a estúdio de Natal em Gramado Live MKT News"
     },
     {
       "id": "2e94de190848",
@@ -290,7 +320,7 @@
       "fonte": "Coletiva.net",
       "publicado_em": "2026-11-27T18:19:10+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Sílvio Silva deixa a Record Guaíba após quase duas décadas Coletiva.net"
     },
     {
@@ -304,33 +334,13 @@
       "resumo": "Clima natalino está presente em novo espaço da Record Guaíba em Gramado Coletiva.net"
     },
     {
-      "id": "6e9b73c9df95",
-      "titulo": "G7News. . A vereadora Gabriela Panazzolo participou do Fórum Municipal da Esporotricose, em Guaíba, no Rio Grande do Sul, acompanhada de um convidado muito especial: seu gato Mirim, que venceu a doença duas vezes. O felino foi levado à tribuna d",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYTJiaXlVWC0wWXc1N0syMmx4NXJpSXN4NmV4MWkwZ0YxRFFSQnc0TFpMc2R4dkZGWnJrUmw4ekI2M3g1RTBLVFBoZHRiSHZKYzhJRG5TR3pITEtEeG9BT0hLajZsQVFsQnpzTkdQLUJqcUlCRkdMWTVNZ2dwOEhMcDRvWUV4Y0hkc1RMVmwtdktaVjVYRlo4VlVlZjN6d1Nvc2JVWmhRd3hIckQzRzJBRFN2LTBnYWxmQ2ZvOERkMm44WWJxUmZVenFDX0lXakJXU1E1UUd2VG5qeTI3TFE?oc=5",
-      "fonte": "Facebook",
-      "publicado_em": "2026-11-27T08:00:14+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "G7News. . A vereadora Gabriela Panazzolo participou do Fórum Municipal da Esporotricose, em Guaíba, no Rio Grande do Sul, acompanhada de um convidado muito especial: seu gato Mirim, que venceu a doença duas vezes. O felino foi levado à tribuna d Facebook"
-    },
-    {
-      "id": "f9f7a190bb6a",
-      "titulo": "Circuito Eco CMPC acontece neste domingo (29), em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HSUFYZzlzVUYxQnFmYXRBMXRBdHYwRWpBMjlwR0xFeHNzUWVDbFNMRkIyaUh1bFhvODc3OU5Kd2RsbEVRZU1KTk1tN3dLUHk1WTlVU1p6YjdnTzJvNTlCQWNsVDhtVXd2YjB4aW16WQ?oc=5",
-      "fonte": "Consumidor RS",
-      "publicado_em": "2026-11-26T23:41:44+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Circuito Eco CMPC acontece neste domingo (29), em Guaíba Consumidor RS"
-    },
-    {
       "id": "e0223e0ca2c2",
       "titulo": "RECORD Guaíba é premiada no Prêmio Themis com reportagem sobre bullying",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcUtMM3hQRVY2ckFIVmdTRkU0MG5IamdaOW9QRmZKN1pFcUpobC1MU2V2YnZUMTF1ZVJiU2xhZHhDc1JNOEJsdmtybGxocVpxWjlEU0l5eXRrbWlxMjdkeGVJek1kZ1g1MzE2TkUxMVVuMTkyakppZ2VIOXJnSWxRS3IxSGZwN1BBY2NKNnhaNEh1Vmp0RHpGLVJxWXRJMy1zc0FrS3UzcU5qTlhRT0pHcG9Mdk8wODVKNGdqaUp1Z0JvQVpwaFI2OG1mS1E2US03QzFEM1NDSQ?oc=5",
       "fonte": "R7",
       "publicado_em": "2026-11-26T20:49:33+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "RECORD Guaíba é premiada no Prêmio Themis com reportagem sobre bullying R7"
     },
     {
@@ -354,24 +364,14 @@
       "resumo": "CMPC recebe apicultores do Rio Grande do Sul no 2º Seminário Favos do Sul, em Guaíba Portal Celulose"
     },
     {
-      "id": "c5c1ae681fb5",
-      "titulo": "Guaíba (RS) tem 25 casos de esporotricose e alerta sobre abandono",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHhtd1hGZzhrb29KQ2MzaWtqNm1mb01IVXhCV3FhSGU0WmFuYnVqdG1rbUFqMHpMRzhVLTI2aVZ5LTcwcTlBMy12TV9SOWxZcmQzLWpUTHgtR2g5b0lBbGE0WF8yS2VxTlpBZkNRb0s0UG0xRmlmS2RYVjFvN05DYVlsS3k5YzNHLW5XNGJnckxGZUZFa3dRWGtzRU5OQW9CRmZ6TFR3?oc=5",
-      "fonte": "TV Sim Brasil",
-      "publicado_em": "2026-11-15T08:00:00+00:00",
+      "id": "7ae791bd1687",
+      "titulo": "Banco de Alimentos de Guaíba registra queda de 84% no estoque e busca reforçar doações",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZlJyVUpoazFtbW9nOHhOejVYdkVwVDNpWjFMLVNMWmhRQTIzdlc1dXlfaks0UUplanZHY2paUEhsQUh4ekNrd0lScDdqQ0dWWnAtM1VWYkpla3N1WmRpbUg4ZVZrRWVoSDlqaTF1dWV2Q1hWVzU1enNSVGpaN09oTS1tZEx3VGpjMEFjcHN6ZzhvN0Y5V0tWcW8teVFQMG14RjZ0c0lsbUpLYnhzckdPY29FRjlra0k3ZWJnZXpjVnlMSmwxdDhHSV93?oc=5",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": "2026-11-12T08:00:00+00:00",
       "categoria": null,
-      "feed": "google",
-      "resumo": "Guaíba (RS) tem 25 casos de esporotricose e alerta sobre abandono TV Sim Brasil"
-    },
-    {
-      "id": "bcea125e160f",
-      "titulo": "Corrida do Servidor movimenta a Orla do Guaíba com esporte e atrações para famílias",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMExZVlp4RWktY1ZKZ2xoV3I2dl9VNVNQWmc4and1bV8xQzBDaEJybGMzcm5saHNXQW5qUnhqeV9CWVJvREwyb3UtLUVENk96YUFmcmgtSE5xT3hXVjNUU3J1dkRfX01RZzVzbHlUOGxLMVYyUXhGVWdUX2R2dlotV3owd0QweldsR1dUUzR0dGFtSlB4T2lTUGVwUFc3RWJOUHNvTjhCTVBGdkpU?oc=5",
-      "fonte": "Portal do Estado do Rio Grande do Sul",
-      "publicado_em": "2026-11-14T08:00:00+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "Corrida do Servidor movimenta a Orla do Guaíba com esporte e atrações para famílias Portal do Estado do Rio Grande do Sul"
+      "feed": "reporter",
+      "resumo": "Banco de Alimentos de Guaíba registra queda de 84% no estoque e busca reforçar doações Repórter Guaibense"
     }
   ],
   "noticias_home": [
@@ -436,6 +436,16 @@
       "resumo": "Exibição do filme Uma em Mil, de Tiago e Jonatas Rubert, será nesta quarta-feira"
     },
     {
+      "id": "386381eae165",
+      "titulo": "Gravado em Guaíba, filme &#34;Talismã&#34; terá sessão especial e gratuita na cidade nesta terça-feira",
+      "url": "https://www.reporterguaibense.com.br/noticia/gravado-em-guaiba-filme-talisma-tera-sessao-especial-e-gratuita-na-cidade-nesta-terca-feira",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Longametragem está na programação do 24º Festival Nacional de Cinema Estudantil de Guaíba"
+    },
+    {
       "id": "572917b56d15",
       "titulo": "Câmara de Guaíba reúne especialistas e autoridades no Fórum Municipal da Esporotricose",
       "url": "https://www.reporterguaibense.com.br/noticia/camara-de-guaiba-reune-especialistas-e-autoridades-no-forum-municipal-da-esporotricose",
@@ -444,16 +454,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
-    },
-    {
-      "id": "bfd3ee9d1c43",
-      "titulo": "RESUMÃO! Arte na Brasa de Sábado - 3º Episódio | Record Guaíba#shorts",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNzZLOExqemhFdXNZV0o4dEJfaVJXWjhSZGVRMGxRaXdkbkxSTnFqRzlYRHFNdXpEcGpVUk1jU3h1UG1OdXB5TnMtOHBoNVBwNmZaOE13RUxWME13OTZEWjB2RUs5NjRucDJzQWRRMmRjbGYtSDh4R1hHVkRVVG50dkplWGRFb1dHZG1Lbi1VUHpIY1h6d1lPOHBNSEREZGpTX3NzUU1qamowWW5EbEI3SzBjRjU?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-11-30T19:16:12+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "RESUMÃO! Arte na Brasa de Sábado - 3º Episódio | Record Guaíba#shorts R7"
     }
   ]
 }
