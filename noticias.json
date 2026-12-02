@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T10:23:31.494616+00:00",
+  "gerado_em": "2026-12-02T10:07:37.092930+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -84,16 +84,6 @@
       "resumo": "Além do sistema de pedidos, o Pedidos10 contará com uma estrutura logística própria"
     },
     {
-      "id": "f3ff7e307b63",
-      "titulo": "Sindicato Rural de Guaíba sedia o Mundialito do Cavalo Crioulo com R$ 95 mil em premiações",
-      "url": "https://www.reporterguaibense.com.br/noticia/sindicato-rural-de-guaiba-sedia-o-mundialito-do-cavalo-crioulo-com-r-95-mil-em-premiacoes",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Para 2027, a meta é ampliar ainda a participação de criatórios do Rio Grande do Sul e de outros estados"
-    },
-    {
       "id": "e0c503a589e1",
       "titulo": "Em noite de emoção, Rotary Guaíba reconhece trajetórias e contribuições de profissionais da cidade",
       "url": "https://www.reporterguaibense.com.br/noticia/em-noite-de-emocao-rotary-guaiba-reconhece-trajetorias-e-contribuicoes-de-profissionais-da-cidade",
@@ -114,14 +104,14 @@
       "resumo": "O Programa de Assistência à Saúde Suplementar prevê o pagamento mediante ressarcimento de despesas"
     },
     {
-      "id": "cff521e7bd3f",
-      "titulo": "Frentista, vendedor, eletricista e mais: Sine Guaíba oferta 19 vagas de emprego nesta quinta-feira",
-      "url": "https://www.reporterguaibense.com.br/noticia/frentista-vendedor-eletricista-e-mais-sine-guaiba-oferta-19-vagas-de-emprego-nesta-quinta-feira",
+      "id": "386381eae165",
+      "titulo": "Gravado em Guaíba, filme &#34;Talismã&#34; terá sessão especial e gratuita na cidade nesta terça-feira",
+      "url": "https://www.reporterguaibense.com.br/noticia/gravado-em-guaiba-filme-talisma-tera-sessao-especial-e-gratuita-na-cidade-nesta-terca-feira",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+      "resumo": "Longametragem está na programação do 24º Festival Nacional de Cinema Estudantil de Guaíba"
     },
     {
       "id": "e50cccbcbe71",
@@ -134,14 +124,24 @@
       "resumo": "Exibição do filme Uma em Mil, de Tiago e Jonatas Rubert, será nesta quarta-feira"
     },
     {
-      "id": "386381eae165",
-      "titulo": "Gravado em Guaíba, filme &#34;Talismã&#34; terá sessão especial e gratuita na cidade nesta terça-feira",
-      "url": "https://www.reporterguaibense.com.br/noticia/gravado-em-guaiba-filme-talisma-tera-sessao-especial-e-gratuita-na-cidade-nesta-terca-feira",
+      "id": "cff521e7bd3f",
+      "titulo": "Frentista, vendedor, eletricista e mais: Sine Guaíba oferta 19 vagas de emprego nesta quinta-feira",
+      "url": "https://www.reporterguaibense.com.br/noticia/frentista-vendedor-eletricista-e-mais-sine-guaiba-oferta-19-vagas-de-emprego-nesta-quinta-feira",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "Longametragem está na programação do 24º Festival Nacional de Cinema Estudantil de Guaíba"
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
+      "id": "022b31884c16",
+      "titulo": "Sine de Guaíba oferece cerca de 30 vagas de emprego em diversas áreas nesta semana",
+      "url": "https://www.reporterguaibense.com.br/noticia/sine-de-guaiba-oferece-cerca-de-30-vagas-de-emprego-em-diversas-areas-nesta-semana",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
       "id": "572917b56d15",
@@ -152,6 +152,56 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
+    },
+    {
+      "id": "0dec4eb69835",
+      "titulo": "Morre Carlos Bastos Ribeiro, ex-diretor do Correio do Povo e da Rádio Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1hmMDRIVmdxTm56T2c4WVRTUzFPZkV4UjZhYXFiWGVXbjRyb3ZUd0xUald4YmJ1bjdZYUx5UXhZSUgzUHNsNlJTUC1WMG44NWhKa2kza0NFVVZRdHRhc1gweWVQR3g3ZU1La0dZTkhEUzBiZDRiX2JMZzNRSXl5VUYta0h3MUZFV2xqVXdOcm9YMm4xb18wUzlKeWgwQXlZVW1LVnRLR3BRdw?oc=5",
+      "fonte": "Coletiva.net",
+      "publicado_em": "2026-12-01T16:38:50+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Morre Carlos Bastos Ribeiro, ex-diretor do Correio do Povo e da Rádio Guaíba Coletiva.net"
+    },
+    {
+      "id": "44d121ddb50e",
+      "titulo": "Assembleia reúne 150 pessoas em defesa do Guaíba e contra projeto da CMPC no RS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVDY4MGF1dWJFX3VpOG1uUFpKNEVuREF3ZE80ZjdSWW53Vno1bnF6X0ZlcDJoTF9UbTd0TTJXZTMyQmJlSmwwUFhJOVdwdktna3B2bV9jWmlIbFdHa3E2RXlwa2xVWFE4MlhqNnJKUmFPMEk4MGY4QjJndmRkY21XTkoyM05WLUdxWGY1eHExTnpRNXBfZ3A0a2dXWXRBX29XRlJhSldtOGtHWTJZN3djaVRYSXh0OUE2T3BEY29GblY?oc=5",
+      "fonte": "Brasil de Fato",
+      "publicado_em": "2026-12-01T13:56:00+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Assembleia reúne 150 pessoas em defesa do Guaíba e contra projeto da CMPC no RS Brasil de Fato"
+    },
+    {
+      "id": "9d3867bce546",
+      "titulo": "Diretor da CMPC Guaíba fala sobre projeto que altera área de Reserva Particular",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNU1VajRDam9laVB0Yy1NaTh0cEU2Z3hjckxSaTFVRlRSbkhQRXZhSm9ya05FVnFwcnEzSEdnS2d0akRuNlgxaDA3RUJHdFNYSWl0UmlHVDdoWjZ4UFByQVk0dk5kX0dLdjBiRThMQU1ocFg0SzByNzZlV1hRSmEyVjFuYmw5TFpqbjBXMmYwNm8taFgtZG1jT3UxbElfekczNlExNmNHZHVBOVVrTFRnNzU4Q01LeXBWT3BURHZ0WElOdl9HdVRiX0pBWjBSQkMxdGlyTXZ1RzZyRHVlV0JMVUNB?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-01T13:46:14+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Diretor da CMPC Guaíba fala sobre projeto que altera área de Reserva Particular GZH"
+    },
+    {
+      "id": "f91ce8db176c",
+      "titulo": "Gramado inaugura estúdio de Natal da Record Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHMzdW03VFdnVThaM291dWQ3R2ljQlRuX0xoZFNIWTJMZnRQQ19rcjI2bE9rcW9VYmhQVWQ0d3FNeTZsYU5na2tTUEZtZ3E2VVh2cWhHOEYzRDJVR1ZFQ1UyTG1NOEZYNktVUTNSQmVETV9nSVBoRk9SWjEtWmkzcHlBMWNfSzBwWFZ5aTNkQy1kZ19lYl9GaDNRRWFfX01DSmlSRVkyQTk3VFhoaDlXMERMNHI4QQ?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-01T13:38:03+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Gramado inaugura estúdio de Natal da Record Guaíba R7"
+    },
+    {
+      "id": "3c7364c7ff11",
+      "titulo": "Briga generalizada na Orla do Guaíba em Porto Alegre",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdFo2MkNwZ2NVRkJ2U2QtVk44UG9uOV9FTTJoQzdsRWJ1Tkw0V1BoYXFNenVqT3ZHazNPWEprVnZhUkRkSlZ1SkF2eEtEYjJIRHhMU0pXcmJ1WXlETEw3S1NPRnBWUi1hdWlKcXNTc0NxX0tHOGJ3WFd1bC0zNkdQWnAtT0lNVzJSaHdnWnd4MWVWVTJKempyMngzQW55aWJ6bFFzaWVTbF9jaEhFSjhld1dSWGh1a2FQdWF0d3p2X3ZrVGxSVHVkQzBzeVExRkxsbndtQk5oaGfSAecBQVVfeXFMT180QnNaaHRfcVU1UXlYdS1ZOVFGdE1Yb0hmRkJ3SnZjNVV4OS1mUGFpWjR0TnRmZzA5RUxOaGdoejVYYkw3T3FCOHdFQm9MY1ZMSXlocm5kSFNBa04yRWNCejlQWEVySkJoUUZRNjBZZUJkN3hUaTNNc3FSMmVWbUZCTWNqWkhoeWF4QUdYN2JNdkxxZlRoWGJIQnVUc3ZmWHktWE9PSXRiUWxMWlpBRFdtTEx0N3VneUdERktFdzhCMjJuMlBnZ2VvemZjTFZPRkFWTF9KT243WDBXbzl1VWI5aGE1UFM4?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-01T13:18:42+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Briga generalizada na Orla do Guaíba em Porto Alegre G1"
     },
     {
       "id": "ad9029c550d2",
@@ -194,16 +244,6 @@
       "resumo": "Estúdio da RECORD GUAÍBA leva magia do Natal Luz a Gramado R7"
     },
     {
-      "id": "bfd3ee9d1c43",
-      "titulo": "RESUMÃO! Arte na Brasa de Sábado - 3º Episódio | Record Guaíba#shorts",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNzZLOExqemhFdXNZV0o4dEJfaVJXWjhSZGVRMGxRaXdkbkxSTnFqRzlYRHFNdXpEcGpVUk1jU3h1UG1OdXB5TnMtOHBoNVBwNmZaOE13RUxWME13OTZEWjB2RUs5NjRucDJzQWRRMmRjbGYtSDh4R1hHVkRVVG50dkplWGRFb1dHZG1Lbi1VUHpIY1h6d1lPOHBNSEREZGpTX3NzUU1qamowWW5EbEI3SzBjRjU?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-11-30T19:16:12+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "RESUMÃO! Arte na Brasa de Sábado - 3º Episódio | Record Guaíba#shorts R7"
-    },
-    {
       "id": "b64b9d7732a0",
       "titulo": "Record Guaíba inaugura estúdio de Natal em Gramado",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDd0bXdqRFROekk1Y1FpMTNuSjNpaGNzUXNzMzFwY0tOLTMyU0h5ZlZPSVNBSlNaZ2ZLSTBvQ2hVVk5JMGs3aHMydXBBSXYtRmUzQzV4Q2lUSEw4M3M2bG5wRFFMaVh5am1zN251eXZxSmlEcGlYTEQ2ZTBTaUlxenJtTHRtcHN3czlGaVlCdFFLVWxCMklSNDV1Rk9LRU5IeFJ6VkFkMHRjQkJVNGszWWkwSWVqaU51cGFF?oc=5",
@@ -220,7 +260,7 @@
       "fonte": "R7",
       "publicado_em": "2026-11-30T17:39:20+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "RECORD Guaíba inaugura novo estúdio de Natal em Gramado e amplia conexão entre marcas, turismo e entretenimento R7"
     },
     {
@@ -254,14 +294,14 @@
       "resumo": "Antiga capital farroupilha, áreas preservadas às margens do Lago Guaíba e a Lagoa dos Patos definem o refúgio histórico e natural da Região Metropolitana de Porto Alegre Brasil 247"
     },
     {
-      "id": "f5da3b198dd9",
-      "titulo": "Circuito Eco CMPC acontece neste Domingo (29), em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVU0a1hXX1hkZWd3ZzQwSmNVZy1PaTVPV1Z2dS1WWTRFSGlFVWtHbl9DUURGWDd0cTNCZDBHUkxwMFE1a0FPOHc2Qm9QY1NyLWVfWHFmWTVQbjhyYTBWUWdvc0NiMlo5NFhWeHNlRUFaUEJvQUtMendHUGpXcFMzbHpJVVAydUdDX2Jn?oc=5",
-      "fonte": "Portal Serra e Litoral",
-      "publicado_em": "2026-11-29T07:07:35+00:00",
+      "id": "b14e9563f1b0",
+      "titulo": "Autor de \"Inteligência como Instrumento da Fragmentação Social\", tenente-coronel é entrevistado no Guaíba Revista",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaUszRUY1dHRrbk5tX3N1azlBbVQzelZxYjR4YXd6Z0tqRFlNbWY1dEFvQWJ3YlVVSnNCMl9meDJ2V3JGTk5NSkRiRjMtYk05Tl91NlVPTEloYWdGX2o5ZUdHamFtY2MteUlBRVliTFFEdFJUNVRHVEtndDZEeVFmd2FpRXVrQ0hpNzY0Q3BPT1haeEY0aF9kdmkzd1d1RUhMOG85N2tzSEpqN3NUUk9HVzFwYUlDMWduN3hhcGtBaFRfaDBoMko1eFFza3pSZw?oc=5",
+      "fonte": "Rádio Guaíba",
+      "publicado_em": "2026-11-28T19:04:00+00:00",
       "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Circuito Eco CMPC acontece neste Domingo (29), em Guaíba Portal Serra e Litoral"
+      "feed": "recentes",
+      "resumo": "Autor de \"Inteligência como Instrumento da Fragmentação Social\", tenente-coronel é entrevistado no Guaíba Revista Rádio Guaíba"
     },
     {
       "id": "505ec0d87437",
@@ -272,6 +312,16 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Assembleia popular convoca mobilização neste domingo (29) em defesa do Guaíba e contra projeto da CMPC Sul 21"
+    },
+    {
+      "id": "040088c40f25",
+      "titulo": "Guaíba garante habilitação para receber recursos extras do Fundeb em 2027 após avanço na educação",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSnh5SFpEcXd5RkpxZ2dVM09UZFhickxERTlma0tMckFEdUxPY0daZHdMN2swa3VxbWpUR2JONEgwN29JWHkxMVI3NWZIdE12ZnJPU2FDd2d0YklsQm5PUDR1RnBQNnVBUjJWS0NIeHZSOHB1cDRLNkRNc1FMV2p5ZnZBekRRVlRqSFFYa1d0eWx6NlZFZmpxZ2RlY21WS1FwUzhacnZpUjMwQlRFdUxHSDRJczktS1ZpQmVqUTNQdWtzS3BOMnJoUTJHZXh3aU1lREdfd1gtS2xLaHdEdUpyZjF4Rzk2YXls?oc=5",
+      "fonte": "Portal de Camaquã",
+      "publicado_em": "2026-11-28T18:08:12+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Guaíba garante habilitação para receber recursos extras do Fundeb em 2027 após avanço na educação Portal de Camaquã"
     },
     {
       "id": "3c2175fab17f",
@@ -300,7 +350,7 @@
       "fonte": "Sul 21",
       "publicado_em": "2026-11-27T21:10:00+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "Amigas da Terra questiona uso de rankings ESG para legitimar projeto da CMPC no Guaíba Sul 21"
     },
     {
@@ -322,56 +372,6 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Sílvio Silva deixa a Record Guaíba após quase duas décadas Coletiva.net"
-    },
-    {
-      "id": "8fe3d86fcaee",
-      "titulo": "Clima natalino está presente em novo espaço da Record Guaíba em Gramado",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXRMcV9lM3hKOUQzZVNOSjNneFg5blJzVUNDbW04UmZtRlNfTkJSeTM0bnNFbTdWczJ2VnJYN01XRzVYeE9vS0dBRDZxeFZoR2Zta0dxb0E5Ry0wbjU0RGw0cHJyQXFGdDI2WHBHemxnNzdKQUVfaDlsd3VlbEV2cHRnVEpMVmgzLWhJUkxyZncySERWaXNUUUZsUjlNWklISUJDRQ?oc=5",
-      "fonte": "Coletiva.net",
-      "publicado_em": "2026-11-27T18:18:10+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Clima natalino está presente em novo espaço da Record Guaíba em Gramado Coletiva.net"
-    },
-    {
-      "id": "e0223e0ca2c2",
-      "titulo": "RECORD Guaíba é premiada no Prêmio Themis com reportagem sobre bullying",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcUtMM3hQRVY2ckFIVmdTRkU0MG5IamdaOW9QRmZKN1pFcUpobC1MU2V2YnZUMTF1ZVJiU2xhZHhDc1JNOEJsdmtybGxocVpxWjlEU0l5eXRrbWlxMjdkeGVJek1kZ1g1MzE2TkUxMVVuMTkyakppZ2VIOXJnSWxRS3IxSGZwN1BBY2NKNnhaNEh1Vmp0RHpGLVJxWXRJMy1zc0FrS3UzcU5qTlhRT0pHcG9Mdk8wODVKNGdqaUp1Z0JvQVpwaFI2OG1mS1E2US03QzFEM1NDSQ?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-11-26T20:49:33+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "RECORD Guaíba é premiada no Prêmio Themis com reportagem sobre bullying R7"
-    },
-    {
-      "id": "473bc202b176",
-      "titulo": "Corsan fortalece diálogo com lideranças comunitárias de Guaíba em encontro sobre saneamento",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb3M2UXFwUnNJeXYwcnd1LS1OMEJvRFQtOUNJdEl3SHBtOWpyZDAyRzVJMDdmYl8yaVVObld1WTFhZ25JN2U1QnlhQ0NpT2g3TUZVT0RxbmpYVlhpcmNVNXotdzJfUjJWbUxwMTNtOUlZeVBBMk5HZlVmRE5TMkRUVXdsejVrbGpia3N2Tk9zTS1WOWhRcFlJR2Z6UjRTMGFINVk0WGsydlJzdlh2d2hRYnYtUTBRVTFONkE?oc=5",
-      "fonte": "CORSAN",
-      "publicado_em": "2026-11-25T16:18:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Corsan fortalece diálogo com lideranças comunitárias de Guaíba em encontro sobre saneamento CORSAN"
-    },
-    {
-      "id": "baf1aa6cb827",
-      "titulo": "CMPC recebe apicultores do Rio Grande do Sul no 2º Seminário Favos do Sul, em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX1VFZHFVaDVOWXE5WUNYbDZrSkNOSDl6cjJpUm9Ld2lXU1k4bEZaSlZ0bmJkVURIcVdxWEZYNXM4Sk9hQjVSYWo3blBVcFlZeFkyUkFKX1hEQ0xjY3VBbU9hNEZFWWlxNUY2c2N4NGQzd1N4X1BLTWNnS3NvQWRBOGNpNHJDRnU2M0ptdkpTdDl0N0F0czFudHE5SnZaYjZtNld2YlFsanZ2UmJxV2pjZDJQODE?oc=5",
-      "fonte": "Portal Celulose",
-      "publicado_em": "2026-11-24T10:26:49+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "CMPC recebe apicultores do Rio Grande do Sul no 2º Seminário Favos do Sul, em Guaíba Portal Celulose"
-    },
-    {
-      "id": "7ae791bd1687",
-      "titulo": "Banco de Alimentos de Guaíba registra queda de 84% no estoque e busca reforçar doações",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZlJyVUpoazFtbW9nOHhOejVYdkVwVDNpWjFMLVNMWmhRQTIzdlc1dXlfaks0UUplanZHY2paUEhsQUh4ekNrd0lScDdqQ0dWWnAtM1VWYkpla3N1WmRpbUg4ZVZrRWVoSDlqaTF1dWV2Q1hWVzU1enNSVGpaN09oTS1tZEx3VGpjMEFjcHN6ZzhvN0Y5V0tWcW8teVFQMG14RjZ0c0lsbUpLYnhzckdPY29FRjlra0k3ZWJnZXpjVnlMSmwxdDhHSV93?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-11-12T08:00:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Banco de Alimentos de Guaíba registra queda de 84% no estoque e busca reforçar doações Repórter Guaibense"
     }
   ],
   "noticias_home": [
@@ -384,16 +384,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Além do sistema de pedidos, o Pedidos10 contará com uma estrutura logística própria"
-    },
-    {
-      "id": "f3ff7e307b63",
-      "titulo": "Sindicato Rural de Guaíba sedia o Mundialito do Cavalo Crioulo com R$ 95 mil em premiações",
-      "url": "https://www.reporterguaibense.com.br/noticia/sindicato-rural-de-guaiba-sedia-o-mundialito-do-cavalo-crioulo-com-r-95-mil-em-premiacoes",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Para 2027, a meta é ampliar ainda a participação de criatórios do Rio Grande do Sul e de outros estados"
     },
     {
       "id": "e0c503a589e1",
@@ -416,14 +406,14 @@
       "resumo": "O Programa de Assistência à Saúde Suplementar prevê o pagamento mediante ressarcimento de despesas"
     },
     {
-      "id": "cff521e7bd3f",
-      "titulo": "Frentista, vendedor, eletricista e mais: Sine Guaíba oferta 19 vagas de emprego nesta quinta-feira",
-      "url": "https://www.reporterguaibense.com.br/noticia/frentista-vendedor-eletricista-e-mais-sine-guaiba-oferta-19-vagas-de-emprego-nesta-quinta-feira",
+      "id": "386381eae165",
+      "titulo": "Gravado em Guaíba, filme &#34;Talismã&#34; terá sessão especial e gratuita na cidade nesta terça-feira",
+      "url": "https://www.reporterguaibense.com.br/noticia/gravado-em-guaiba-filme-talisma-tera-sessao-especial-e-gratuita-na-cidade-nesta-terca-feira",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+      "resumo": "Longametragem está na programação do 24º Festival Nacional de Cinema Estudantil de Guaíba"
     },
     {
       "id": "e50cccbcbe71",
@@ -436,14 +426,24 @@
       "resumo": "Exibição do filme Uma em Mil, de Tiago e Jonatas Rubert, será nesta quarta-feira"
     },
     {
-      "id": "386381eae165",
-      "titulo": "Gravado em Guaíba, filme &#34;Talismã&#34; terá sessão especial e gratuita na cidade nesta terça-feira",
-      "url": "https://www.reporterguaibense.com.br/noticia/gravado-em-guaiba-filme-talisma-tera-sessao-especial-e-gratuita-na-cidade-nesta-terca-feira",
+      "id": "cff521e7bd3f",
+      "titulo": "Frentista, vendedor, eletricista e mais: Sine Guaíba oferta 19 vagas de emprego nesta quinta-feira",
+      "url": "https://www.reporterguaibense.com.br/noticia/frentista-vendedor-eletricista-e-mais-sine-guaiba-oferta-19-vagas-de-emprego-nesta-quinta-feira",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "Longametragem está na programação do 24º Festival Nacional de Cinema Estudantil de Guaíba"
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
+      "id": "022b31884c16",
+      "titulo": "Sine de Guaíba oferece cerca de 30 vagas de emprego em diversas áreas nesta semana",
+      "url": "https://www.reporterguaibense.com.br/noticia/sine-de-guaiba-oferece-cerca-de-30-vagas-de-emprego-em-diversas-areas-nesta-semana",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
       "id": "572917b56d15",
