@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T01:13:43.371169+00:00",
+  "gerado_em": "2026-12-03T06:15:22.104200+00:00",
   "fonte_oficial": "https://www.diariomunicipal.com.br/famurs/pesquisar",
   "entidade_famurs": "963876",
   "editais": [
@@ -10,6 +10,15 @@
       "fonte": "Repórter Guaibense",
       "tipo": "vaga",
       "publicado_em": "2026-12-01T19:20:00+00:00",
+      "feed": "vagas"
+    },
+    {
+      "id": "aa26f6cd84b1",
+      "titulo": "Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana; veja a lista",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2hwRlZwd21ncHZ5c2UzUXpxeEw4Z0Jpdmp5S0dMVV9HVndjbEZSNlcwTUFGcmZaSEVFSFZHOXFYcUN4cVEzQnBIR0xCTHRvQ1lTYW1KTjdrYTI1Vzc5MUZ1aUsybFBSbktxU3ZHcmFZb2dDUm12T2F2RlIzeV9mMS1UdDZ4WmVSTU16dDJfS0tkdzdRd29CdHNVcFR5aGlVYlk1Q2Y5X2h4dHdSYUd1c2UzUmp0NzlFVnNZ?oc=5",
+      "fonte": "Repórter Guaibense",
+      "tipo": "vaga",
+      "publicado_em": "2026-11-10T08:00:00+00:00",
       "feed": "vagas"
     },
     {
@@ -97,15 +106,6 @@
       "id": "22595aedd134",
       "titulo": "Operação da Polícia Civil mira fraudes em licitações e pagamentos irregulares na prefeitura de Guaíba",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX1B1NDNzTU5mOFgxNFExeFhoWmRCTDBLdGYyRkxycEhfTDBwUFFCSU1XQW9iRVZ4X0I0SFRuN3NYakxvM2o1cnF3SDVILU82Rkw5Wi12WE05TTVubVpzLWFQVjRtRmhqWEdLNjdfN3lRS0p1eF9OY0Q0RFV6ZmZwS1NGNElZSGpSdlY4RFYxTGFMU2tYaG4zUEt3REsyNTNyQ09sSUhHaHllQUFuRkxQWkdVcC01dktOejVNUzBmY0stc2RYYXdhYmtJLW5qWjhwWm5wLU9qNVNabDRh?oc=5",
-      "fonte": "Porto Alegre 24 Horas",
-      "tipo": "licitacao",
-      "publicado_em": "2026-10-22T07:00:00+00:00",
-      "feed": "licitacao"
-    },
-    {
-      "id": "67a7956b77d4",
-      "titulo": "Guaíba liquidou R$ 2,74 milhões em despesas com empresa investigada por fraude em licitações",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONlVUUEQ4bFgxWjhKWENCd3phb09UWnZ5Q2U5Y21hbFdNUVJMMExFX3FzM3d0azhpVHZraHF6c2JyMzhtY09pdmRNZWtQWnlhczhvaXRoUnNWam1vaXZUY3ZjQ0lLeW1Ja3JsVFc1UHdPSDh0c0F6clpsYVBFSFJJSFB3U3Fsakp2OXZWVllvZXBGLWxLNGtFN1pMaXRkUmtCNzB0Q2ZkUjZlaG5IQTZINnlkS2x1c0xkMW55S2hjdEFMT19rNUVLZndveTNwZw?oc=5",
       "fonte": "Porto Alegre 24 Horas",
       "tipo": "licitacao",
       "publicado_em": "2026-10-22T07:00:00+00:00",
