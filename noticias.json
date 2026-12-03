@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T10:07:37.092930+00:00",
+  "gerado_em": "2026-12-03T14:29:37.205998+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -114,6 +114,16 @@
       "resumo": "Longametragem está na programação do 24º Festival Nacional de Cinema Estudantil de Guaíba"
     },
     {
+      "id": "42244fc40eee",
+      "titulo": "Câmara de Vereadores aprova projeto que regulamenta estacionamento rotativo pago em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-aprova-projeto-que-regulamenta-estacionamento-rotativo-pago-em-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "A Prefeitura ainda deverá sancionar a lei e abrir o processo de licitação para a contratação da empresa responsável pelo serviço"
+    },
+    {
       "id": "e50cccbcbe71",
       "titulo": "24º Festival de Cinema Estudantil reúne produções de mais de 100 países em Guaíba; veja a programação",
       "url": "https://www.reporterguaibense.com.br/noticia/24-festival-de-cinema-estudantil-reune-producoes-de-mais-de-100-paises-em-guaiba-veja-a-programacao",
@@ -122,16 +132,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Exibição do filme Uma em Mil, de Tiago e Jonatas Rubert, será nesta quarta-feira"
-    },
-    {
-      "id": "cff521e7bd3f",
-      "titulo": "Frentista, vendedor, eletricista e mais: Sine Guaíba oferta 19 vagas de emprego nesta quinta-feira",
-      "url": "https://www.reporterguaibense.com.br/noticia/frentista-vendedor-eletricista-e-mais-sine-guaiba-oferta-19-vagas-de-emprego-nesta-quinta-feira",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
       "id": "022b31884c16",
@@ -152,6 +152,46 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
+    },
+    {
+      "id": "21ba7d93720f",
+      "titulo": "Guaíba realiza entrega de doações para Tupanciretã",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lNzVEb1hPNzF6YVJXbmctN2NyN05IQXpWYWFJS2EwRlFfaURHUXZpWmpLZkhaaVNDQW5MR2dfakFvMXRzODVtUkpTQXZZV3B2WDl2ZFJ1eTVYNG5iQ3RPc3JWUE1sLXVuckRPeGhFS3AtNDZtY2tHMkl5bw?oc=5",
+      "fonte": "Expansão",
+      "publicado_em": "2026-12-02T18:13:37+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Guaíba realiza entrega de doações para Tupanciretã Expansão"
+    },
+    {
+      "id": "9be53d58efb0",
+      "titulo": "Porto Alegre: turbidez do Guaíba afeta abastecimento de água para 250 mil pessoas",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk1pRFpHRkR0OWt6VmNSRnZaZHVWTmg2YTNJdFhab01jS29fdVBfa09JWld0WFBFaExaQnBKYkJ2Wkl4WEtSbGlJa25aM1JhOVNueUo0cGhQUTduT2hubmpOSlhIalFQUTRuRVZDTFJQc05BU2Myeng3SmtCMjFzVTF4QS02UC12MEhIMGdSYlF1SjRMZnZXdG1neEZsS0JQcUZNRU1mbUc2UTFBUWtsWWEwTk15UEFJ?oc=5",
+      "fonte": "Agora RS",
+      "publicado_em": "2026-12-02T17:23:49+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Porto Alegre: turbidez do Guaíba afeta abastecimento de água para 250 mil pessoas Agora RS"
+    },
+    {
+      "id": "9d571df028c3",
+      "titulo": "Turbidez excessiva no Guaíba pode causar instabilidade no Sistema Belém Novo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmdETXhOLXk5cVhLOTdLSmowWVhBQm9xUmpETEJqODNZdzB6cXk0UWZDXzd2cVdwTTFLQ3dJYnJYeFhQRFVseHVHTzBFS3JjaUVHWGhwT0Z0bm9RS0ZDMUFoYjcwUlAydmx0WDZ5T2tfSTY2OGt4ZHFTbkRVNXlKU3BmNUVUTnVOZ2lpVmx0V0hTQXQxdnAxTmdSR19WSGdnaE1SOGdNT0xmdmdmYlpaTjQwQ1F4Y2JyTFE?oc=5",
+      "fonte": "Prefeitura de Porto Alegre",
+      "publicado_em": "2026-12-02T16:23:00+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Turbidez excessiva no Guaíba pode causar instabilidade no Sistema Belém Novo Prefeitura de Porto Alegre"
+    },
+    {
+      "id": "2778db96ee50",
+      "titulo": "Melhorias no sistema de captação de água reforçam a segurança do abastecimento no verão em Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX21NNG83Y20yU21HcmpBNldmbU1aYXp3Q0NoZl9WXzRXdWNVU1JKalhaQWZGSjVUNkhaeDNxeFhfcHVFYjN4b3NVNnlnWGlNTmstemNHTm5UY0xaUmlNbjJYeXlRSDliMjdsQ2NBd09faktmZkFyMzhsMkI4S1huMnJsLURHLXNkSkowekRkUmRyZ1hUdHFOa0pqRlNuUElLWTBaaFUzUEtDME5GT0RGMDc2cVM0M2V1ck5GT1RzYkZudw?oc=5",
+      "fonte": "CORSAN",
+      "publicado_em": "2026-12-01T20:09:00+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Melhorias no sistema de captação de água reforçam a segurança do abastecimento no verão em Guaíba CORSAN"
     },
     {
       "id": "0dec4eb69835",
@@ -180,7 +220,7 @@
       "fonte": "GZH",
       "publicado_em": "2026-12-01T13:46:14+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "gzh_metro",
       "resumo": "Diretor da CMPC Guaíba fala sobre projeto que altera área de Reserva Particular GZH"
     },
     {
@@ -204,44 +244,14 @@
       "resumo": "Briga generalizada na Orla do Guaíba em Porto Alegre G1"
     },
     {
-      "id": "ad9029c550d2",
-      "titulo": "Há mais de 270 anos, 60 casais vindos dos Açores desembarcaram à beira do Guaíba e deram origem à capital gaúcha que tem a rua chamada de a mais bonita do mundo",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQOXBmNURMc2hWcUppQm1Ydm5fdEU3UTdCbVg1Y3FkWDFFckFfdUtfcmVYT0pnRlpndndjQnRSZXZyQ3R5QVpaTGFpM2pqckxtMG5MMG5CcHhkUU1sYzdOS29TQkZJb3NuLXFTay0wZkE0NHlOd20yRG5YN2tyRzdBUWczc3M1M1V4Zm82MElIOXJNSU9JWmJlVGQ4NXBPU1M4VnVGenhCT24za3dZWmc0OHJyd1ZaRG02eW5sanRDUDA4NnVJR2d6YTQxbTFjRm95cjlrS3RPTlVjd3Rmb1hnVzdXdUU1VTdsUURZaUc2Y2tIaDJCZlctaGFvcmNMSzZZZGZxTFhpa2tqY1o1MG5GbWl3YTVBdDNvYnVRbWhDTWJTRVlMMjVaeUpCUThyNUZOc1Z3WXlMUmp0UQ?oc=5",
-      "fonte": "Canal Rural",
-      "publicado_em": "2026-12-01T07:07:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Há mais de 270 anos, 60 casais vindos dos Açores desembarcaram à beira do Guaíba e deram origem à capital gaúcha que tem a rua chamada de a mais bonita do mundo Canal Rural"
-    },
-    {
       "id": "9cdb44ec7b91",
       "titulo": "Gravado em Guaíba, filme \"Talismã\" terá sessão especial e gratuita na cidade nesta terça-feira",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDg4enVBeEhrWW5acTY5Q1hRaFl2SkZmci11THFiaGZXa0lQLXZKd2owRTVBNXJaSld6dU5MdkphUTZjM19vZ1VNbnJjVG9ZdnliSWpvNlVPWl9SSDdsV1dLZzNoRGpaa1FsUEh2Q2s1dm5nNjY5eThObC02X0swMndyUFRULTBQdWh0R0FyelBfd3BtY0J6ZVl6OHo3ZzQ5SlczcHlBVGpJR0dmU1RuUHgzMGlDM2ctY1RZY0QxaE43YklhTUV3SFVzbFhCYjRLVlE?oc=5",
       "fonte": "Repórter Guaibense",
       "publicado_em": "2026-11-30T23:32:00+00:00",
       "categoria": null,
-      "feed": "reporter",
+      "feed": "recentes",
       "resumo": "Gravado em Guaíba, filme \"Talismã\" terá sessão especial e gratuita na cidade nesta terça-feira Repórter Guaibense"
-    },
-    {
-      "id": "96f674028030",
-      "titulo": "Record Guaíba inaugura estúdio no Natal Luz de Gramado",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTJXc0ZNM3YtZGUxYTI2NnZPaWxLazNkT1ZzUE95VUN5MFpwdmZTbC1WWHFYLW1yVTFwMjZKS2t2STJ5MjVLSndUcUF2Qy10eVJPSHpqSTRjcWp6T3BXcXlORTFkczllX244WFJrZE9ROXVMcDZpM3VJQWdPcVczSFlKSFVoYmVzZ0liMjFfVGN3V1VCZy1zd1MyeWhxekFqcVdfV1B3LV9ob2ZleEp6T3VGRnBwNnF3QWtlWUxKQUJCUQ?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-11-30T21:02:03+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Record Guaíba inaugura estúdio no Natal Luz de Gramado R7"
-    },
-    {
-      "id": "d06a6ac85d79",
-      "titulo": "Estúdio da RECORD GUAÍBA leva magia do Natal Luz a Gramado",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR1hoQkF4eWVSXzRlaExpWW1SVWdQTVFQcldQTl9NMnd0UGUweExGdTFIQkJuZGJNZ1lpalQwOHZUSUdiRXlxRDJlUThnTEhmWjlLU1F5dnFfaHk2dFVYNFhZMjB2alByakdIa3VmenM2UG9KZUNlWUhFNkVRREJtVC1vRmFocHlYLWExMHVINDNjOTh6QmQwc1dpLXVsS1FWbzNMVGJJYW9heWVMbk1NNHBMZlNNZmkxWU5iRTlBSkhtclNiOGc?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-11-30T20:45:29+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Estúdio da RECORD GUAÍBA leva magia do Natal Luz a Gramado R7"
     },
     {
       "id": "b64b9d7732a0",
@@ -274,16 +284,6 @@
       "resumo": "Esfaqueado na Orla do Guaíba e adolescente morto na Restinga | Balanço Geral#shorts R7"
     },
     {
-      "id": "3a2b2e9808df",
-      "titulo": "Record Guaíba inaugura estúdio de Natal em Gramado com estrutura 5 vezes maior que a do ano passado",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZGdpS2NhYkdRV05wZl90T1FCVm4ycVQweEJ2M0lzQXBrdzY5WFpvenpzS0hLdHVzZXZZbU9sWWlGMHFmT3RicmNDWXJLRHlpZ2R4bzFaMFFVNmx5TnpIZkozNmZjZUQ5NU9UbU1fc3hKWldGWFVGdkFkakpkVm5JWEgtc19mYUJXZEpZeTA0cHRLVll2bFZNZFNzbHZwRlFLcDVJY2p6QlZ6b2tLRnRTQXA2Y01Damd5dHJLcGFlaE94eHp4NmxWSlY2ZkwwOHdQMThVbUJaT0JDQ2VMcUNmN1lIdkVqSWVsYWlReTAxVFFwVXVES05Ickp3Q2s?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-11-30T14:01:14+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Record Guaíba inaugura estúdio de Natal em Gramado com estrutura 5 vezes maior que a do ano passado R7"
-    },
-    {
       "id": "43360af1dbc0",
       "titulo": "Antiga capital farroupilha, áreas preservadas às margens do Lago Guaíba e a Lagoa dos Patos definem o refúgio histórico e natural da Região Metropolitana de Porto Alegre",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQbUpTRFhWYm0xSjFUdVBNNFhhbExUeDQtWlJOTzFYZWpoMm1BRVpFb1RMMnZxX3J5bi1FS0hkTE5WaGxVVll3Q1VLT2dXUElSaDd3UzBuaDY0NFhadW52UE1JRE94eE5xeV9aSlZVbzlpV25SV0FDN1JGc3NHcVAxOGNpOVFMNWxLd1dfTGgzRU9BYU1Gb3FERjN6TjRWMXRqZkVkWDlyTXRTMGJGemF6a29QVnBWdlFELWJXREthUEJ2Y0VNZHBVZDVsVkt3M3kxTFZpc01vZV84Q2RCMmQwUmkzMS1IZ0hhampycUV1ZEl6aHFVanJldjhyUUgwWEJTaUpvQlBtWXdCa1lCSUxMM3hvUmlGdXMzbEJ3X2g2RnRYQjhodmJ2dHdhT3NPclVZR3FjSi1JaHlsdldmbWc?oc=5",
@@ -310,18 +310,8 @@
       "fonte": "Sul 21",
       "publicado_em": "2026-11-28T18:50:00+00:00",
       "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Assembleia popular convoca mobilização neste domingo (29) em defesa do Guaíba e contra projeto da CMPC Sul 21"
-    },
-    {
-      "id": "040088c40f25",
-      "titulo": "Guaíba garante habilitação para receber recursos extras do Fundeb em 2027 após avanço na educação",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSnh5SFpEcXd5RkpxZ2dVM09UZFhickxERTlma0tMckFEdUxPY0daZHdMN2swa3VxbWpUR2JONEgwN29JWHkxMVI3NWZIdE12ZnJPU2FDd2d0YklsQm5PUDR1RnBQNnVBUjJWS0NIeHZSOHB1cDRLNkRNc1FMV2p5ZnZBekRRVlRqSFFYa1d0eWx6NlZFZmpxZ2RlY21WS1FwUzhacnZpUjMwQlRFdUxHSDRJczktS1ZpQmVqUTNQdWtzS3BOMnJoUTJHZXh3aU1lREdfd1gtS2xLaHdEdUpyZjF4Rzk2YXls?oc=5",
-      "fonte": "Portal de Camaquã",
-      "publicado_em": "2026-11-28T18:08:12+00:00",
-      "categoria": null,
       "feed": "recentes",
-      "resumo": "Guaíba garante habilitação para receber recursos extras do Fundeb em 2027 após avanço na educação Portal de Camaquã"
+      "resumo": "Assembleia popular convoca mobilização neste domingo (29) em defesa do Guaíba e contra projeto da CMPC Sul 21"
     },
     {
       "id": "3c2175fab17f",
@@ -370,8 +360,18 @@
       "fonte": "Coletiva.net",
       "publicado_em": "2026-11-27T18:19:10+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "Sílvio Silva deixa a Record Guaíba após quase duas décadas Coletiva.net"
+    },
+    {
+      "id": "8fe3d86fcaee",
+      "titulo": "Clima natalino está presente em novo espaço da Record Guaíba em Gramado",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXRMcV9lM3hKOUQzZVNOSjNneFg5blJzVUNDbW04UmZtRlNfTkJSeTM0bnNFbTdWczJ2VnJYN01XRzVYeE9vS0dBRDZxeFZoR2Zta0dxb0E5Ry0wbjU0RGw0cHJyQXFGdDI2WHBHemxnNzdKQUVfaDlsd3VlbEV2cHRnVEpMVmgzLWhJUkxyZncySERWaXNUUUZsUjlNWklISUJDRQ?oc=5",
+      "fonte": "Coletiva.net",
+      "publicado_em": "2026-11-27T18:18:10+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Clima natalino está presente em novo espaço da Record Guaíba em Gramado Coletiva.net"
     }
   ],
   "noticias_home": [
@@ -416,6 +416,16 @@
       "resumo": "Longametragem está na programação do 24º Festival Nacional de Cinema Estudantil de Guaíba"
     },
     {
+      "id": "42244fc40eee",
+      "titulo": "Câmara de Vereadores aprova projeto que regulamenta estacionamento rotativo pago em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-aprova-projeto-que-regulamenta-estacionamento-rotativo-pago-em-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "A Prefeitura ainda deverá sancionar a lei e abrir o processo de licitação para a contratação da empresa responsável pelo serviço"
+    },
+    {
       "id": "e50cccbcbe71",
       "titulo": "24º Festival de Cinema Estudantil reúne produções de mais de 100 países em Guaíba; veja a programação",
       "url": "https://www.reporterguaibense.com.br/noticia/24-festival-de-cinema-estudantil-reune-producoes-de-mais-de-100-paises-em-guaiba-veja-a-programacao",
@@ -424,16 +434,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Exibição do filme Uma em Mil, de Tiago e Jonatas Rubert, será nesta quarta-feira"
-    },
-    {
-      "id": "cff521e7bd3f",
-      "titulo": "Frentista, vendedor, eletricista e mais: Sine Guaíba oferta 19 vagas de emprego nesta quinta-feira",
-      "url": "https://www.reporterguaibense.com.br/noticia/frentista-vendedor-eletricista-e-mais-sine-guaiba-oferta-19-vagas-de-emprego-nesta-quinta-feira",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
       "id": "022b31884c16",
