@@ -1,26 +1,8 @@
 {
-  "gerado_em": "2026-12-03T06:15:22.104200+00:00",
+  "gerado_em": "2026-12-04T07:31:21.613681+00:00",
   "fonte_oficial": "https://www.diariomunicipal.com.br/famurs/pesquisar",
   "entidade_famurs": "963876",
   "editais": [
-    {
-      "id": "a241473a65d1",
-      "titulo": "Sine de Guaíba oferece cerca de 30 vagas de emprego em diversas áreas nesta semana",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX2tXbHQtc3ZtUTN6cE80UXJrZXpab2pqY2RhZ2dEOVFXNEZQUS1DbWhoMmpMOWQtUENvYXI4MnNLandycFptd3drUTdWSDEyUDVxREhEcHdMLWJsUS0xaTUtaTV3TEZwcWc4SU1GdFpDM1RQSDZMUWNEenlWU29kZGV0cjBFY0tfLTk4YklNNFIzdUJON2dYZ3ZBazZ6eHNKQ1FVOVpac0REUUwtTGk1ajZiN1I5c0dOTFZTZWlRem5JUlJSV3c?oc=5",
-      "fonte": "Repórter Guaibense",
-      "tipo": "vaga",
-      "publicado_em": "2026-12-01T19:20:00+00:00",
-      "feed": "vagas"
-    },
-    {
-      "id": "aa26f6cd84b1",
-      "titulo": "Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana; veja a lista",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2hwRlZwd21ncHZ5c2UzUXpxeEw4Z0Jpdmp5S0dMVV9HVndjbEZSNlcwTUFGcmZaSEVFSFZHOXFYcUN4cVEzQnBIR0xCTHRvQ1lTYW1KTjdrYTI1Vzc5MUZ1aUsybFBSbktxU3ZHcmFZb2dDUm12T2F2RlIzeV9mMS1UdDZ4WmVSTU16dDJfS0tkdzdRd29CdHNVcFR5aGlVYlk1Q2Y5X2h4dHdSYUd1c2UzUmp0NzlFVnNZ?oc=5",
-      "fonte": "Repórter Guaibense",
-      "tipo": "vaga",
-      "publicado_em": "2026-11-10T08:00:00+00:00",
-      "feed": "vagas"
-    },
     {
       "id": "5070eb82a295",
       "titulo": "EDITAL COMISSÃO ELEITORAL Nº 003/2026 – GUAIBAPREV EDITAL DE INSCRIÇÕES PARA AS ELEIÇÕES GUAIBAPREV 2026 — Diário Oficial dos Municípios do Estado do Rio Grande do Sul",
@@ -29,24 +11,6 @@
       "tipo": "diario",
       "publicado_em": "2026-11-04T08:00:00+00:00",
       "feed": "famurs"
-    },
-    {
-      "id": "1d8c9bd9184e",
-      "titulo": "Prefeitura de Guaíba presta esclarecimentos sobre suspeita de fraude em licitações",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ09WZWxsMGZEMS02dHlZbkpWSVBDVW4zUVNsZ0JmSXFLcFd5VkJrMml0WUVtOTg2RTFtR3FCSTNTRnQxYWkzVV9nYkU4eExZRzFnSElkRGVSdDRPU1hMTGpsSElBSG5mb3ZMdEp0SE43YzdQVTFzaDR1OW42VF93RmZUYVExb3g1bVF1bjA1M3BlSkpxR2xINXltaGlNMHFYZEh5S2g4d29wOXRxcjNWSVdPcXZybk5PZXJnVmx5RF85MWlDaVE0ZHEtN0sxdmRqYmtMVWtIdWtIWERhN0VfbHdUcDZWOTg?oc=5",
-      "fonte": "Correio do Povo",
-      "tipo": "licitacao",
-      "publicado_em": "2026-10-26T07:00:00+00:00",
-      "feed": "licitacao"
-    },
-    {
-      "id": "f800d04d1d56",
-      "titulo": "Operação Pseudographos: Fraude em licitações de Guaíba é descoberta após IGP identificar certificados falsos",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQWEZFZVdpbG5BLXhzQ0FIZEptb2w3aFN2RVlaTnZZcHJyMGU0RmNQRzVPRl9iSldwREFsd0RFQ2x6cFFJLVhJTTRocF9taURjeEN2ZGZFbExRM1ppSUNCWFFTUlZwWnZYa2lzRmtDZ0J4RVFKSUVDY2RWV3ZvdWdxLUhzTDlwdU1CV1l2ZV9pRDZFdkw2SnFOTW93d1dfU1d2d2h1bVJHVDlzSFJkenlRMmlwZU1zVUpjdEtnWW5lRDNvbVZpa2pPWTFDOE5iNk4tMFhWbkpYVlpuNjhPNHdwTTJPc2NkaExJSU9DR2cxUTJnSTFZdDBTZ3hUT2pibllFRkwxb3JLUG85RUYzYllycFdmdGFGTVhkYXpNMkZZbE9sRW9qXzYwdkhn?oc=5",
-      "fonte": "Terra",
-      "tipo": "licitacao",
-      "publicado_em": "2026-10-24T07:00:00+00:00",
-      "feed": "licitacao"
     },
     {
       "id": "549fa78e43fe",
@@ -58,58 +22,94 @@
       "feed": "concurso"
     },
     {
-      "id": "b27541baff2c",
-      "titulo": "Polícia Civil cumpre mandados na prefeitura de Guaíba por suspeita de fraude a licitação e pagamento irregular",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbXlhblNmNnVEU2RwY3EyVGVHWEUzVTdFc2JxRGFPTnFYdERyU1BMc05ka3BqZWVWVkd6WlowVmhCdUhUbkk2Snh3Tk40dXN4TnlybG1Vc29ZUzl1S3Vkd1hQdDNjRkJhNjVjVUFxbTZsUWhfMjFEY3Y5a2laWXJSVjgtTlE5cGtZOXZMSnZrQUZnWTZuUllPM0FvaUt0b2g0bWZ3blRMN1d6WDFfNlRJSVBSNXp5T0VaRm40X1E1N1AtNUZ0RFZCTHVOc1RVTW1pcHlNakxQVXhDeXV3aW1fOWxxVHJSRHIxbVdDVGZsazVzUXNMZEVFc1pJckxTdWpvMmlEUzVwZEdKOHVOMHN0bzQ5dkVsMDJrbWthdF8wSFRFaWdTTUE?oc=5",
-      "fonte": "GZH",
-      "tipo": "licitacao",
-      "publicado_em": "2026-10-22T07:00:00+00:00",
-      "feed": "licitacao"
+      "id": "d3c2091518bd",
+      "titulo": "Estão abertas as inscrições para a segunda edição do concurso de fotografia \"Olhares de Guaíba\"",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd0JDLU5oLXJTSkctTGtFZXgxLXZnUkh6bjBBSWlYSnJ6YTlzTkFrcDJJbGZyWko3aVZJQlJKZ1QxbjdMVUYxNU1hMElrSlZnY180cTlfNHpuUEhzTjVVQlFRQzFXd0szN2JYOC1UazhxbWlMWm15VU8tUmw4Z1V6ZFZQbTVtMFNqajVpcERDNFZyYkpVWGtqYkNoVTBPcndDWGZ6RGJ6SWZBSk9sR0NQalFBNEdLblFnWi1JNHNwSkpYREg3eWt6Z2cyUFRKd0FCMU1naQ?oc=5",
+      "fonte": "Repórter Guaibense",
+      "tipo": "concurso",
+      "publicado_em": "2026-07-16T07:00:00+00:00",
+      "feed": "concurso"
     },
     {
-      "id": "fdbdab402759",
-      "titulo": "PGM e ex-subprocurador de Guaíba estão entre os alvos de operação que investiga fraude em licitações",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOY0kwcGxWX0dLV25TSWJQTEhMbnp5cF9NRmtKRW1iaGJ3Y2h2eHVfSWVxUXV5d0Z5ck5SY2x0eWpfb0hwdlhZU0Jtc1FXeWFuZlVqa0JLc1Q0eEQtS0M5WFR0c3h1ZGNUTjBpVGVlRFZXWF9PSWpGZUh1T0h3ZTJsckJSUENJSzhJcWRRdGRzX1JnaVk3MG8tZGFfcTNzb3NTNGI3R25OSWZSUkt3MjNIcm43MkVfOVBLczIyVU9pTzkyUUVBUWs3WEtxWmY1Yk5SZ1l1WGllejljYVFsWUZtdFlkZjZINFpJQjdROV9vdUZfd3hWdktUNW41b3hId1U?oc=5",
-      "fonte": "Correio do Povo",
-      "tipo": "licitacao",
-      "publicado_em": "2026-10-22T07:00:00+00:00",
-      "feed": "licitacao"
+      "id": "2af13ba036a9",
+      "titulo": "Oratória e Emoção: Guaíba celebra os talentos do 4º Concurso Escolar na Câmara de Vereadores",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDRDejcteUppeGdvODF5c1VsczZOR0hITkxMaFJnMS1ESmhyTHdPZWdPTnBnMTgyUkYwWjFLaHJjTlBXbENpVFVuQURpVFVpX0R0RjAtOHZJODRIRk05bV96ODhZbXJOU3Z5cGxXRktGLWt0dVpJeGV3eVdoeGFLLUV4N0d1YmNZd3l1Q004cU9GT1U2amgzSkNqX3ZTZU8xRlZqR1ZWYkM0WDEzTlAwNlFmSQ?oc=5",
+      "fonte": "Portal ClicR",
+      "tipo": "concurso",
+      "publicado_em": "2026-06-27T07:00:00+00:00",
+      "feed": "concurso"
     },
     {
-      "id": "2409cd9d13b0",
-      "titulo": "Polícia Civil realiza operação para combater fraudes em licitações em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDd4cDlmMDlUWGxHeVFEdVd6WkhuVGZHRngtZ2tUSXpaWEpmUG96U1N2RHA1Y2l2RVhmZXdDcmd1a1pFRU1WTjdNUG9Qdlo2ZDd3dm5ydldnd0NnaHZPaTE4eU5DWXBUeWF2NXNBemhJZm5GVmlfUmVGN1FrTnR1bGxfS1VmRUwwbklmRmlva3ZkdFpFajVfSVBnbnhKQXVrdlQw0gGoAUFVX3lxTE0zeTFIX2psb3lKXzA1RG1OLWVVaGpMYm04cEt3SGlneDJGY1pmVjdneUZkb0VyY0RaQUFMSkF4SDdhVkIzblAwY1dtdWRoLUk0YUlEenhyRjZWNGxLQkVTV0NTUlJ2VEFaOEo1QzN4d2ZEOFBLNjRIWUliODI1dm8zOWxMcjU5VVMtMGJfWW9lR2x0WVpvSmdIaF95SnJMQVVDcE16NEI3bQ?oc=5",
-      "fonte": "Jornal O Sul",
-      "tipo": "licitacao",
-      "publicado_em": "2026-10-22T07:00:00+00:00",
-      "feed": "licitacao"
+      "id": "0dbcc92cd927",
+      "titulo": "Guaíba lança edital de R$ 1,5 milhão para projetos voltados a crianças e adolescentes",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa3M5UXVob3JwbnczZU1fZ2xOYjNJakRUS2U4dG8xZW5PNUdzak5FOUxFRXRUYm93djRxQ2VwUGJfMzdfVVVucjM0ekMwNzNIeHFPbTZHSjJxU1BDUHFxM3RlRmFSMjdnZzZiMXM5RHBWSTNUaEo2d01nX2xQWG5mekllUjlhWU1US3h0WjZkTncxZGR6V0lPT3k2SGZhQzV5R1lVSGQ0WHFHU25aYk5XRmJLUXV5VDlvWnpTMUlaQmdLd3Y5RE1FVQ?oc=5",
+      "fonte": "Repórter Guaibense",
+      "tipo": "edital",
+      "publicado_em": "2026-05-15T07:00:00+00:00",
+      "feed": "edital"
     },
     {
-      "id": "093477ad53df",
-      "titulo": "Polícia Civil investiga suspeita de fraude em licitações em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLMVVYUEtDSkZpOE1SWHgxbVJFaDlxaW90YzUyUWdzSkRJX3hsYlk0bXlXMFNRSnI5YzV4dmZoTk9fRGllVXJwUDZmbHJPbGtlMENYZTBKSGF5OHhUbVN1MnhDdWE0X2NZY0pIZm1FbmlDdFN5d2J1Vjd2dVFLX0k?oc=5",
-      "fonte": "Acústica FM",
-      "tipo": "licitacao",
-      "publicado_em": "2026-10-22T07:00:00+00:00",
-      "feed": "licitacao"
+      "id": "d3131a89b6d1",
+      "titulo": "Rotary Guaíba e Secretaria de Educação divulgam o 4º Concurso Escolar de Oratória",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFhxakQwUmZLRzhCVGlEOGQtQmcyX2VlcjkwRVEzNXVWaFYzTkRjaUFFbEdVQTVlS25JQ2d3U0lDM0d6TUhZcUduX2c1SmVTSW9HY2U2R2tLZXN0SFpNUlA2VWVRRHVsV3p4SVE2bVkyYnBQeGhHeVF0OE5UclJkTXRGTUxQV0FwY0tuZXAzZEJ6cEZGUGJwRmJFWXEzQVdJaVJvcEFUb0N2WUFmbzdqbGp0ZFprUFFqdFZyLVRtTWZISGM?oc=5",
+      "fonte": "Repórter Guaibense",
+      "tipo": "concurso",
+      "publicado_em": "2026-04-23T07:00:00+00:00",
+      "feed": "concurso"
     },
     {
-      "id": "40529c93f744",
-      "titulo": "Operação da Polícia Civil investiga suspeita de fraude em licitações na Prefeitura de Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQandfMmVlZ2pRcHBra3Zjb0pMaHNad0M1UklZaUMydUg3NzMzT25QQkhBZlNBVy1xSXo3Q3JDTnlNWGNpQ0RFTHJUdGRYS2FPLXRVQ0dPemZKZW1PZXNib0F6V01RZUdlSndGS2pMNTN4MmhkYlp3UUdRN1liYkhoLVdSTDU0V0RsLVZFQWNSMGdmT3hlQkJBcTBQZ3U2VlhLcDF0ak1SWnJEWlJBcnhROWl0Y09MLWd2dnZHVVllb0dUY0FIalRjLW95VjJMTmlvWHhJLVFHazFjbFY5VUNQcFRKWm9odkcxZ19QcHh1cjJ1ZGYt?oc=5",
-      "fonte": "Correio do Povo",
-      "tipo": "licitacao",
-      "publicado_em": "2026-10-22T07:00:00+00:00",
-      "feed": "licitacao"
+      "id": "1e782ffbecf3",
+      "titulo": "Lançado edital de licitação para revitalização da orla do Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1FSUGM4S2VFMjRMLVRoVHY0dVI2RjdlZ1BvYWNQWjROTGoyUjIwVEsyRmt5QktvLVpzQWdjbTEzek1ITTZpdXlaZmRQak9lcVJZOVRQblZ5TXgyaUh4TjZaLWFEWWg0RFlSOVBETlJmQUVaeEJWUTFLU1k4REJBZkROcDJvQ2lYY2N4dFNwV1NmOUN4ZHg1d3ZCTQ?oc=5",
+      "fonte": "Coletiva.net",
+      "tipo": "edital",
+      "publicado_em": "2026-03-10T03:14:20+00:00",
+      "feed": "edital"
     },
     {
-      "id": "22595aedd134",
-      "titulo": "Operação da Polícia Civil mira fraudes em licitações e pagamentos irregulares na prefeitura de Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX1B1NDNzTU5mOFgxNFExeFhoWmRCTDBLdGYyRkxycEhfTDBwUFFCSU1XQW9iRVZ4X0I0SFRuN3NYakxvM2o1cnF3SDVILU82Rkw5Wi12WE05TTVubVpzLWFQVjRtRmhqWEdLNjdfN3lRS0p1eF9OY0Q0RFV6ZmZwS1NGNElZSGpSdlY4RFYxTGFMU2tYaG4zUEt3REsyNTNyQ09sSUhHaHllQUFuRkxQWkdVcC01dktOejVNUzBmY0stc2RYYXdhYmtJLW5qWjhwWm5wLU9qNVNabDRh?oc=5",
-      "fonte": "Porto Alegre 24 Horas",
-      "tipo": "licitacao",
-      "publicado_em": "2026-10-22T07:00:00+00:00",
-      "feed": "licitacao"
+      "id": "6b6985b772d3",
+      "titulo": "Concurso Guaíba: pregão para escolha da banca é suspenso",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51U2xqOEVYUkNjUGRqVlJSNGpCeG5DV0JfeUlxUVhMV2ZiTGZQTUgxYy1GRm5jc1Fhb1FlV0x5UHNNbHpFbzl3LVlrdEdkOXhDTk9vbW1TbEtDMmV0b2pmSG01RDFtREZXekhPUC05dzJwRDZvMXhNSHhR0gF_QVVfeXFMUG9ZdVV4X1drMVBOZDBBME5JQ3hKQTRCemtpWG1lS1NRTWMyS1hCdU9ZdUNNNnBBeHhhTFpWYUZsWnhsdnlUcnltbDBXU0w0MmlLWVVKN0xZMWRyUzdTRjhJT2prbVdiUWRYSDV1NG5MSVoxMDVzMDQ3U1hVVFN4dw?oc=5",
+      "fonte": "Estratégia Concursos",
+      "tipo": "concurso",
+      "publicado_em": "2025-12-10T08:00:00+00:00",
+      "feed": "concurso"
+    },
+    {
+      "id": "9e2d2a0a0651",
+      "titulo": "Vencedores do 1º Concurso de Fotografia de Guaíba são premiados",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWFKMndlNUNrUVFCeDlwZVR2U2x0eE9JbUppTHp0c1NoNFBXa3RrcFEzY2RRM0twNHo1TXZWeGRDOFZRQ2UzODJuV1M3ZWxkZVlERE1KMUxwbzJQTF9yME9zYlltZVFfclYxUEdEN3dPWjduWlpaRnZ4d0RkVWxIelNfaDBieUpmT2I1OGk1OFppNGJSWFVj?oc=5",
+      "fonte": "Coletiva.net",
+      "tipo": "concurso",
+      "publicado_em": "2025-11-04T08:00:00+00:00",
+      "feed": "concurso"
+    },
+    {
+      "id": "0f1cb4feb4a3",
+      "titulo": "Prefeitura de Guaíba divulga resultado do concurso de fotografia “Olhares de Guaíba – Rumo ao Centenário”",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM29sQU1fdEVYdU5zQjMycldGOEV0QjJmYzVUdjFleFYyNG1pX09SRThPTjZkS3o1MUJ1UTU0WmFmMGI0bEVzbUZYNkNRUWZSNzF3RVpuc0huNFVpdGhfX2luaEdIbE96LU5HYVctbktjMlV2azdqVW11VEVHaDlrNzdTdFJiSzFISHktaHpKVzVBdTNYZm9vTVJTQ1hLdnBFSFdfdnMwYUtpenpETU5rdUwyOE1aQ3pYdnJhbGJXZW4yd0RkMFdIWUZMQm1oQXV5akRJdHZnU0RPSGZXbnRr?oc=5",
+      "fonte": "Repórter Guaibense",
+      "tipo": "concurso",
+      "publicado_em": "2025-10-09T07:00:00+00:00",
+      "feed": "concurso"
+    },
+    {
+      "id": "68aea40d6240",
+      "titulo": "Concurso PGM Guaíba RS: banca em fase de contratação!",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53dmFXdzVtMXFnSlg3WWU2NHIwNzQ4Yjg1ZjZscTUzeG9Wb2xMVVRPSWdzNXlUV2JLNnRSSzBxVTB6RWdHRXgtRF9LQXJwcTdzZGphN3VxWnUtOTNyTkFTcjh0bjJSbzQ?oc=5",
+      "fonte": "Estratégia Carreiras Jurídicas",
+      "tipo": "concurso",
+      "publicado_em": "2025-09-19T07:00:00+00:00",
+      "feed": "concurso"
+    },
+    {
+      "id": "7e89c979e573",
+      "titulo": "Prefeitura de Guaíba-RS abre vagas de até R$ 5.794",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGgwRFNycy1vSG1uRFVxY3Z6T1U5NE1nSmZ3OGZxb2d1akNYVHFwSXl6TDNCcTctTkpLSmplV1Q4U0ZSVVNOY3J5Y0t2RzI1MDhJMS1wRkQzc0FaZVFjWjJlbDNoSXZuNnNCb08ydXp6VE5mSTZraUdtaHcxSDFyM3pUSGx3VUI5YmNSRGJfdnRHb2JzWm15dFJIUkVYWmlQQmdOQU5MRDByQjZWYzVNUThFNTJRdVU?oc=5",
+      "fonte": "Ache Concursos",
+      "tipo": "concurso",
+      "publicado_em": "2025-09-01T07:00:00+00:00",
+      "feed": "concurso"
     }
   ]
 }
