@@ -1,13 +1,13 @@
 {
-  "gerado_em": "2026-12-05T04:44:49.962963+00:00",
+  "gerado_em": "2026-12-05T13:49:39.709181+00:00",
   "fonte": "Nível Guaíba",
   "rios": {
     "guaiba": {
       "nome": "Rio Guaíba",
       "local": "Cais Mauá, Porto Alegre",
-      "nivel_m": 0.61,
+      "nivel_m": 0.43,
       "cota_inundacao": 3.0,
-      "data_hora_medicao": "2026-12-05T00:15:00-03:00",
+      "data_hora_medicao": "2026-12-05T09:15:00-03:00",
       "status": "normal",
       "fonte": "Nível Guaíba",
       "fonte_url": "https://nivelguaiba.com.br/",
@@ -18,9 +18,9 @@
     "jacui": {
       "nome": "Rio Jacuí",
       "local": "Dona Francisca",
-      "nivel_m": 2.27,
+      "nivel_m": 2.31,
       "cota_inundacao": 7.5,
-      "data_hora_medicao": "2026-12-05T00:45:00-03:00",
+      "data_hora_medicao": "2026-12-05T09:45:00-03:00",
       "status": "normal",
       "fonte": "Nível Guaíba",
       "fonte_url": "https://nivelguaiba.com.br/donafrancisca",
