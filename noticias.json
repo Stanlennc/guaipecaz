@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06T02:58:17.657650+00:00",
+  "gerado_em": "2026-12-06T12:53:11.540407+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -164,6 +164,16 @@
       "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
     },
     {
+      "id": "a6d8d83722ea",
+      "titulo": "Centro de Educação Adelino Borba conquista quatro premiações no 24º Festival de Cinema Estudantil de Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ2dkbDhpRGI2TWpuWVRCNU85Vmg4MUxZR1ZUcE5RS2psRTNvRktmV3BOSHhJdzE4S2t5X01tQlZJZmdsWEZFRjlFajlCRU50VUR4SzVNMWpPSTlsYkZFRXpsMjJzWXp4LW1kcGhJSE1SN1BycjRfUU9UeEk5Y3J3QWQwUnlrc0d0cnE2dV9ZVlZ6SEZBS25zbm1zNGo1c255NzF6d0hxZlZlcWJpakVRa2x2YnYtbmRIc09YN25kWEhhaEhIU0Q1UTJSbWNOd2tsQ0xPaGRR?oc=5",
+      "fonte": "Prefeitura Municipal Alvorada",
+      "publicado_em": "2026-12-05T18:46:19+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Centro de Educação Adelino Borba conquista quatro premiações no 24º Festival de Cinema Estudantil de Guaíba Prefeitura Municipal Alvorada"
+    },
+    {
       "id": "e2fc1eb8298f",
       "titulo": "Câmara de Guaíba aprova projeto que prevê pagamento do 13º salário de servidores por empréstimo bancário",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbGpJeHBVd0t4c3djUHJNS2FWcDRVeFFCMm92T1dmdE5JbTc4ZHp5ZWtvLVlVdmV5ZHlvdUxVcTdVc0FoWUQ5akpfT3U2NEJGaTJTZktIWVN1WmwtOFJtTDJZYkFjcVA0MWdDenh5UGdUZW9UZl9QcklUdWRwN2F6SHcxcGNmTmZKZTMwNDk4eWt4S1VrdWVsbDk0dHE5eWhpbGQwWkVpb0k2LWVGNWVkSFZyWGZfZjhPQ0dyODM4RWNKRGZmTkw4M3lUQVk4RjF3RE5pcWV5a05HS3ViODdxeERGTWNTWVUwVURqMnI3Skg1Wkh5ajVVSUVMV0o0RTFuRno1am4xeEp6ZlBHbHBuT21yNmhxa0RjaXJ0Yg?oc=5",
@@ -294,16 +304,6 @@
       "resumo": "Turbidez excessiva no Guaíba pode causar instabilidade no Sistema Belém Novo Prefeitura de Porto Alegre"
     },
     {
-      "id": "2778db96ee50",
-      "titulo": "Melhorias no sistema de captação de água reforçam a segurança do abastecimento no verão em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX21NNG83Y20yU21HcmpBNldmbU1aYXp3Q0NoZl9WXzRXdWNVU1JKalhaQWZGSjVUNkhaeDNxeFhfcHVFYjN4b3NVNnlnWGlNTmstemNHTm5UY0xaUmlNbjJYeXlRSDliMjdsQ2NBd09faktmZkFyMzhsMkI4S1huMnJsLURHLXNkSkowekRkUmRyZ1hUdHFOa0pqRlNuUElLWTBaaFUzUEtDME5GT0RGMDc2cVM0M2V1ck5GT1RzYkZudw?oc=5",
-      "fonte": "CORSAN",
-      "publicado_em": "2026-12-01T20:09:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Melhorias no sistema de captação de água reforçam a segurança do abastecimento no verão em Guaíba CORSAN"
-    },
-    {
       "id": "44d121ddb50e",
       "titulo": "Assembleia reúne 150 pessoas em defesa do Guaíba e contra projeto da CMPC no RS",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVDY4MGF1dWJFX3VpOG1uUFpKNEVuREF3ZE80ZjdSWW53Vno1bnF6X0ZlcDJoTF9UbTd0TTJXZTMyQmJlSmwwUFhJOVdwdktna3B2bV9jWmlIbFdHa3E2RXlwa2xVWFE4MlhqNnJKUmFPMEk4MGY4QjJndmRkY21XTkoyM05WLUdxWGY1eHExTnpRNXBfZ3A0a2dXWXRBX29XRlJhSldtOGtHWTJZN3djaVRYSXh0OUE2T3BEY29GblY?oc=5",
@@ -320,7 +320,7 @@
       "fonte": "GZH",
       "publicado_em": "2026-12-01T13:46:14+00:00",
       "categoria": null,
-      "feed": "gzh_metro",
+      "feed": "recentes",
       "resumo": "Diretor da CMPC Guaíba fala sobre projeto que altera área de Reserva Particular GZH"
     },
     {
