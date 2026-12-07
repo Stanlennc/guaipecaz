@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06T21:37:37.672510+00:00",
+  "gerado_em": "2026-12-07T02:59:51.712276+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -104,16 +104,6 @@
       "resumo": "Clube também reconheceu João Ovalhe como Rotariano Destaque do Ano"
     },
     {
-      "id": "f435932e6e49",
-      "titulo": "Câmara de Vereadores de Guaíba aprova auxílio-saúde a servidores e agentes políticos",
-      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-aprova-auxilio-saude-a-servidores-e-agentes-politicos",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "O Programa de Assistência à Saúde Suplementar prevê o pagamento mediante ressarcimento de despesas"
-    },
-    {
       "id": "42244fc40eee",
       "titulo": "Câmara de Vereadores aprova projeto que regulamenta estacionamento rotativo pago em Guaíba",
       "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-aprova-projeto-que-regulamenta-estacionamento-rotativo-pago-em-guaiba",
@@ -122,6 +112,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "A Prefeitura ainda deverá sancionar a lei e abrir o processo de licitação para a contratação da empresa responsável pelo serviço"
+    },
+    {
+      "id": "f435932e6e49",
+      "titulo": "Câmara de Vereadores de Guaíba aprova auxílio-saúde a servidores e agentes políticos",
+      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-aprova-auxilio-saude-a-servidores-e-agentes-politicos",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "O Programa de Assistência à Saúde Suplementar prevê o pagamento mediante ressarcimento de despesas"
     },
     {
       "id": "386381eae165",
@@ -406,16 +406,6 @@
       "resumo": "Clube também reconheceu João Ovalhe como Rotariano Destaque do Ano"
     },
     {
-      "id": "f435932e6e49",
-      "titulo": "Câmara de Vereadores de Guaíba aprova auxílio-saúde a servidores e agentes políticos",
-      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-aprova-auxilio-saude-a-servidores-e-agentes-politicos",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "O Programa de Assistência à Saúde Suplementar prevê o pagamento mediante ressarcimento de despesas"
-    },
-    {
       "id": "42244fc40eee",
       "titulo": "Câmara de Vereadores aprova projeto que regulamenta estacionamento rotativo pago em Guaíba",
       "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-aprova-projeto-que-regulamenta-estacionamento-rotativo-pago-em-guaiba",
@@ -424,6 +414,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "A Prefeitura ainda deverá sancionar a lei e abrir o processo de licitação para a contratação da empresa responsável pelo serviço"
+    },
+    {
+      "id": "f435932e6e49",
+      "titulo": "Câmara de Vereadores de Guaíba aprova auxílio-saúde a servidores e agentes políticos",
+      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-aprova-auxilio-saude-a-servidores-e-agentes-politicos",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "O Programa de Assistência à Saúde Suplementar prevê o pagamento mediante ressarcimento de despesas"
     },
     {
       "id": "386381eae165",
