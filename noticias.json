@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T17:40:58.701019+00:00",
+  "gerado_em": "2026-12-09T03:14:46.124376+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -164,14 +164,24 @@
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
-      "id": "233a172ee9ab",
-      "titulo": "Relatório de balneabilidade aponta quatro pontos impróprios para banho no Guaíba",
-      "url": "https://sul21.com.br/noticias/geral/2026/12/relatorio-de-balneabilidade-aponta-quatro-pontos-improprios-para-banho-no-guaiba/",
-      "fonte": "Sul21",
-      "publicado_em": "2026-12-08T13:19:12+00:00",
-      "categoria": "Geral",
-      "feed": "sul21_direto",
-      "resumo": "O primeiro relatório de balneabilidade do Guaíba da temporada 2026/2027, divulgado pelo Departamento Municipal de Água e Esgotos (Dmae) nesta terça-feira (8), indica que quatro dos seis locais de coleta estão impróprios para banho. A conclusão é resultado de análises feitas no período de 5 de…"
+      "id": "76642b7c2d2f",
+      "titulo": "Dos cinco pontos do Guaíba analisados pelo Dmae, apenas dois estão próprios para banho",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNekxsRjRhdG1nMjI1U3Eya2lWazZOdk05WWtzX0I4MVNuZEQzUm1fOHdjOWc1S1ZnOVZuUHZkaV8zNVc2blBoTUJGM0FaVVRpQ0VzRHlTaWJMbHVOWVhmN21lcC15Uk9zMUxVd3VhU2YxZVlQOTJuTzBJUi1nMHNtR1NaNUtwUXRsdWtrQnlkZ2RaMFlHSG90cHpDQ3J5RVBFaDJBYmJKc3dDSHljdVQ5RkNrUlZweG9VeG5rV0xPckxBN0Z4UHFjVGRIUWloalk?oc=5",
+      "fonte": "Correio do Povo",
+      "publicado_em": "2026-12-08T20:52:08+00:00",
+      "categoria": null,
+      "feed": "correio",
+      "resumo": "Dos cinco pontos do Guaíba analisados pelo Dmae, apenas dois estão próprios para banho Correio do Povo"
+    },
+    {
+      "id": "3f96fc5d041b",
+      "titulo": "Porto Alegre: divulgado primeiro relatório de balneabilidade do Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSUtZQ2hTNEx5Ni05RWMzNjhaanlUYzg3NXFqM1Zaa3doR1hIMlEyRkdLeGo0YWFIMFBnSTNCM1A1YktsZEFIelRVR0E3bDlaLWQ2emtxQW9Ka0w1UGJVQkc4SVlSTHI5bzBhZFVuajI0amhPSFlCN2s3Q2Q0QTRVaVN2YTlEdzdtR3YyZWdVSGRjZEJ6QVpJVUxPYUNCZWF0cHltQS1WeGFnUQ?oc=5",
+      "fonte": "Agora RS",
+      "publicado_em": "2026-12-08T18:25:34+00:00",
+      "categoria": null,
+      "feed": "google",
+      "resumo": "Porto Alegre: divulgado primeiro relatório de balneabilidade do Guaíba Agora RS"
     },
     {
       "id": "ee9474bfed70",
@@ -180,7 +190,7 @@
       "fonte": "Portal Arauto",
       "publicado_em": "2026-12-08T16:12:00+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "1ª DP prende foragido de Guaíba em Santa Cruz Portal Arauto"
     },
     {
@@ -188,7 +198,7 @@
       "titulo": "Pesquisa da Unisinos revela impactos da cheia de 2024 no Guaíba, Delta do Jacuí e Laguna dos Patos",
       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPZHIzMmZMZ0hkQ05LM2JtTy1xR1I3SmpheXp4RkVsdFpMT0ZHSk1yWHZIZmxuWmxSUTJ1d25iQzF6elZmUE1HczQ1UVdsNWVFdENKWjJvSXNlWEp6VFpHeUo2SWt6WTFHMmdxUDBYZE5YS3E1ZFlLYy1uYl9ZclNTbVJFZVBuLVh5MDM0cHJsV0RTaEF6djhodkF6bFpHcXl1eFo1eGxRRUxNWHpsOFN3NW9DWnpsU0FEV082ZkZuNFVCQTJzRVYzODdvUnQxdU02N0tBcHgzYTFZaF9zZkxhUU9BX0lKUVFCdEFOdWgzMzBXeDVEbDBicEdJdDhYazdhN2RHMDZ4Xy1jTDZfRkYwVGZqaVFOSS13ZGpCN0xRYjlqXzNXcWo3dw?oc=5",
       "fonte": "GZH",
-      "publicado_em": "2026-12-08T16:00:16+00:00",
+      "publicado_em": "2026-12-08T16:00:58+00:00",
       "categoria": null,
       "feed": "recentes",
       "resumo": "Pesquisa da Unisinos revela impactos da cheia de 2024 no Guaíba, Delta do Jacuí e Laguna dos Patos GZH"
@@ -204,34 +214,44 @@
       "resumo": "Divulgado o primeiro relatório de balneabilidade do Guaíba, em Porto Alegre, na temporada de verão 2026/2027 Jornal O Sul"
     },
     {
+      "id": "0557af927256",
+      "titulo": "Relatório de balneabilidade aponta quatro pontos impróprios para banho no Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR19ZRUhTOVNQWWRGNXJXVDVpTm54czFsM2hDRkJGSkh0d3dSdDFEM3luTjNMblVVT1ZnNER2X1JYUXNwN2cwNWxqYTBMSUVId2xWcFZOTktWWEpBQmNseW8xc3NHSEI1cHNNdHktX1hjcTdNWnVKM1YtbzV6Y1ZtVVVTNTlnM3VnbUY2WExTQ0ZGaHNla0JXbmJpTzlRRUw5UGhGM1JQTzB0Mi1wbXdMNWNSdEN5ZDN4X1MyX3VGel9sbVU?oc=5",
+      "fonte": "Sul 21",
+      "publicado_em": "2026-12-08T13:19:00+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Relatório de balneabilidade aponta quatro pontos impróprios para banho no Guaíba Sul 21"
+    },
+    {
       "id": "053119f8f648",
       "titulo": "Audiência pública sobre CMPC destaca desconhecimento sobre Guaíba após enchentes",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelNJd3RFWjhmdm1LLWJRUzFmNzdWQ3k2WkxQT09RaGQ3UkRJc0ZHOFpGRkV2S2lxc2g5Skl0cW9DQXQ2VUdOaUF4c3lldE03elNmTGVPdmFfcmxmODhPOUs5akoxUExzQmlGSUdxci1YQmh4V0Z5VEdrTzExVjlNRWtwSGI1ZUVpN2RuOHJqb01BOTVIWmRXbjFRc2JpY2U5ZFdOdWtyenRKeVJmdlQ1SjZEUEJHQklVUkFsTFZPQlloQQ?oc=5",
       "fonte": "Brasil de Fato",
       "publicado_em": "2026-12-08T12:56:00+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Audiência pública sobre CMPC destaca desconhecimento sobre Guaíba após enchentes Brasil de Fato"
     },
     {
       "id": "8be004e247cd",
       "titulo": "DMAE DIVULGA PRIMEIRO RELATÓRIO DE BALNEABILIDADE DO GUAÍBA; DOIS PONTOS ESTÃO PRÓPRIOS PARA BANHO",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWczZGZlUTFEa01oQ3kxSk9SMXRROE5LajNndlIyMFozWUJMMnpmbS1aQklSemM3ZjlQelhwd2htNmNKOFpQX1JhVlp5WE9tam1QRW12REkwbmVEYnBkYWEteUtnRW1aR2NBY2xadG44T0hrMkxmUVJseFZmS0tmRHF2dHVBZ0Y2Z1VPb1RlanRHYTZweFNQV0FrMDNkOV81eVY1b0RUZHNUZ1N2WFhVNTYzWTgyYTl2c3lWNHlSWmwtZEx2WFctQ1ExZHBfV3pCTHFtTXExRzkxLUVnY3BR?oc=5",
-      "fonte": "www.radiocaicara.com.br",
-      "publicado_em": "2026-12-08T12:50:18+00:00",
+      "fonte": "radiocaicara.com.br",
+      "publicado_em": "2026-12-08T12:49:47+00:00",
       "categoria": null,
       "feed": "recentes",
-      "resumo": "DMAE DIVULGA PRIMEIRO RELATÓRIO DE BALNEABILIDADE DO GUAÍBA; DOIS PONTOS ESTÃO PRÓPRIOS PARA BANHO www.radiocaicara.com.br"
+      "resumo": "DMAE DIVULGA PRIMEIRO RELATÓRIO DE BALNEABILIDADE DO GUAÍBA; DOIS PONTOS ESTÃO PRÓPRIOS PARA BANHO radiocaicara.com.br"
     },
     {
-      "id": "63cfe92cd0ca",
-      "titulo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEI0WTJMTVRtZ2pwRHlJTXJ1WU1VUnhfZ1JoYnYzdHlPN3RrUzRyZ3FwZmFlNUpzOFpKTG1mSS10UG9zUGJBeVJCZGNjMF9SUTBwRUk5YTUzX0xQcGRMeWJ1eDRyRVNDbWZaOGFOdjc4VWd3RFNIWGJ6d0tkSmxpR0VEUFFyVTUxaGFjQ1ZnOTdSYV9LUFRWMlNKX2RLQ3M2REU3ajE0MkxDOHBrMUo5N3pTV1JwUFd5RFVFU0lR?oc=5",
-      "fonte": "Prefeitura de Porto Alegre",
-      "publicado_em": "2026-12-08T12:10:00+00:00",
+      "id": "4e46326261ae",
+      "titulo": "Guaíba tem dois pontos próprios para banho no Lami",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGxvcy00SlhGbVUzc1h0ZnQ2UG5WNlVkUFNib2VObUZrWWlnSnFfU2staEpTeVNGLVN2OXp5THF4aVNhblFIMU1WbWFRV1YtVVFFYVZhTldES2dCaWhudlVvY2FxRGJPc2ZETUtMaEFJMzJGeHRodFZDMXV4bWNRWDJqbXdRcHc0TTNXUUY2SE1sNHM4YkkyREZyc19NT0FfREszRDVOc0dvWlk?oc=5",
+      "fonte": "Real News",
+      "publicado_em": "2026-12-08T12:17:59+00:00",
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Prefeitura de Porto Alegre"
+      "feed": "vizinhos",
+      "resumo": "Guaíba tem dois pontos próprios para banho no Lami Real News"
     },
     {
       "id": "b411082e1801",
@@ -312,26 +332,6 @@
       "categoria": null,
       "feed": "correio",
       "resumo": "Polícia Civil apreende 204 pássaros silvestres e mais de 250 gaiolas em Guaíba Correio do Povo"
-    },
-    {
-      "id": "0ffb9bf9c1cb",
-      "titulo": "Operação Libertas combate tráfico de animais silvestres e apreende 205 espécies em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSEtWRURNSTFDTUg3NndPZWtnWVRJU0JldjY3b0xtdlhDY0loRFpIVEk0Z0NSbmRGbXlDX2VmWHlyRDdScFVCeEFuVnE4ZV9FdmY0bU8xRHRjUmdNTmtpd0hmSlMwRVhFcnh4YTJmblNrNnVFYU1MZ2ZmeVlHRVh3Qnh5b1A0N0FrWUJIQTdzRkt3MUJlcjlqUFNLRURpTlZDeS1OSFRLdXV5ODNiSnUzeXRxSlQtcXNhYjlibG11M01FU3BuejMwajNrZDU1cERaXzk2Q1hEVE8xaVhVRk5nZVZoaHRwZEhiYVhCallscjZJbFBUbnBWMzIxUFJNcUpNbkx2aHhHdExSOTctNVBRMFFn?oc=5",
-      "fonte": "Terra",
-      "publicado_em": "2026-12-04T10:46:00+00:00",
-      "categoria": null,
-      "feed": "metro_recentes",
-      "resumo": "Operação Libertas combate tráfico de animais silvestres e apreende 205 espécies em Guaíba Terra"
-    },
-    {
-      "id": "1c8025870c03",
-      "titulo": "REPRAAS participa de operação que apreendeu 205 animais silvestres em Guaíba - Jornal",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnBiSDlTRy1YZk1ZWU1YMVp1S1VtTjJJMnU2NF9sX3Y5SnRkZzVTaC1BZS10M0NkXzFHVE5ESnZ1WUJKZllUdlg4OGl2ZUh3VGpsUjNKNXpHY1VNQ2J5N2Q1akhnMHY4Q29CNWI1Mld5cnN0UHRhbG5iUVV0a01paUhNREhyRXlNOUUwRVI4X2ppbnhKWHdCZUFnbG1jT01CdUs2dzc0XzhTbXBwMjhGVXQzUHp1LXR4ekJjZTJsYmRuZw?oc=5",
-      "fonte": "Jornal - Folha Popular",
-      "publicado_em": "2026-12-04T10:00:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "REPRAAS participa de operação que apreendeu 205 animais silvestres em Guaíba Jornal - Folha Popular"
     },
     {
       "id": "ebab1b266191",
