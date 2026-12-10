@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T17:38:16.235869+00:00",
+  "gerado_em": "2026-12-10T07:21:22.284120+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -84,16 +84,6 @@
       "resumo": "Uma nova mobilização está prevista para esta sexta-feira na Câmara de Vereadores"
     },
     {
-      "id": "cb22bb5bcb19",
-      "titulo": "Plataforma de delivery inicia operação em Guaíba",
-      "url": "https://www.reporterguaibense.com.br/noticia/plataforma-de-delivery-criada-por-guaibenses-inicia-operacao-em-guaiba",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Além do sistema de pedidos, o Pedidos10 contará com uma estrutura logística própria"
-    },
-    {
       "id": "e0c503a589e1",
       "titulo": "Em noite de emoção, Rotary Guaíba reconhece trajetórias e contribuições de profissionais da cidade",
       "url": "https://www.reporterguaibense.com.br/noticia/em-noite-de-emocao-rotary-guaiba-reconhece-trajetorias-e-contribuicoes-de-profissionais-da-cidade",
@@ -144,6 +134,16 @@
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
+      "id": "c494b95529ce",
+      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
+      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
+    },
+    {
       "id": "1565fa6fa615",
       "titulo": "24º Festival de Cinema Estudantil anuncia destaques da edição do centenário de Guaíba",
       "url": "https://www.reporterguaibense.com.br/noticia/24-festival-de-cinema-estudantil-anuncia-destaques-da-edicao-do-centenario-de-guaiba",
@@ -172,6 +172,26 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
+    },
+    {
+      "id": "a74ccb7e0dac",
+      "titulo": "Talismã: Thais Fujinaga fala sobre filme premiado feito em Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONERKZTVuQV9BUXVUTW9VZnN3b0xtSnV5Ym9QbEtKMHM3VXNxMzZEMnVrMU83TnJkTXpWNGZGajVWblk1QXBlUk55WkpZbDhKSWRkMk1IX2FTTHp5bjJ3Y0pUS0tsemZYM1JIQWhaaXJyT2hJaW4zeFhrcUI3b2NmRWZnMWVkTVYwLUdYcWpadDg2Q0pTOUpPMmVTb0ZOQ0taWTVKajQ3UUVtSHp3VGgtYmhIZGs2WG9OMmdTeXR4Z3Bvb1BFZ1J2OWMzM1NlWDZISF9kMGc2cFdETGhlVlR2TWdIZ0N1czAwV1N1Vk50MGdfcDRaeEJIR0NGT0FjNmlYUThwTDdJRzUxOWd0YmhURUZMWHVVdTVIa1hoLUpISVFNa3doenZOWE13?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-09T19:15:42+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Talismã: Thais Fujinaga fala sobre filme premiado feito em Guaíba GZH"
+    },
+    {
+      "id": "2cc0b4fe01dc",
+      "titulo": "Como estão as obras no trecho 1 da orla do Guaíba?",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa0hsTGE2b0tFczBySFpyQUhoU18zN1IwcjlSd0Y4Q3ItVFE1aGZCVTRzc0NxemhzcXlXRWM4dU9ZWVh3VG1fcEtZZUZwdlVydjlDSG9ISkp1UGFiYm1VSkRjTGFhQkRKTVhRQmI3eVU5RE1WbVNUTUxQZ09UcWZuMk40aVBEcXQxVHFfOUUyakVsRERYRE5FWHBOUjVSRHl1RjNYT3JpVThqZTh4RzFMTW5RVlE5T25NQUVHOV9taU04RVkza3ZxbW9wMHNSQzdjbDl6dNIB4wFBVV95cUxNdHdJcjJ4bkloRkxhTGlhbEV0emRNY0NQeDhFZm1nU1BOc2J6T3J3cUczZkx6Rk92b0VkUkFDWjFEeUNuRnp2RURNcXMxV0hJcm12aWEyTi02aG1sajVUVmZaRHptMDcwdk53X0Jkcl8xbVdrVWh5azlaSUpyV3VGQ1Fubk9XdGVqaG5uNkc0QVdHbW1BZlNMaFVkdnBXRl9kaUxuU0V3NTRUemJEMTBVS3MtME9oRHJsaEdtMm82SlFxa0d3WmpaNXE3M2FIaTUxa1ZNYjhtLUdUdHY2a2pjTjBXQQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-09T17:44:47+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Como estão as obras no trecho 1 da orla do Guaíba? G1"
     },
     {
       "id": "eee3407a41d0",
@@ -274,6 +294,16 @@
       "resumo": "Guaíba tem dois pontos próprios para banho no Lami Real News"
     },
     {
+      "id": "63cfe92cd0ca",
+      "titulo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEI0WTJMTVRtZ2pwRHlJTXJ1WU1VUnhfZ1JoYnYzdHlPN3RrUzRyZ3FwZmFlNUpzOFpKTG1mSS10UG9zUGJBeVJCZGNjMF9SUTBwRUk5YTUzX0xQcGRMeWJ1eDRyRVNDbWZaOGFOdjc4VWd3RFNIWGJ6d0tkSmxpR0VEUFFyVTUxaGFjQ1ZnOTdSYV9LUFRWMlNKX2RLQ3M2REU3ajE0MkxDOHBrMUo5N3pTV1JwUFd5RFVFU0lR?oc=5",
+      "fonte": "Prefeitura de Porto Alegre",
+      "publicado_em": "2026-12-08T12:16:13+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Prefeitura de Porto Alegre"
+    },
+    {
       "id": "b411082e1801",
       "titulo": "Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Guaíba",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcl9USXRDVXFqcnpPbzdvX0o2OXFGbURzNFhlRHNpY2dnbEtLLV9uMjd0VXJlMV9SYnNCdnhkbkw0RUw3MUJTTWJLTzZLcnRrMlA1Njc5Y01BT3ZCT1lpNFZSUlNlWmNhV1UyWWlJcE5nVmVxOXRXYlFza0FVUTFNQUVLVkhkb0FYM2NXa0RKZWl2cGkxWm5WSnVHTVdKdXBwQ3RNdkRnWkk3OHBGYVdfRmpBSE1zWHBVeFdBUTk1NXdlVmYwZGJPUnRLQ1dxQ3U3SW9FQWlfcHMyalZEVHB3?oc=5",
@@ -342,36 +372,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "Operação Libertas apreende centenas de pássaros silvestres e prende homem em Guaíba Polícia Civil RS"
-    },
-    {
-      "id": "7d138044b941",
-      "titulo": "Polícia Civil apreende 204 pássaros silvestres e mais de 250 gaiolas em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTEltMFRFYmNZQ0JuQ2U0NnE2TzVwMUlFLVdLWlNfd1JXQ1RqLWFXMVJodnZfWjltM2FGTDBYdXlkTld3UVpib25YSk9GdXR6UEdFUUM4aWdIYmZ4eFdvNWx6dDlScjhnWXNVdU9IcGhRZVpRVDJJMmRQQkVYdm5FcjE2NGFlbkV2ZVBOTUxCVUZnZUhaMkttM3RmYWNkTTBZdzFtQ0JWbWZHUWdvYmN3c2t4RF8tZ0VWMGlpOGdpMjNvNE9aeUM4SlROUUVsZ19PLXVJYw?oc=5",
-      "fonte": "Correio do Povo",
-      "publicado_em": "2026-12-04T12:03:21+00:00",
-      "categoria": null,
-      "feed": "correio",
-      "resumo": "Polícia Civil apreende 204 pássaros silvestres e mais de 250 gaiolas em Guaíba Correio do Povo"
-    },
-    {
-      "id": "0ffb9bf9c1cb",
-      "titulo": "Operação Libertas combate tráfico de animais silvestres e apreende 205 espécies em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSEtWRURNSTFDTUg3NndPZWtnWVRJU0JldjY3b0xtdlhDY0loRFpIVEk0Z0NSbmRGbXlDX2VmWHlyRDdScFVCeEFuVnE4ZV9FdmY0bU8xRHRjUmdNTmtpd0hmSlMwRVhFcnh4YTJmblNrNnVFYU1MZ2ZmeVlHRVh3Qnh5b1A0N0FrWUJIQTdzRkt3MUJlcjlqUFNLRURpTlZDeS1OSFRLdXV5ODNiSnUzeXRxSlQtcXNhYjlibG11M01FU3BuejMwajNrZDU1cERaXzk2Q1hEVE8xaVhVRk5nZVZoaHRwZEhiYVhCallscjZJbFBUbnBWMzIxUFJNcUpNbkx2aHhHdExSOTctNVBRMFFn?oc=5",
-      "fonte": "Terra",
-      "publicado_em": "2026-12-04T10:46:00+00:00",
-      "categoria": null,
-      "feed": "metro_recentes",
-      "resumo": "Operação Libertas combate tráfico de animais silvestres e apreende 205 espécies em Guaíba Terra"
-    },
-    {
-      "id": "1c8025870c03",
-      "titulo": "REPRAAS participa de operação que apreendeu 205 animais silvestres em Guaíba - Jornal",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnBiSDlTRy1YZk1ZWU1YMVp1S1VtTjJJMnU2NF9sX3Y5SnRkZzVTaC1BZS10M0NkXzFHVE5ESnZ1WUJKZllUdlg4OGl2ZUh3VGpsUjNKNXpHY1VNQ2J5N2Q1akhnMHY4Q29CNWI1Mld5cnN0UHRhbG5iUVV0a01paUhNREhyRXlNOUUwRVI4X2ppbnhKWHdCZUFnbG1jT01CdUs2dzc0XzhTbXBwMjhGVXQzUHp1LXR4ekJjZTJsYmRuZw?oc=5",
-      "fonte": "Jornal - Folha Popular",
-      "publicado_em": "2026-12-04T10:00:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "REPRAAS participa de operação que apreendeu 205 animais silvestres em Guaíba Jornal - Folha Popular"
     }
   ],
   "noticias_home": [
@@ -384,16 +384,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Uma nova mobilização está prevista para esta sexta-feira na Câmara de Vereadores"
-    },
-    {
-      "id": "cb22bb5bcb19",
-      "titulo": "Plataforma de delivery inicia operação em Guaíba",
-      "url": "https://www.reporterguaibense.com.br/noticia/plataforma-de-delivery-criada-por-guaibenses-inicia-operacao-em-guaiba",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Além do sistema de pedidos, o Pedidos10 contará com uma estrutura logística própria"
     },
     {
       "id": "e0c503a589e1",
@@ -444,6 +434,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
+      "id": "c494b95529ce",
+      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
+      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
     },
     {
       "id": "1565fa6fa615",
