@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T01:06:44.133708+00:00",
+  "gerado_em": "2026-12-11T17:39:24.244427+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -134,14 +134,14 @@
       "resumo": "A programação também contemplou homenagens a personalidades e instituições que contribuem para o desenvolvimento do audiovisual e da educação"
     },
     {
-      "id": "572917b56d15",
-      "titulo": "Câmara de Guaíba reúne especialistas e autoridades no Fórum Municipal da Esporotricose",
-      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-guaiba-reune-especialistas-e-autoridades-no-forum-municipal-da-esporotricose",
+      "id": "d8ffe2e086d0",
+      "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
+      "url": "https://www.reporterguaibense.com.br/noticia/circulo-saude-amplia-rede-credenciada-com-clinicas-alo-doutor-em-guaiba-e-outras-quatro-cidades-gauchas",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
+      "resumo": "Em Guaíba, estão disponíveis consultas em Traumatologia, Dermatologia, Pediatria, Clínica Médica e Ginecologia"
     },
     {
       "id": "667f17b9d3f5",
@@ -174,9 +174,29 @@
       "resumo": "A cidade foi a primeira a registrar feminicídio neste ano no Rio Grande do Sul"
     },
     {
-      "id": "ab018fb50c79",
+      "id": "989349ecce46",
+      "titulo": "Enchente de 2024: pesquisa aponta erosão, transporte e deposição de materiais no Guaíba, Jacuí e Laguna dos Patos",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPd2JFUUVRZDVERnE4TklKbUp4VHBxNGl5MWNfZFcxMFQwVFdSRVRyOUlEbF9rQ19EemdyT1Z4RzVXWHpGTFNzX1ZTdVNCR2ppdzNGT3ozVTVQWG95ejgyX2NrYmJOTUNMU05SVnM1NWp5aHpoQWp4SWM3a09YYms0OHFIMVY2UUo5X25GbXZTRF81SU9JLUN1T1ZRVGVwVUswNnRldmRFeTExWnRETUQ4TkstNmd3Y21Ma05YbDF1N3hDTVlwZDFJSnBVQk1OUmExZi1pa0lKNGZzWjl0Y1VtNDlWRURCZkVDQnFORzk3Vk10VUF1aGNwUTBIc3doRzBMTXR3MkVqWVF5VmxCQWFpWmRwblpyYjZDYms4azZBNllKeG1Jbl9QM01nMGllZVFmQWVnMlhyYXBGZw?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-11T16:42:11+00:00",
+      "categoria": null,
+      "feed": "gzh_metro",
+      "resumo": "Enchente de 2024: pesquisa aponta erosão, transporte e deposição de materiais no Guaíba, Jacuí e Laguna dos Patos GZH"
+    },
+    {
+      "id": "979455afb037",
+      "titulo": "Guaíba tem dois pontos em condições de receber banhistas no bairro Lami",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRE5Lc2V6eW8yYlBrdU9xODVydEsxX2g1YmVScU5hUmlfZDZfdW40RjFRUjJ1TmVfX0kyZFNVQ2FnYzZqeVZvS2hUcTJ4RmM5bjc1M2tYb3Y0alhPbG5IYUhwUk10OWczVzQ1c3lRZG5tYi16eUV3T2xJQVVZU2cwUzlxNjVKdlY2eXlqMFIzMWdLZkpxTmJWdjl5TmJZalFtZEZpSEdWVnZlY0R3cVQyTw?oc=5",
+      "fonte": "Prefeitura de Porto Alegre",
+      "publicado_em": "2026-12-11T13:13:00+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Guaíba tem dois pontos em condições de receber banhistas no bairro Lami Prefeitura de Porto Alegre"
+    },
+    {
+      "id": "12fb4a32c8cd",
       "titulo": "Congestionamento marca a chegada à Capital de Guaíba ou Eldorado do Sul",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUFlLXE2a1lHLWxESk5Ca0wxb1FyVS01T1RNVmU0cjNSQjN0NDFsa3ctTTVHX1JvZktDWEpCUVA1Q1oxLXdBRVlUazNnNnBCVkZjY21YQURqVXFhTzRXNWNab1pSbE54QnZ4YVZrYUEzcU1ySjFmSnZCQXNLVXNlZk5VV3hjd3dHTEpzQnVWRl9KeEV4akpMT2JWU0lFMVZIYU9CcWlVWUdGMkhGc1hOVGsybHQwaFVWWU5PSTZBcDZJbzhhSFNkMVNEcXJnbVJsZHdZLXczYUUtdEh3eWQwWlhVMjB6ZG42dlHSAfgBQVVfeXFMT1R1V3ZzZWxKUWVNQ1UxVWYwQ1Y4LWswUFdKVGhpWEstSmJmMjJYTzZiYWFKVmNReXJ0bm1qd3VjQnh2OWxzekl6SVFLTFhKQ3NjNzZ3LUNIU2FDdDBFV3U5UXRQSUg4RGcyaU5hblVteVk5MW9IeWpsdnRoWERyN2xhb1pEaTcwcFAyRVZ6akFhckJFNmVVV3ZLOHVDUldpYXd4Q3pjajM5a0V1azgtblFaNHZtY0RDamRGblM1UWloc0tDZW1OV0JobmFrRDBXSUZqMEFQekRLUzJBTlhBRWJZdkZuUHlBQ1JweU53N3Qzd1RYbTA0anI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVHVXdnNlbEpRZU1DVTFVZjBDVjgtazBQV0pUaGlYSy1KYmYyMlhPNmJhYUpWY1F5cnRubWp3dWNCeHY5bHN6SXpJUUtMWEpDc2M3NnctQ0hTYUN0MEVXdTlRdFBJSDhEZzJpTmFuVW15WTkxb0h5amx2dGhYRHI3bGFvWkRpNzBwUDJFVnpqQWFyQkU2ZVVXdks4dUNSV2lhd3hDemNqMzlrRXVrOC1uUVo0dm1jRENqZEZuUzVRaWhzS0NlbU5XQmhuYWtEMFdJRmowQVB6REtTMkFOWEFFYll2Rm5QeUFDUnB5Tnc3dDN3VFhtMDRqctIB-AFBVV95cUxPVHVXdnNlbEpRZU1DVTFVZjBDVjgtazBQV0pUaGlYSy1KYmYyMlhPNmJhYUpWY1F5cnRubWp3dWNCeHY5bHN6SXpJUUtMWEpDc2M3NnctQ0hTYUN0MEVXdTlRdFBJSDhEZzJpTmFuVW15WTkxb0h5amx2dGhYRHI3bGFvWkRpNzBwUDJFVnpqQWFyQkU2ZVVXdks4dUNSV2lhd3hDemNqMzlrRXVrOC1uUVo0dm1jRENqZEZuUzVRaWhzS0NlbU5XQmhuYWtEMFdJRmowQVB6REtTMkFOWEFFYll2Rm5QeUFDUnB5Tnc3dDN3VFhtMDRqcg?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-10T23:26:00+00:00",
       "categoria": null,
@@ -194,13 +214,13 @@
       "resumo": "Fábrica de aviões em Guaíba será erguida em 2027; empresa já investiu R$ 150 milhões Jornal do Comércio"
     },
     {
-      "id": "3d913a4e9721",
+      "id": "e8cabc45f774",
       "titulo": "Pagamento do 13º em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGJDOGNBZFlWeEZUMnZRaUNPelE0X3BoV2pnaWZJU29saUVHbHV0Vk9LNmdCVThBaFhmNFFLN3RlYldDa203eThVRE9sZkFZTDRSUUFFVWhQSnN3WjdIYWNRUDF6Q3RGeWxMNzIydVdZZlJnai0zOW5ld3ZKS0Vya3d1NEFjV1VIczR4alUyNm9KM2V4MGNVZVEwa2lVcDlfZWpLWnh6WVBtbzFsQmh3ZUZvONIBwgFBVV95cUxOWEU2LWIwekVMeWZ6TGRfZUJOQjFDUTROajBTTHR4VVMzSUU4WHFINlBSaEEyZnFmcGRwU0h3VVJMZGhFM0ZRZHNTaHNfb1YzbVhxbXJwdFBQX1l1U0I3aTdYbExydWhxR0pZT3J4OFFXM2lvVENHMDNJSzVuUEhjZkczcGhxVlYtZENhT1ZHbDRnMlQxLUhxbWFFeU5Qc1RMRHJUWHZMX1o0ZERHVDZVWTdOaGhiOGw2MDZaWEJidDluZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEU2LWIwekVMeWZ6TGRfZUJOQjFDUTROajBTTHR4VVMzSUU4WHFINlBSaEEyZnFmcGRwU0h3VVJMZGhFM0ZRZHNTaHNfb1YzbVhxbXJwdFBQX1l1U0I3aTdYbExydWhxR0pZT3J4OFFXM2lvVENHMDNJSzVuUEhjZkczcGhxVlYtZENhT1ZHbDRnMlQxLUhxbWFFeU5Qc1RMRHJUWHZMX1o0ZERHVDZVWTdOaGhiOGw2MDZaWEJidDluZ9IBwgFBVV95cUxOWEU2LWIwekVMeWZ6TGRfZUJOQjFDUTROajBTTHR4VVMzSUU4WHFINlBSaEEyZnFmcGRwU0h3VVJMZGhFM0ZRZHNTaHNfb1YzbVhxbXJwdFBQX1l1U0I3aTdYbExydWhxR0pZT3J4OFFXM2lvVENHMDNJSzVuUEhjZkczcGhxVlYtZENhT1ZHbDRnMlQxLUhxbWFFeU5Qc1RMRHJUWHZMX1o0ZERHVDZVWTdOaGhiOGw2MDZaWEJidDluZw?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-10T18:56:09+00:00",
       "categoria": null,
-      "feed": "vizinhos"
+      "feed": "recentes"
     },
     {
       "id": "326c59758375",
@@ -217,19 +237,19 @@
       "titulo": "Talismã: Thais Fujinaga fala sobre filme premiado feito em Guaíba",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONERKZTVuQV9BUXVUTW9VZnN3b0xtSnV5Ym9QbEtKMHM3VXNxMzZEMnVrMU83TnJkTXpWNGZGajVWblk1QXBlUk55WkpZbDhKSWRkMk1IX2FTTHp5bjJ3Y0pUS0tsemZYM1JIQWhaaXJyT2hJaW4zeFhrcUI3b2NmRWZnMWVkTVYwLUdYcWpadDg2Q0pTOUpPMmVTb0ZOQ0taWTVKajQ3UUVtSHp3VGgtYmhIZGs2WG9OMmdTeXR4Z3Bvb1BFZ1J2OWMzM1NlWDZISF9kMGc2cFdETGhlVlR2TWdIZ0N1czAwV1N1Vk50MGdfcDRaeEJIR0NGT0FjNmlYUThwTDdJRzUxOWd0YmhURUZMWHVVdTVIa1hoLUpISVFNa3doenZOWE13?oc=5",
       "fonte": "GZH",
-      "publicado_em": "2026-12-09T19:15:42+00:00",
+      "publicado_em": "2026-12-09T19:13:56+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Talismã: Thais Fujinaga fala sobre filme premiado feito em Guaíba GZH"
     },
     {
-      "id": "2cc0b4fe01dc",
+      "id": "03f98803dc30",
       "titulo": "Como estão as obras no trecho 1 da orla do Guaíba?",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa0hsTGE2b0tFczBySFpyQUhoU18zN1IwcjlSd0Y4Q3ItVFE1aGZCVTRzc0NxemhzcXlXRWM4dU9ZWVh3VG1fcEtZZUZwdlVydjlDSG9ISkp1UGFiYm1VSkRjTGFhQkRKTVhRQmI3eVU5RE1WbVNUTUxQZ09UcWZuMk40aVBEcXQxVHFfOUUyakVsRERYRE5FWHBOUjVSRHl1RjNYT3JpVThqZTh4RzFMTW5RVlE5T25NQUVHOV9taU04RVkza3ZxbW9wMHNSQzdjbDl6dNIB4wFBVV95cUxNdHdJcjJ4bkloRkxhTGlhbEV0emRNY0NQeDhFZm1nU1BOc2J6T3J3cUczZkx6Rk92b0VkUkFDWjFEeUNuRnp2RURNcXMxV0hJcm12aWEyTi02aG1sajVUVmZaRHptMDcwdk53X0Jkcl8xbVdrVWh5azlaSUpyV3VGQ1Fubk9XdGVqaG5uNkc0QVdHbW1BZlNMaFVkdnBXRl9kaUxuU0V3NTRUemJEMTBVS3MtME9oRHJsaEdtMm82SlFxa0d3WmpaNXE3M2FIaTUxa1ZNYjhtLUdUdHY2a2pjTjBXQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdHdJcjJ4bkloRkxhTGlhbEV0emRNY0NQeDhFZm1nU1BOc2J6T3J3cUczZkx6Rk92b0VkUkFDWjFEeUNuRnp2RURNcXMxV0hJcm12aWEyTi02aG1sajVUVmZaRHptMDcwdk53X0Jkcl8xbVdrVWh5azlaSUpyV3VGQ1Fubk9XdGVqaG5uNkc0QVdHbW1BZlNMaFVkdnBXRl9kaUxuU0V3NTRUemJEMTBVS3MtME9oRHJsaEdtMm82SlFxa0d3WmpaNXE3M2FIaTUxa1ZNYjhtLUdUdHY2a2pjTjBXQdIB4wFBVV95cUxNdHdJcjJ4bkloRkxhTGlhbEV0emRNY0NQeDhFZm1nU1BOc2J6T3J3cUczZkx6Rk92b0VkUkFDWjFEeUNuRnp2RURNcXMxV0hJcm12aWEyTi02aG1sajVUVmZaRHptMDcwdk53X0Jkcl8xbVdrVWh5azlaSUpyV3VGQ1Fubk9XdGVqaG5uNkc0QVdHbW1BZlNMaFVkdnBXRl9kaUxuU0V3NTRUemJEMTBVS3MtME9oRHJsaEdtMm82SlFxa0d3WmpaNXE3M2FIaTUxa1ZNYjhtLUdUdHY2a2pjTjBXQQ?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-09T17:44:47+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "Como estão as obras no trecho 1 da orla do Guaíba? G1"
     },
     {
@@ -351,26 +371,6 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "A seca fabricada no Guaíba: o sucateamento do Dmae, a mercantilização da água e a ofensiva rentista sobre Porto Alegre Brasil de Fato"
-    },
-    {
-      "id": "e2fc1eb8298f",
-      "titulo": "Câmara de Guaíba aprova projeto que prevê pagamento do 13º salário de servidores por empréstimo bancário",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbGpJeHBVd0t4c3djUHJNS2FWcDRVeFFCMm92T1dmdE5JbTc4ZHp5ZWtvLVlVdmV5ZHlvdUxVcTdVc0FoWUQ5akpfT3U2NEJGaTJTZktIWVN1WmwtOFJtTDJZYkFjcVA0MWdDenh5UGdUZW9UZl9QcklUdWRwN2F6SHcxcGNmTmZKZTMwNDk4eWt4S1VrdWVsbDk0dHE5eWhpbGQwWkVpb0k2LWVGNWVkSFZyWGZfZjhPQ0dyODM4RWNKRGZmTkw4M3lUQVk4RjF3RE5pcWV5a05HS3ViODdxeERGTWNTWVUwVURqMnI3Skg1Wkh5ajVVSUVMV0o0RTFuRno1am4xeEp6ZlBHbHBuT21yNmhxa0RjaXJ0Yg?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-05T03:11:06+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Câmara de Guaíba aprova projeto que prevê pagamento do 13º salário de servidores por empréstimo bancário GZH"
-    },
-    {
-      "id": "d081252cec28",
-      "titulo": "NOTA DE APOIO ÀS SERVIDORAS E AOS SERVIDORES MUNICIPAIS DE GUAÍBA",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemNfcEZaUXRTcEdwUGNqQzRDX3NyM1JfN29vM0xOZklqQXhTekxFMzVybkRpa2VBVy0tREpkVUR1ZzhiQUVBNmJ0UUttcS12Y1RCUTc4NE9YcExraEJnNjBXUlBGazVHYUpnZmxoUFpHMjRhczBJVk5CUmtLei14QUJqLUZwREJYeWNwYlNrTm4?oc=5",
-      "fonte": "Simpa",
-      "publicado_em": "2026-12-04T18:03:05+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "NOTA DE APOIO ÀS SERVIDORAS E AOS SERVIDORES MUNICIPAIS DE GUAÍBA Simpa"
     }
   ],
   "noticias_home": [
@@ -435,14 +435,14 @@
       "resumo": "A programação também contemplou homenagens a personalidades e instituições que contribuem para o desenvolvimento do audiovisual e da educação"
     },
     {
-      "id": "572917b56d15",
-      "titulo": "Câmara de Guaíba reúne especialistas e autoridades no Fórum Municipal da Esporotricose",
-      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-guaiba-reune-especialistas-e-autoridades-no-forum-municipal-da-esporotricose",
+      "id": "d8ffe2e086d0",
+      "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
+      "url": "https://www.reporterguaibense.com.br/noticia/circulo-saude-amplia-rede-credenciada-com-clinicas-alo-doutor-em-guaiba-e-outras-quatro-cidades-gauchas",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
+      "resumo": "Em Guaíba, estão disponíveis consultas em Traumatologia, Dermatologia, Pediatria, Clínica Médica e Ginecologia"
     },
     {
       "id": "667f17b9d3f5",
