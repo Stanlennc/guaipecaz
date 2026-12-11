@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T07:21:22.284120+00:00",
+  "gerado_em": "2026-12-11T01:06:44.133708+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -84,16 +84,6 @@
       "resumo": "Uma nova mobilização está prevista para esta sexta-feira na Câmara de Vereadores"
     },
     {
-      "id": "e0c503a589e1",
-      "titulo": "Em noite de emoção, Rotary Guaíba reconhece trajetórias e contribuições de profissionais da cidade",
-      "url": "https://www.reporterguaibense.com.br/noticia/em-noite-de-emocao-rotary-guaiba-reconhece-trajetorias-e-contribuicoes-de-profissionais-da-cidade",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Clube também reconheceu João Ovalhe como Rotariano Destaque do Ano"
-    },
-    {
       "id": "f435932e6e49",
       "titulo": "Câmara de Vereadores de Guaíba aprova auxílio-saúde a servidores e agentes políticos",
       "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-aprova-auxilio-saude-a-servidores-e-agentes-politicos",
@@ -134,16 +124,6 @@
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
-      "id": "c494b95529ce",
-      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
-      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
-    },
-    {
       "id": "1565fa6fa615",
       "titulo": "24º Festival de Cinema Estudantil anuncia destaques da edição do centenário de Guaíba",
       "url": "https://www.reporterguaibense.com.br/noticia/24-festival-de-cinema-estudantil-anuncia-destaques-da-edicao-do-centenario-de-guaiba",
@@ -152,16 +132,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "A programação também contemplou homenagens a personalidades e instituições que contribuem para o desenvolvimento do audiovisual e da educação"
-    },
-    {
-      "id": "9fb7cd0b6022",
-      "titulo": "2ª Caminhada pelo fim da violência contra mulheres e meninas reúne dezenas de pessoas em Guaíba",
-      "url": "https://www.reporterguaibense.com.br/noticia/2-caminhada-pelo-fim-da-violencia-contra-mulheres-e-meninas-reune-dezenas-de-pessoas-em-guaiba",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "A cidade foi a primeira a registrar feminicídio neste ano no Rio Grande do Sul"
     },
     {
       "id": "572917b56d15",
@@ -174,13 +144,82 @@
       "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
     },
     {
+      "id": "667f17b9d3f5",
+      "titulo": "Sine Guaíba oferece pelo menos 18 vagas de emprego nesta semana; veja a lista",
+      "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-oferece-pelo-menos-18-vagas-de-emprego-nesta-semana-veja-a-lista",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Os interessados podem cadastrar seus currículos de segunda a sexta-feira diretamente na agência"
+    },
+    {
+      "id": "c494b95529ce",
+      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
+      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
+    },
+    {
+      "id": "9fb7cd0b6022",
+      "titulo": "2ª Caminhada pelo fim da violência contra mulheres e meninas reúne dezenas de pessoas em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/2-caminhada-pelo-fim-da-violencia-contra-mulheres-e-meninas-reune-dezenas-de-pessoas-em-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "A cidade foi a primeira a registrar feminicídio neste ano no Rio Grande do Sul"
+    },
+    {
+      "id": "ab018fb50c79",
+      "titulo": "Congestionamento marca a chegada à Capital de Guaíba ou Eldorado do Sul",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUFlLXE2a1lHLWxESk5Ca0wxb1FyVS01T1RNVmU0cjNSQjN0NDFsa3ctTTVHX1JvZktDWEpCUVA1Q1oxLXdBRVlUazNnNnBCVkZjY21YQURqVXFhTzRXNWNab1pSbE54QnZ4YVZrYUEzcU1ySjFmSnZCQXNLVXNlZk5VV3hjd3dHTEpzQnVWRl9KeEV4akpMT2JWU0lFMVZIYU9CcWlVWUdGMkhGc1hOVGsybHQwaFVWWU5PSTZBcDZJbzhhSFNkMVNEcXJnbVJsZHdZLXczYUUtdEh3eWQwWlhVMjB6ZG42dlHSAfgBQVVfeXFMT1R1V3ZzZWxKUWVNQ1UxVWYwQ1Y4LWswUFdKVGhpWEstSmJmMjJYTzZiYWFKVmNReXJ0bm1qd3VjQnh2OWxzekl6SVFLTFhKQ3NjNzZ3LUNIU2FDdDBFV3U5UXRQSUg4RGcyaU5hblVteVk5MW9IeWpsdnRoWERyN2xhb1pEaTcwcFAyRVZ6akFhckJFNmVVV3ZLOHVDUldpYXd4Q3pjajM5a0V1azgtblFaNHZtY0RDamRGblM1UWloc0tDZW1OV0JobmFrRDBXSUZqMEFQekRLUzJBTlhBRWJZdkZuUHlBQ1JweU53N3Qzd1RYbTA0anI?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-10T23:26:00+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Congestionamento marca a chegada à Capital de Guaíba ou Eldorado do Sul G1"
+    },
+    {
+      "id": "06187bd18778",
+      "titulo": "Fábrica de aviões em Guaíba será erguida em 2027; empresa já investiu R$ 150 milhões",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWJOdmlLTkVhYmprTDZkc054ODdTTlRZWkJ2LUZ4dWNENUpUVHhtc3ByaFd0b3dtVzVOakVVMmlOVHA4d2hXcElLT3JFSDBmUVZIWFJhMVZtLW5hbV9NT0tWNFdLSkhvM3N6YVhfU1QtUUFrSlhsLU1TOERydjBjcm9ubjdvZVZMczRmTGN5eE5kVTAybXRXSkl1RkdlNVFzU01wTlB6WmVzNXJ4ZzBDNnplSDNnaDVTM0xha3RSZlZYcDNtakdDZElXTWdzVm9SdHhZQmdLUk1CdGRfbldhRzZIUEd5MXpoMk9YUlFqaXZoNVpXdllLTXY2T1F5M3MwZ2c?oc=5",
+      "fonte": "Jornal do Comércio",
+      "publicado_em": "2026-12-10T21:27:36+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Fábrica de aviões em Guaíba será erguida em 2027; empresa já investiu R$ 150 milhões Jornal do Comércio"
+    },
+    {
+      "id": "3d913a4e9721",
+      "titulo": "Pagamento do 13º em Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGJDOGNBZFlWeEZUMnZRaUNPelE0X3BoV2pnaWZJU29saUVHbHV0Vk9LNmdCVThBaFhmNFFLN3RlYldDa203eThVRE9sZkFZTDRSUUFFVWhQSnN3WjdIYWNRUDF6Q3RGeWxMNzIydVdZZlJnai0zOW5ld3ZKS0Vya3d1NEFjV1VIczR4alUyNm9KM2V4MGNVZVEwa2lVcDlfZWpLWnh6WVBtbzFsQmh3ZUZvONIBwgFBVV95cUxOWEU2LWIwekVMeWZ6TGRfZUJOQjFDUTROajBTTHR4VVMzSUU4WHFINlBSaEEyZnFmcGRwU0h3VVJMZGhFM0ZRZHNTaHNfb1YzbVhxbXJwdFBQX1l1U0I3aTdYbExydWhxR0pZT3J4OFFXM2lvVENHMDNJSzVuUEhjZkczcGhxVlYtZENhT1ZHbDRnMlQxLUhxbWFFeU5Qc1RMRHJUWHZMX1o0ZERHVDZVWTdOaGhiOGw2MDZaWEJidDluZw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-10T18:56:09+00:00",
+      "categoria": null,
+      "feed": "vizinhos"
+    },
+    {
+      "id": "326c59758375",
+      "titulo": "https://buritionline.com.br/rs/guaiba/terrenoshowdebola/?utm_medium=banner&utm_source=port",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkFoU3BGVUhDcU9jQWc1N3o0Z3lFZl9pSWhBQmRBdXhreE1NUnVYQ0paczRYcTllYzd0ZlVkYnV3TnhZRjZjZjZONl9DazZYdUNxZFduWHJfTDdOOVpiaEdBNXJCdUcweHJoNW9mLWw0cUZQSXd6bUY4YVZtaUhmS3NHaGVTWnpBTUpUOHMzQVRjSFFRR3d1UkhkcEEtdGdwbExrbktNRGVHOGlrYUs0dVdkVzJFV0lka0pHUWdkbVNmWUpFVDlzTXRKYW4wZw?oc=5",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": "2026-12-10T17:12:25+00:00",
+      "categoria": null,
+      "feed": "reporter",
+      "resumo": "https://buritionline.com.br/rs/guaiba/terrenoshowdebola/?utm_medium=banner&utm_source=port Repórter Guaibense"
+    },
+    {
       "id": "a74ccb7e0dac",
       "titulo": "Talismã: Thais Fujinaga fala sobre filme premiado feito em Guaíba",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONERKZTVuQV9BUXVUTW9VZnN3b0xtSnV5Ym9QbEtKMHM3VXNxMzZEMnVrMU83TnJkTXpWNGZGajVWblk1QXBlUk55WkpZbDhKSWRkMk1IX2FTTHp5bjJ3Y0pUS0tsemZYM1JIQWhaaXJyT2hJaW4zeFhrcUI3b2NmRWZnMWVkTVYwLUdYcWpadDg2Q0pTOUpPMmVTb0ZOQ0taWTVKajQ3UUVtSHp3VGgtYmhIZGs2WG9OMmdTeXR4Z3Bvb1BFZ1J2OWMzM1NlWDZISF9kMGc2cFdETGhlVlR2TWdIZ0N1czAwV1N1Vk50MGdfcDRaeEJIR0NGT0FjNmlYUThwTDdJRzUxOWd0YmhURUZMWHVVdTVIa1hoLUpISVFNa3doenZOWE13?oc=5",
       "fonte": "GZH",
       "publicado_em": "2026-12-09T19:15:42+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "Talismã: Thais Fujinaga fala sobre filme premiado feito em Guaíba GZH"
     },
     {
@@ -212,26 +251,6 @@
       "categoria": null,
       "feed": "correio",
       "resumo": "Dos cinco pontos do Guaíba analisados pelo Dmae, apenas dois estão próprios para banho Correio do Povo"
-    },
-    {
-      "id": "3f96fc5d041b",
-      "titulo": "Porto Alegre: divulgado primeiro relatório de balneabilidade do Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSUtZQ2hTNEx5Ni05RWMzNjhaanlUYzg3NXFqM1Zaa3doR1hIMlEyRkdLeGo0YWFIMFBnSTNCM1A1YktsZEFIelRVR0E3bDlaLWQ2emtxQW9Ka0w1UGJVQkc4SVlSTHI5bzBhZFVuajI0amhPSFlCN2s3Q2Q0QTRVaVN2YTlEdzdtR3YyZWdVSGRjZEJ6QVpJVUxPYUNCZWF0cHltQS1WeGFnUQ?oc=5",
-      "fonte": "Agora RS",
-      "publicado_em": "2026-12-08T18:25:34+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "Porto Alegre: divulgado primeiro relatório de balneabilidade do Guaíba Agora RS"
-    },
-    {
-      "id": "ee9474bfed70",
-      "titulo": "1ª DP prende foragido de Guaíba em Santa Cruz",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWkzZjVibGVOX2R0T2YxREdCLUZvYkVvdHlURTl2V0tZUk1GRjlZbTF2c3NoTjZGRTVBeWplTV9DbUZOVHdqdVh4TkRxdlZ5OS1FVFRkSkFNRnZBR0dac0ZNVGlIWUhkc200amh4WDlHQzVKZURIOVlUVFJTYVF6eHJ3blVNcGtGRkoxd1h3?oc=5",
-      "fonte": "Portal Arauto",
-      "publicado_em": "2026-12-08T16:12:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "1ª DP prende foragido de Guaíba em Santa Cruz Portal Arauto"
     },
     {
       "id": "1adcf550d5e4",
@@ -282,16 +301,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "DMAE DIVULGA PRIMEIRO RELATÓRIO DE BALNEABILIDADE DO GUAÍBA; DOIS PONTOS ESTÃO PRÓPRIOS PARA BANHO radiocaicara.com.br"
-    },
-    {
-      "id": "4e46326261ae",
-      "titulo": "Guaíba tem dois pontos próprios para banho no Lami",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGxvcy00SlhGbVUzc1h0ZnQ2UG5WNlVkUFNib2VObUZrWWlnSnFfU2staEpTeVNGLVN2OXp5THF4aVNhblFIMU1WbWFRV1YtVVFFYVZhTldES2dCaWhudlVvY2FxRGJPc2ZETUtMaEFJMzJGeHRodFZDMXV4bWNRWDJqbXdRcHc0TTNXUUY2SE1sNHM4YkkyREZyc19NT0FfREszRDVOc0dvWlk?oc=5",
-      "fonte": "Real News",
-      "publicado_em": "2026-12-08T12:17:59+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Guaíba tem dois pontos próprios para banho no Lami Real News"
     },
     {
       "id": "63cfe92cd0ca",
@@ -362,16 +371,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "NOTA DE APOIO ÀS SERVIDORAS E AOS SERVIDORES MUNICIPAIS DE GUAÍBA Simpa"
-    },
-    {
-      "id": "097b44bb13e7",
-      "titulo": "Operação Libertas apreende centenas de pássaros silvestres e prende homem em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQlN2TUNrZ3JELW1NNUl1aHZoMmNiTC1rWDVPLUxnNkd2R0hhTXd4cEhaVmNNOXMyNDJXN0xRQWw0bnIza19OVFdXS2VSeURKaU9JLTV5c0NnRjR0Z2pZTV9QR2YtLVZoVlpqWERWVFdidzl3N2NVTUQ4TzhLSUpXWGQwak5qMVMxaU1xbENYbG1xZUFGaG9ROEZvcWxnNHNzMmFXRjJSME5BSXRj?oc=5",
-      "fonte": "Polícia Civil RS",
-      "publicado_em": "2026-12-04T14:45:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Operação Libertas apreende centenas de pássaros silvestres e prende homem em Guaíba Polícia Civil RS"
     }
   ],
   "noticias_home": [
@@ -384,16 +383,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Uma nova mobilização está prevista para esta sexta-feira na Câmara de Vereadores"
-    },
-    {
-      "id": "e0c503a589e1",
-      "titulo": "Em noite de emoção, Rotary Guaíba reconhece trajetórias e contribuições de profissionais da cidade",
-      "url": "https://www.reporterguaibense.com.br/noticia/em-noite-de-emocao-rotary-guaiba-reconhece-trajetorias-e-contribuicoes-de-profissionais-da-cidade",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Clube também reconheceu João Ovalhe como Rotariano Destaque do Ano"
     },
     {
       "id": "f435932e6e49",
@@ -436,16 +425,6 @@
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
-      "id": "c494b95529ce",
-      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
-      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
-    },
-    {
       "id": "1565fa6fa615",
       "titulo": "24º Festival de Cinema Estudantil anuncia destaques da edição do centenário de Guaíba",
       "url": "https://www.reporterguaibense.com.br/noticia/24-festival-de-cinema-estudantil-anuncia-destaques-da-edicao-do-centenario-de-guaiba",
@@ -454,6 +433,26 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "A programação também contemplou homenagens a personalidades e instituições que contribuem para o desenvolvimento do audiovisual e da educação"
+    },
+    {
+      "id": "572917b56d15",
+      "titulo": "Câmara de Guaíba reúne especialistas e autoridades no Fórum Municipal da Esporotricose",
+      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-guaiba-reune-especialistas-e-autoridades-no-forum-municipal-da-esporotricose",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
+    },
+    {
+      "id": "667f17b9d3f5",
+      "titulo": "Sine Guaíba oferece pelo menos 18 vagas de emprego nesta semana; veja a lista",
+      "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-oferece-pelo-menos-18-vagas-de-emprego-nesta-semana-veja-a-lista",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Os interessados podem cadastrar seus currículos de segunda a sexta-feira diretamente na agência"
     }
   ]
 }
