@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T17:39:24.244427+00:00",
+  "gerado_em": "2026-12-12T09:10:31.653805+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -84,16 +84,6 @@
       "resumo": "Uma nova mobilização está prevista para esta sexta-feira na Câmara de Vereadores"
     },
     {
-      "id": "f435932e6e49",
-      "titulo": "Câmara de Vereadores de Guaíba aprova auxílio-saúde a servidores e agentes políticos",
-      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-aprova-auxilio-saude-a-servidores-e-agentes-politicos",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "O Programa de Assistência à Saúde Suplementar prevê o pagamento mediante ressarcimento de despesas"
-    },
-    {
       "id": "386381eae165",
       "titulo": "Gravado em Guaíba, filme &#34;Talismã&#34; terá sessão especial e gratuita na cidade nesta terça-feira",
       "url": "https://www.reporterguaibense.com.br/noticia/gravado-em-guaiba-filme-talisma-tera-sessao-especial-e-gratuita-na-cidade-nesta-terca-feira",
@@ -134,6 +124,16 @@
       "resumo": "A programação também contemplou homenagens a personalidades e instituições que contribuem para o desenvolvimento do audiovisual e da educação"
     },
     {
+      "id": "572917b56d15",
+      "titulo": "Câmara de Guaíba reúne especialistas e autoridades no Fórum Municipal da Esporotricose",
+      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-guaiba-reune-especialistas-e-autoridades-no-forum-municipal-da-esporotricose",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
+    },
+    {
       "id": "d8ffe2e086d0",
       "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
       "url": "https://www.reporterguaibense.com.br/noticia/circulo-saude-amplia-rede-credenciada-com-clinicas-alo-doutor-em-guaiba-e-outras-quatro-cidades-gauchas",
@@ -164,21 +164,71 @@
       "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
     },
     {
-      "id": "9fb7cd0b6022",
-      "titulo": "2ª Caminhada pelo fim da violência contra mulheres e meninas reúne dezenas de pessoas em Guaíba",
-      "url": "https://www.reporterguaibense.com.br/noticia/2-caminhada-pelo-fim-da-violencia-contra-mulheres-e-meninas-reune-dezenas-de-pessoas-em-guaiba",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
+      "id": "0847faa98b9b",
+      "titulo": "Pesquisa identifica mudanças no fundo do Guaíba após enchente de 2024",
+      "url": "https://sul21.com.br/noticias/meio-ambiente/2026/12/pesquisa-identifica-mudancas-no-fundo-do-guaiba-apos-enchente-de-2024/",
+      "fonte": "Sul21",
+      "publicado_em": "2026-12-11T21:25:59+00:00",
+      "categoria": "Meio Ambiente",
+      "feed": "sul21_direto",
+      "resumo": "A enchente de maio de 2024 provocou mudanças no fundo do Guaíba, mas não necessariamente um assoreamento generalizado do lago. Os primeiros resultados do Projeto Guaíba, desenvolvido por pesquisadores da Unisinos em parceria com outras instituições, indicam que a força das águas desencadeou…"
+    },
+    {
+      "id": "7e2f65a8d35d",
+      "titulo": "Quatro dos seis pontos monitorados no Guaíba estão impróprios para banho em Porto Alegre",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWHIxbThNN3NfSzVoYTQxOHh2OUpRTHJuZUJBZGVVTXZ1c2VacjNfMzRSZDdWaEFXNGxVU1Q1Vks2UG1rWldSU2t1YW9xR2pkX3QwNzZiTUJKZHZjYjR2UzB6dDJsM2FDcnVUV3JheFdCbno2M2VOdGVYeVJuYWxseEEwcDZfMWZRMVpwWnNJZ2J3czhia3R3Zjk4azRmeTNMN3MyYkZ3dllCZjRPSUMtb1cxTXFPTFF6cm5mX1E3cTBvb3RRS3Z1Z0E5Q1Z6QWM5MzMxbzg5UXlfaUlJci1JMUxwampaNi1vMlliT0hJRzA4ejV6SG9PMnFsckhoTDNxdzVn?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-12T09:00:00+00:00",
       "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "A cidade foi a primeira a registrar feminicídio neste ano no Rio Grande do Sul"
+      "feed": "recentes",
+      "resumo": "Quatro dos seis pontos monitorados no Guaíba estão impróprios para banho em Porto Alegre GZH"
+    },
+    {
+      "id": "8b860825ecd5",
+      "titulo": "Guaíba tem dois pontos próprios para banho no Lami",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkZIV1gwbGREWlB6RlE0TFhKamNOVzFJOUV4Z21CSVh4STJLNTB0NVpRbHBxU2RLdGwxeFp5Y2o2UFNRV3RyOFVkRkVsX0h1aXdjNUM5cTJneFNuOVF2VWIwaEN4T3hlUzFEUmI2bGgtTjZ6cHpfQ1JlRVFnNTY1OUFtdXg3cjEyRGtMaTY1X0NOR0dXUjByVnZMNzc?oc=5",
+      "fonte": "Real News",
+      "publicado_em": "2026-12-11T23:05:03+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Guaíba tem dois pontos próprios para banho no Lami Real News"
+    },
+    {
+      "id": "066652b771af",
+      "titulo": "Prefeitura de Guaíba apresenta alternativas para quitar o 13º salário",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQajRpSFlxZGVGMWFmbzNlNV9zd3kzR1BuNTZPXzZ2RFNaOEhVOEI0dFdnQkIyUWFMazZkYjU2SElpdDlhX3VNQlBGNGZsRzRIRm8yWElyM3FsSnY5OWpZQThZcU5VOXlzM0pRaWZ5WEhlLURyMDRCVGFsdF9FcVgwdmRlU3UyeWFmT1pGV3o3UDB0UFp6NG0zU2Vfc3lZTVUwUmZEZTVVelBaUE1INVFwUEMwa3djRTVnRmd2S1JtcUxaUzhtUzhaYjlZR3YzZzNyWmsw?oc=5",
+      "fonte": "Jornal do Comércio",
+      "publicado_em": "2026-12-11T22:22:45+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Prefeitura de Guaíba apresenta alternativas para quitar o 13º salário Jornal do Comércio"
+    },
+    {
+      "id": "bfc96f7acc47",
+      "titulo": "Pesquisa investiga efeitos da enchente no Guaíba e no Delta do Jacuí",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQakFsbm0zRm5XMU9fdkpmbVJ5THhWeFZHOEUxQ1VNUzBZZkRJaTRpR0RCWXJVaWh3T3hDaDV0T1ktMXAtNVhHa3NUZ096NGNtYUkwbkMyaW5HbmFZQ1ZCSzdUSkEybmhJcFhhSG45RkNGRjdJYnFJTXhTa3hBU25vVXBuUFJGM2V4dlZQM1BjNklSX0lqclZ4M2tOYkhrQzFkSUpzOFVKVjExa05BUHVMeWxSdHhnMUh2VmtBTExxTnVTbFlhMms4?oc=5",
+      "fonte": "Jornal do Comércio",
+      "publicado_em": "2026-12-11T21:17:10+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Pesquisa investiga efeitos da enchente no Guaíba e no Delta do Jacuí Jornal do Comércio"
+    },
+    {
+      "id": "dcc575af3a62",
+      "titulo": "Pesquisa da Unisinos investiga como a inundação de maio de 2024 modificou a morfologia do sistema formado pelo Delta do Jacuí e pelo Lago Guaíba – Notícias Unisinos",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcFZfOVluTDUtTEx6bEctelloQmdyNUhIcFk1Q2xGQWpsaW9qN2k0TS1mNDYza3U0QjMzZHdXSElwREsxdHNoRGk0SFpaclZDcWRxZ3d1OWNPVTROMkM1cGRKZzZNMU9NRkpaa0ZjZF9FVmw5LUh4ZTdBbmR2bjNINnlmaURRXzJDQmpHc29sdVVzdXVDeUNMSjhrNmxfUnJTOUpfTHhpZXBDMUE0WXRJYks5TGF3NmR1a0R3MjZuWUpCQ19yVUh4aFFOYWVCMzBnV0E4UDVIMkJNTDlqT3FBRWJ2RTRPd1ZzTmpTNEJCZjB4ekpuZEt1SFBwTHdSSmI5TThvM1pLNW55dw?oc=5",
+      "fonte": "Unisinos",
+      "publicado_em": "2026-12-11T17:36:50+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Pesquisa da Unisinos investiga como a inundação de maio de 2024 modificou a morfologia do sistema formado pelo Delta do Jacuí e pelo Lago Guaíba – Notícias Unisinos Unisinos"
     },
     {
       "id": "989349ecce46",
       "titulo": "Enchente de 2024: pesquisa aponta erosão, transporte e deposição de materiais no Guaíba, Jacuí e Laguna dos Patos",
       "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPd2JFUUVRZDVERnE4TklKbUp4VHBxNGl5MWNfZFcxMFQwVFdSRVRyOUlEbF9rQ19EemdyT1Z4RzVXWHpGTFNzX1ZTdVNCR2ppdzNGT3ozVTVQWG95ejgyX2NrYmJOTUNMU05SVnM1NWp5aHpoQWp4SWM3a09YYms0OHFIMVY2UUo5X25GbXZTRF81SU9JLUN1T1ZRVGVwVUswNnRldmRFeTExWnRETUQ4TkstNmd3Y21Ma05YbDF1N3hDTVlwZDFJSnBVQk1OUmExZi1pa0lKNGZzWjl0Y1VtNDlWRURCZkVDQnFORzk3Vk10VUF1aGNwUTBIc3doRzBMTXR3MkVqWVF5VmxCQWFpWmRwblpyYjZDYms4azZBNllKeG1Jbl9QM01nMGllZVFmQWVnMlhyYXBGZw?oc=5",
       "fonte": "GZH",
-      "publicado_em": "2026-12-11T16:42:11+00:00",
+      "publicado_em": "2026-12-11T16:42:47+00:00",
       "categoria": null,
       "feed": "gzh_metro",
       "resumo": "Enchente de 2024: pesquisa aponta erosão, transporte e deposição de materiais no Guaíba, Jacuí e Laguna dos Patos GZH"
@@ -237,7 +287,7 @@
       "titulo": "Talismã: Thais Fujinaga fala sobre filme premiado feito em Guaíba",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONERKZTVuQV9BUXVUTW9VZnN3b0xtSnV5Ym9QbEtKMHM3VXNxMzZEMnVrMU83TnJkTXpWNGZGajVWblk1QXBlUk55WkpZbDhKSWRkMk1IX2FTTHp5bjJ3Y0pUS0tsemZYM1JIQWhaaXJyT2hJaW4zeFhrcUI3b2NmRWZnMWVkTVYwLUdYcWpadDg2Q0pTOUpPMmVTb0ZOQ0taWTVKajQ3UUVtSHp3VGgtYmhIZGs2WG9OMmdTeXR4Z3Bvb1BFZ1J2OWMzM1NlWDZISF9kMGc2cFdETGhlVlR2TWdIZ0N1czAwV1N1Vk50MGdfcDRaeEJIR0NGT0FjNmlYUThwTDdJRzUxOWd0YmhURUZMWHVVdTVIa1hoLUpISVFNa3doenZOWE13?oc=5",
       "fonte": "GZH",
-      "publicado_em": "2026-12-09T19:13:56+00:00",
+      "publicado_em": "2026-12-10T15:24:46+00:00",
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Talismã: Thais Fujinaga fala sobre filme premiado feito em Guaíba GZH"
@@ -313,16 +363,6 @@
       "resumo": "Audiência pública sobre CMPC destaca desconhecimento sobre Guaíba após enchentes Brasil de Fato"
     },
     {
-      "id": "8be004e247cd",
-      "titulo": "DMAE DIVULGA PRIMEIRO RELATÓRIO DE BALNEABILIDADE DO GUAÍBA; DOIS PONTOS ESTÃO PRÓPRIOS PARA BANHO",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWczZGZlUTFEa01oQ3kxSk9SMXRROE5LajNndlIyMFozWUJMMnpmbS1aQklSemM3ZjlQelhwd2htNmNKOFpQX1JhVlp5WE9tam1QRW12REkwbmVEYnBkYWEteUtnRW1aR2NBY2xadG44T0hrMkxmUVJseFZmS0tmRHF2dHVBZ0Y2Z1VPb1RlanRHYTZweFNQV0FrMDNkOV81eVY1b0RUZHNUZ1N2WFhVNTYzWTgyYTl2c3lWNHlSWmwtZEx2WFctQ1ExZHBfV3pCTHFtTXExRzkxLUVnY3BR?oc=5",
-      "fonte": "radiocaicara.com.br",
-      "publicado_em": "2026-12-08T12:49:47+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "DMAE DIVULGA PRIMEIRO RELATÓRIO DE BALNEABILIDADE DO GUAÍBA; DOIS PONTOS ESTÃO PRÓPRIOS PARA BANHO radiocaicara.com.br"
-    },
-    {
       "id": "63cfe92cd0ca",
       "titulo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEI0WTJMTVRtZ2pwRHlJTXJ1WU1VUnhfZ1JoYnYzdHlPN3RrUzRyZ3FwZmFlNUpzOFpKTG1mSS10UG9zUGJBeVJCZGNjMF9SUTBwRUk5YTUzX0xQcGRMeWJ1eDRyRVNDbWZaOGFOdjc4VWd3RFNIWGJ6d0tkSmxpR0VEUFFyVTUxaGFjQ1ZnOTdSYV9LUFRWMlNKX2RLQ3M2REU3ajE0MkxDOHBrMUo5N3pTV1JwUFd5RFVFU0lR?oc=5",
@@ -331,46 +371,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Prefeitura de Porto Alegre"
-    },
-    {
-      "id": "b411082e1801",
-      "titulo": "Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcl9USXRDVXFqcnpPbzdvX0o2OXFGbURzNFhlRHNpY2dnbEtLLV9uMjd0VXJlMV9SYnNCdnhkbkw0RUw3MUJTTWJLTzZLcnRrMlA1Njc5Y01BT3ZCT1lpNFZSUlNlWmNhV1UyWWlJcE5nVmVxOXRXYlFza0FVUTFNQUVLVkhkb0FYM2NXa0RKZWl2cGkxWm5WSnVHTVdKdXBwQ3RNdkRnWkk3OHBGYVdfRmpBSE1zWHBVeFdBUTk1NXdlVmYwZGJPUnRLQ1dxQ3U3SW9FQWlfcHMyalZEVHB3?oc=5",
-      "fonte": "Defesa Civil do Rio Grande do Sul",
-      "publicado_em": "2026-12-07T22:14:39+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Guaíba Defesa Civil do Rio Grande do Sul"
-    },
-    {
-      "id": "5b8da8bcad83",
-      "titulo": "6ª Corrida da Advocacia reunirá mil participantes neste sábado na Orla do Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUjgtMzNxSnB5dlJhMVNnZU83bFdfeW9sWUlKcW5vMmFtdFh6MjJJUENna25JYjF5ZGNreGRLME9JcW9lenZQQ3hkWE80NUkwbFZmb3Y1RHpfWU0ySTdHdXNmLTR4WHNhb1A0Z2x0VGNyOU12ZnFwVFRKNldMd3VrUEtONWJ3Q28zTDNJWlkwSjRfVkpNNUpqOFJySEkzYnNoTDlNQThxbVhMekRxc25MOXJvWG0xVVBPc2NNX0pUcTZHdDYwbmpCZE9LQWlpMWl3WHotRVFZbWhWN3A4?oc=5",
-      "fonte": "Correio do Povo",
-      "publicado_em": "2026-12-07T20:51:21+00:00",
-      "categoria": null,
-      "feed": "correio",
-      "resumo": "6ª Corrida da Advocacia reunirá mil participantes neste sábado na Orla do Guaíba Correio do Povo"
-    },
-    {
-      "id": "3fa96ad9fc00",
-      "titulo": "É tempo de puxar o freio de emergência: o Guaíba e a Pampa diante da CMPC",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDdRVUtBWG8zenVMN2dlTFZEMXg1RUJlVFRmUEVIUDZhQl9SUjA1akhMbnd0YWR2M09Cc1VtcjZFU0R4SlF3QmlnSmdlVE40Vk9hY05pUjFlaEZxTEk2d2pKX2VGeUtJaEhIdFFYTHBIcG5EX2VJU0xFTDRuVURIWUs2YmhsczAxM0k2eEdhSWEwNnR6eXFJT0NVdmxPUW01VVF6V1l5ck9wWDdSSFc3eXU2aGJQYnM?oc=5",
-      "fonte": "Brasil de Fato",
-      "publicado_em": "2026-12-07T14:39:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "É tempo de puxar o freio de emergência: o Guaíba e a Pampa diante da CMPC Brasil de Fato"
-    },
-    {
-      "id": "a13c358c8920",
-      "titulo": "A seca fabricada no Guaíba: o sucateamento do Dmae, a mercantilização da água e a ofensiva rentista sobre Porto Alegre",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeFg4WGhfTVozS0tyN3VseHFBakFkb1RLaTNFYTJxbWdZbXd0STYwOWltMlBKY2hMRjlWUktPektQNG1VUUFJbXBOMlBrYWpnMF80aExXTkdqV0RjWTl4YXNBUjdEOWd6WC1fMHBVNW1BcTROZm0zb3dZaG4xbzI2MVk4STJ2ZEhib0xDeVRKSzBsQncydmZIY1lRVzdZLWxaM1R5ZVljZUdzUkhhOEFZNkpWUkJqcVJJb0pmVjE0dWlHcjRmR000MnVMZmNqVDVLd3FESjU3amNjc1F1Z0twZ3pXVnZQME5ycGZ3TjgycTl2QQ?oc=5",
-      "fonte": "Brasil de Fato",
-      "publicado_em": "2026-12-06T08:00:00+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "A seca fabricada no Guaíba: o sucateamento do Dmae, a mercantilização da água e a ofensiva rentista sobre Porto Alegre Brasil de Fato"
     }
   ],
   "noticias_home": [
@@ -383,16 +383,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Uma nova mobilização está prevista para esta sexta-feira na Câmara de Vereadores"
-    },
-    {
-      "id": "f435932e6e49",
-      "titulo": "Câmara de Vereadores de Guaíba aprova auxílio-saúde a servidores e agentes políticos",
-      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-aprova-auxilio-saude-a-servidores-e-agentes-politicos",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "O Programa de Assistência à Saúde Suplementar prevê o pagamento mediante ressarcimento de despesas"
     },
     {
       "id": "386381eae165",
@@ -433,6 +423,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "A programação também contemplou homenagens a personalidades e instituições que contribuem para o desenvolvimento do audiovisual e da educação"
+    },
+    {
+      "id": "572917b56d15",
+      "titulo": "Câmara de Guaíba reúne especialistas e autoridades no Fórum Municipal da Esporotricose",
+      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-guaiba-reune-especialistas-e-autoridades-no-forum-municipal-da-esporotricose",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "O encontro teve como objetivo ampliar a conscientização sobre o tema"
     },
     {
       "id": "d8ffe2e086d0",
