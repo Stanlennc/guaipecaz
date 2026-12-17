@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T12:23:51.574704+00:00",
+  "gerado_em": "2026-12-17T18:49:52.845044+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -94,16 +94,6 @@
       "resumo": "Inteligência artificial, engenharia química, comércio exterior e fisioterapia estão entre as ofertas do Ulbra Signature no município"
     },
     {
-      "id": "42244fc40eee",
-      "titulo": "Câmara de Vereadores aprova projeto que regulamenta estacionamento rotativo pago em Guaíba",
-      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-aprova-projeto-que-regulamenta-estacionamento-rotativo-pago-em-guaiba",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "A Prefeitura ainda deverá sancionar a lei e abrir o processo de licitação para a contratação da empresa responsável pelo serviço"
-    },
-    {
       "id": "df46675f97b9",
       "titulo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026",
       "url": "https://www.reporterguaibense.com.br/noticia/estudantes-de-guaiba-conquistam-premios-na-olimpiada-brasileira-de-matematica-20256",
@@ -144,6 +134,16 @@
       "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
     },
     {
+      "id": "8f03aa4fd548",
+      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
+      "url": "https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
       "id": "667f17b9d3f5",
       "titulo": "Sine Guaíba oferece pelo menos 18 vagas de emprego nesta semana; veja a lista",
       "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-oferece-pelo-menos-18-vagas-de-emprego-nesta-semana-veja-a-lista",
@@ -152,6 +152,36 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Os interessados podem cadastrar seus currículos de segunda a sexta-feira diretamente na agência"
+    },
+    {
+      "id": "94f4026ca2f9",
+      "titulo": "Gestão da prefeita Claudinha Jardim garante incremento de R$ 15,53 milhões de ICMS para Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM3FscVhKS1hGcEg3M1pSME9rTUE3Zjluc0poNlVLNzhQT3BiQlQzeWpNMlBwRko5VklPQ3JZVzRSMUh3REJVYUluOUJiRDlxaXR0M1hLMGltTzNEaGFmWHpKRFp1RUtJNjBCbWY0UGxKNlFMNlpvVkwtN0NXbjlxSXpTbFpVekNzTzRJMGFZUGxISl85Tjc1c1ZfbnYwLVFzOGk0LTJreUFUMngxZ21QdlBzeWxvazNR0gG-AUFVX3lxTFA3VHRPaHRRdTJmSmVlNFRpZ1I5dEYyR21tY3NQdWp0QlNjQ09Id1Q5V0doQjUzYldwWVI3NVZldFl5RndsQndHbG9nY3M0anczVFJ2QVZLcE9tMm5oMFJxczhrdm1hbG1rUGpna2kzcVJ4SHVtUVM0blBBeWxtTHM5RnZUS3dyOENHTnpYZXBkbWFjemQ1MWMzRGJoOW9jWWJ5M29RXzRKZ0NmM1A3OXVBN0twRWNfT1d0bDh3a0E?oc=5",
+      "fonte": "Jornal O Sul",
+      "publicado_em": "2026-12-17T18:31:51+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Gestão da prefeita Claudinha Jardim garante incremento de R$ 15,53 milhões de ICMS para Guaíba Jornal O Sul"
+    },
+    {
+      "id": "21f46bd07906",
+      "titulo": "Polícia alega legítima defesa em caso de morte em Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkhlUF9mOXVUeHcxT3I1amtaT0pGR19iaHQ1V01OUm1EWWtiYzA0VHp5eG1KT05FTFE2Tnh4alY4UzEzVXNfSGxfWFF0WDFzQWVFeFpWWnVWNWszRUk5S1Yxekc4OHA4SFA1Q29kX3FtUHE4Y3Azck9jcTlYSkZrdmYwMEx6QTFVWmxsQkd3MExnZTZuZmFXZUtPNkhHREE5SzRSWGtzb1JoeUV1M2NyUlBVYkt3U1JsOWNhZm5YMWVlZVZQcXg5U3FmbmRNNEtDZEZ2UGo3MERyUlHSAeoBQVVfeXFMTWQxOWNfbjRhdnFncF9YR2Y3NDJsS2QyX1lVX1dXTHpqYnJEMldzMUsxeGdjcXF6cmZ6aFkzeGdnOVJ3N3lnaHRvcTFEUTNsTnZyV0xPTXZWTFRYd0FHaWdtQ084UmZWb28zd2ZfdF9sMkZoeFRYRkdWM0d5bFNyVGptbmtFWnd5SzZ1Y0dEbGN2ZzJHOU84eGR2UUR6c2pucmF5em1oQjJ4Q3Y0V29fd3VfNkVkaHl1LWVhNHFfSWhPQ2VLZ3VaSUNzdVlDcTZwaWU4MjBpTlBpTzBsdFdINl95WUk1ZkZQSU5B?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-17T16:38:04+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Polícia alega legítima defesa em caso de morte em Guaíba G1"
+    },
+    {
+      "id": "826311502ae1",
+      "titulo": "Natal à beira do Guaíba reúne música, desfiles e encontros com o Papai Noel no Parque Pontal",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZU93aUZLYktiMHdCX2VpWG5MT0pkZnZCem5JVFA5QWV6MmwzbHJxU2Y2YTRHQUVrMmZ5NGpja2EtdnVPN3A4ZGU0eE1JeHk3aXp3eklMNktKa2Y2d2RLTVhPU3Bsc2FXc2tOYTU0dDVVeHYwbWxIRUFpY0JESTB5dHZNb3NfMERIVUlET3dsZEtTV21haWNlbGRfTmZjd0FpbWxkZmI2YkJTaFVFcmtzejF4UVQ?oc=5",
+      "fonte": "Rádio Guaíba",
+      "publicado_em": "2026-12-17T14:30:00+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Natal à beira do Guaíba reúne música, desfiles e encontros com o Papai Noel no Parque Pontal Rádio Guaíba"
     },
     {
       "id": "d24418944570",
@@ -304,6 +334,26 @@
       "resumo": "Pesquisa identifica mudanças no fundo do Guaíba após enchente de 2024 Sul 21"
     },
     {
+      "id": "583c3819b394",
+      "titulo": "Vazamentos são identificados durante ação de fiscalização em redes de abastecimento de água de Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVzFSbklqbzZfWHNRbS0yVGtIZk9qbHNIeWV5MEM4N1JmWHBtTVNERm0zaHBMcm9VVFk2VkdJaTUzclp1cVhMRnRTU2UxV2VnNzFaN2swSFZUQVFubmN5V1dFc1JEaFREdjAwRDRZWkxic01qMmtnemk3cTZqMURnN1BHcDA2b0FFdE9ZUFN3MHV3MzNnazk5VzJUV21VUGJuN2JFUzRlYkF1VGR2enJqTmxmUE9NS2ZMOXVZWlNCbXFxSkxta3NZ?oc=5",
+      "fonte": "CORSAN",
+      "publicado_em": "2026-12-11T18:43:00+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Vazamentos são identificados durante ação de fiscalização em redes de abastecimento de água de Guaíba CORSAN"
+    },
+    {
+      "id": "dcc575af3a62",
+      "titulo": "Pesquisa da Unisinos investiga como a inundação de maio de 2024 modificou a morfologia do sistema formado pelo Delta do Jacuí e pelo Lago Guaíba – Notícias Unisinos",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcFZfOVluTDUtTEx6bEctelloQmdyNUhIcFk1Q2xGQWpsaW9qN2k0TS1mNDYza3U0QjMzZHdXSElwREsxdHNoRGk0SFpaclZDcWRxZ3d1OWNPVTROMkM1cGRKZzZNMU9NRkpaa0ZjZF9FVmw5LUh4ZTdBbmR2bjNINnlmaURRXzJDQmpHc29sdVVzdXVDeUNMSjhrNmxfUnJTOUpfTHhpZXBDMUE0WXRJYks5TGF3NmR1a0R3MjZuWUpCQ19yVUh4aFFOYWVCMzBnV0E4UDVIMkJNTDlqT3FBRWJ2RTRPd1ZzTmpTNEJCZjB4ekpuZEt1SFBwTHdSSmI5TThvM1pLNW55dw?oc=5",
+      "fonte": "Unisinos",
+      "publicado_em": "2026-12-11T17:36:50+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Pesquisa da Unisinos investiga como a inundação de maio de 2024 modificou a morfologia do sistema formado pelo Delta do Jacuí e pelo Lago Guaíba – Notícias Unisinos Unisinos"
+    },
+    {
       "id": "989349ecce46",
       "titulo": "Enchente de 2024: pesquisa aponta erosão, transporte e deposição de materiais no Guaíba, Jacuí e Laguna dos Patos",
       "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPd2JFUUVRZDVERnE4TklKbUp4VHBxNGl5MWNfZFcxMFQwVFdSRVRyOUlEbF9rQ19EemdyT1Z4RzVXWHpGTFNzX1ZTdVNCR2ppdzNGT3ozVTVQWG95ejgyX2NrYmJOTUNMU05SVnM1NWp5aHpoQWp4SWM3a09YYms0OHFIMVY2UUo5X25GbXZTRF81SU9JLUN1T1ZRVGVwVUswNnRldmRFeTExWnRETUQ4TkstNmd3Y21Ma05YbDF1N3hDTVlwZDFJSnBVQk1OUmExZi1pa0lKNGZzWjl0Y1VtNDlWRURCZkVDQnFORzk3Vk10VUF1aGNwUTBIc3doRzBMTXR3MkVqWVF5VmxCQWFpWmRwblpyYjZDYms4azZBNllKeG1Jbl9QM01nMGllZVFmQWVnMlhyYXBGZw?oc=5",
@@ -322,55 +372,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "Guaíba tem dois pontos em condições de receber banhistas no bairro Lami Prefeitura de Porto Alegre"
-    },
-    {
-      "id": "63cfe92cd0ca",
-      "titulo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEI0WTJMTVRtZ2pwRHlJTXJ1WU1VUnhfZ1JoYnYzdHlPN3RrUzRyZ3FwZmFlNUpzOFpKTG1mSS10UG9zUGJBeVJCZGNjMF9SUTBwRUk5YTUzX0xQcGRMeWJ1eDRyRVNDbWZaOGFOdjc4VWd3RFNIWGJ6d0tkSmxpR0VEUFFyVTUxaGFjQ1ZnOTdSYV9LUFRWMlNKX2RLQ3M2REU3ajE0MkxDOHBrMUo5N3pTV1JwUFd5RFVFU0lR?oc=5",
-      "fonte": "Prefeitura de Porto Alegre",
-      "publicado_em": "2026-12-11T08:00:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Prefeitura de Porto Alegre"
-    },
-    {
-      "id": "ab018fb50c79",
-      "titulo": "Congestionamento marca a chegada à Capital de Guaíba ou Eldorado do Sul",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUFlLXE2a1lHLWxESk5Ca0wxb1FyVS01T1RNVmU0cjNSQjN0NDFsa3ctTTVHX1JvZktDWEpCUVA1Q1oxLXdBRVlUazNnNnBCVkZjY21YQURqVXFhTzRXNWNab1pSbE54QnZ4YVZrYUEzcU1ySjFmSnZCQXNLVXNlZk5VV3hjd3dHTEpzQnVWRl9KeEV4akpMT2JWU0lFMVZIYU9CcWlVWUdGMkhGc1hOVGsybHQwaFVWWU5PSTZBcDZJbzhhSFNkMVNEcXJnbVJsZHdZLXczYUUtdEh3eWQwWlhVMjB6ZG42dlHSAfgBQVVfeXFMT1R1V3ZzZWxKUWVNQ1UxVWYwQ1Y4LWswUFdKVGhpWEstSmJmMjJYTzZiYWFKVmNReXJ0bm1qd3VjQnh2OWxzekl6SVFLTFhKQ3NjNzZ3LUNIU2FDdDBFV3U5UXRQSUg4RGcyaU5hblVteVk5MW9IeWpsdnRoWERyN2xhb1pEaTcwcFAyRVZ6akFhckJFNmVVV3ZLOHVDUldpYXd4Q3pjajM5a0V1azgtblFaNHZtY0RDamRGblM1UWloc0tDZW1OV0JobmFrRDBXSUZqMEFQekRLUzJBTlhBRWJZdkZuUHlBQ1JweU53N3Qzd1RYbTA0anI?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-10T23:26:00+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Congestionamento marca a chegada à Capital de Guaíba ou Eldorado do Sul G1"
-    },
-    {
-      "id": "3d913a4e9721",
-      "titulo": "Pagamento do 13º em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGJDOGNBZFlWeEZUMnZRaUNPelE0X3BoV2pnaWZJU29saUVHbHV0Vk9LNmdCVThBaFhmNFFLN3RlYldDa203eThVRE9sZkFZTDRSUUFFVWhQSnN3WjdIYWNRUDF6Q3RGeWxMNzIydVdZZlJnai0zOW5ld3ZKS0Vya3d1NEFjV1VIczR4alUyNm9KM2V4MGNVZVEwa2lVcDlfZWpLWnh6WVBtbzFsQmh3ZUZvONIBwgFBVV95cUxOWEU2LWIwekVMeWZ6TGRfZUJOQjFDUTROajBTTHR4VVMzSUU4WHFINlBSaEEyZnFmcGRwU0h3VVJMZGhFM0ZRZHNTaHNfb1YzbVhxbXJwdFBQX1l1U0I3aTdYbExydWhxR0pZT3J4OFFXM2lvVENHMDNJSzVuUEhjZkczcGhxVlYtZENhT1ZHbDRnMlQxLUhxbWFFeU5Qc1RMRHJUWHZMX1o0ZERHVDZVWTdOaGhiOGw2MDZaWEJidDluZw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-10T18:56:09+00:00",
-      "categoria": null,
-      "feed": "recentes"
-    },
-    {
-      "id": "326c59758375",
-      "titulo": "https://buritionline.com.br/rs/guaiba/terrenoshowdebola/?utm_medium=banner&utm_source=port",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkFoU3BGVUhDcU9jQWc1N3o0Z3lFZl9pSWhBQmRBdXhreE1NUnVYQ0paczRYcTllYzd0ZlVkYnV3TnhZRjZjZjZONl9DazZYdUNxZFduWHJfTDdOOVpiaEdBNXJCdUcweHJoNW9mLWw0cUZQSXd6bUY4YVZtaUhmS3NHaGVTWnpBTUpUOHMzQVRjSFFRR3d1UkhkcEEtdGdwbExrbktNRGVHOGlrYUs0dVdkVzJFV0lka0pHUWdkbVNmWUpFVDlzTXRKYW4wZw?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-10T17:12:25+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "https://buritionline.com.br/rs/guaiba/terrenoshowdebola/?utm_medium=banner&utm_source=port Repórter Guaibense"
-    },
-    {
-      "id": "a74ccb7e0dac",
-      "titulo": "\"Transformamos sonhos não realizados em medidas de fracasso\": estreia filme premiado feito em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONERKZTVuQV9BUXVUTW9VZnN3b0xtSnV5Ym9QbEtKMHM3VXNxMzZEMnVrMU83TnJkTXpWNGZGajVWblk1QXBlUk55WkpZbDhKSWRkMk1IX2FTTHp5bjJ3Y0pUS0tsemZYM1JIQWhaaXJyT2hJaW4zeFhrcUI3b2NmRWZnMWVkTVYwLUdYcWpadDg2Q0pTOUpPMmVTb0ZOQ0taWTVKajQ3UUVtSHp3VGgtYmhIZGs2WG9OMmdTeXR4Z3Bvb1BFZ1J2OWMzM1NlWDZISF9kMGc2cFdETGhlVlR2TWdIZ0N1czAwV1N1Vk50MGdfcDRaeEJIR0NGT0FjNmlYUThwTDdJRzUxOWd0YmhURUZMWHVVdTVIa1hoLUpISVFNa3doenZOWE13?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-10T15:24:46+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "\"Transformamos sonhos não realizados em medidas de fracasso\": estreia filme premiado feito em Guaíba GZH"
     }
   ],
   "noticias_home": [
@@ -393,16 +394,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Inteligência artificial, engenharia química, comércio exterior e fisioterapia estão entre as ofertas do Ulbra Signature no município"
-    },
-    {
-      "id": "42244fc40eee",
-      "titulo": "Câmara de Vereadores aprova projeto que regulamenta estacionamento rotativo pago em Guaíba",
-      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-aprova-projeto-que-regulamenta-estacionamento-rotativo-pago-em-guaiba",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "A Prefeitura ainda deverá sancionar a lei e abrir o processo de licitação para a contratação da empresa responsável pelo serviço"
     },
     {
       "id": "df46675f97b9",
@@ -443,6 +434,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
+    },
+    {
+      "id": "8f03aa4fd548",
+      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
+      "url": "https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
       "id": "667f17b9d3f5",
