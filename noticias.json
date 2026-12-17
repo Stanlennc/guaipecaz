@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T22:02:46.831216+00:00",
+  "gerado_em": "2026-12-17T04:42:36.849862+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -142,6 +142,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "A cidade foi a primeira a registrar feminicídio neste ano no Rio Grande do Sul"
+    },
+    {
+      "id": "df46675f97b9",
+      "titulo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/estudantes-de-guaiba-conquistam-premios-na-olimpiada-brasileira-de-matematica-20256",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Dois alunos receberam medalha nacional de ouro e prata, da EMEF Anita Garibaldi"
     },
     {
       "id": "667f17b9d3f5",
@@ -362,16 +372,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "Guaíba tem dois pontos em condições de receber banhistas no bairro Lami Prefeitura de Porto Alegre"
-    },
-    {
-      "id": "e129d5f55f95",
-      "titulo": "Jovem Pan resgata íntegra da transmissão da Rádio Guaíba do título mundial do Grêmio em 1983",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNME43LUx1SGduVnpHTzJseHBtb005bTR4eTBVdHZQR2R2T1pWVG9SUEJTaWh6UGtVUldfUDFIcHlzY1FTdnp6dkMtNkxfVXppZnFndFFzNVRra2dZRWRvd2Uwc0FnNGc2R052SGpXT2Jjb2JCSzNfRDV6b2FuOVlYNHQ2cGRxWFpiaEpRV09jaHdhTHhIdW9MSGVQbktoczBkYWU2b1Z2alRIN3dOMjZOTzJqazJDbnB1UFBoTmM2aWoxZFU0MjduX1QyWHkzSFZUSUw5VUR5eUxlRTFMY1E?oc=5",
-      "fonte": "Jovem Pan",
-      "publicado_em": "2026-12-11T11:31:34+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Jovem Pan resgata íntegra da transmissão da Rádio Guaíba do título mundial do Grêmio em 1983 Jovem Pan"
     }
   ],
   "noticias_home": [
@@ -446,14 +446,14 @@
       "resumo": "A cidade foi a primeira a registrar feminicídio neste ano no Rio Grande do Sul"
     },
     {
-      "id": "667f17b9d3f5",
-      "titulo": "Sine Guaíba oferece pelo menos 18 vagas de emprego nesta semana; veja a lista",
-      "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-oferece-pelo-menos-18-vagas-de-emprego-nesta-semana-veja-a-lista",
+      "id": "df46675f97b9",
+      "titulo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/estudantes-de-guaiba-conquistam-premios-na-olimpiada-brasileira-de-matematica-20256",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "Os interessados podem cadastrar seus currículos de segunda a sexta-feira diretamente na agência"
+      "resumo": "Dois alunos receberam medalha nacional de ouro e prata, da EMEF Anita Garibaldi"
     }
   ]
 }
