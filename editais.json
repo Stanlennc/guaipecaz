@@ -1,8 +1,17 @@
 {
-  "gerado_em": "2026-12-17T12:22:58.172161+00:00",
+  "gerado_em": "2026-12-17T21:46:52.811720+00:00",
   "fonte_oficial": "https://www.diariomunicipal.com.br/famurs/pesquisar",
   "entidade_famurs": "963876",
   "editais": [
+    {
+      "id": "0cb3bc445167",
+      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWRPcDdmQ0hJdTJhY0dDVTQ2cS1sc3cwel82MFNEUS1NeWFTNno1cTRKY2RobWd3ZENXZXdfZ1BiMlJvTkRNSzhnWUFqR0hEeS1qYnNvWXE3MnFfMU44UVNJV1NjOWlXcUtUOFN4ZUFqemdMX3FqeTV2RVlmMGRjc3N1WEZ2dDdMVkFhRXBsOUF3Y2NQQnJya0pxNVRvTGQwcFM1SkNJWVBXWmt1Q05PVGhhTVlhWjNYZEZRMTJkaEtEdldjUnEtTXkxbEVpRENNRldMT0Jhd1Y5cnZq?oc=5",
+      "fonte": "Repórter Guaibense",
+      "tipo": "vaga",
+      "publicado_em": "2026-12-17T18:20:00+00:00",
+      "feed": "vagas"
+    },
     {
       "id": "4b89f0e761c4",
       "titulo": "Sine Guaíba oferece pelo menos 18 vagas de emprego nesta semana; veja a lista",
@@ -19,15 +28,6 @@
       "fonte": "Repórter Guaibense",
       "tipo": "vaga",
       "publicado_em": "2026-12-01T08:00:00+00:00",
-      "feed": "vagas"
-    },
-    {
-      "id": "fb60e256a92d",
-      "titulo": "Frentista, vendedor, eletricista e mais: Sine Guaíba oferta 19 vagas de emprego nesta quinta-feira",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLVJrbkRmUFVMNlBxemhwYTJpbGJvWlpZZ3QzTW9aV0ZlaHk0T19fS0kwWkZiU1JidWlsYS1haUx2TXh5a1c3STFzMEs1VExlR01RaDdDc3RMZUtaLUhEQUNaTXVMNkZGZG5uc0lpMURrdlJQSFlWbWZiTGRBSkdBNWZYc2RrSXNEcmxicjYwXzhsdTlQSHpwSmoyb0c5aGVhSk9sVDM2cHJiMWtKd1B2LWFNQU5iY2VJRGhSRlg4clZnV0FoaFZnSjMzUGdPUkFUR0QxZUtIZw?oc=5",
-      "fonte": "Repórter Guaibense",
-      "tipo": "vaga",
-      "publicado_em": "2026-11-19T08:00:00+00:00",
       "feed": "vagas"
     },
     {
@@ -103,10 +103,10 @@
       "feed": "licitacao"
     },
     {
-      "id": "2b7d59709330",
-      "titulo": "Polícia Civil realiza operação para combater fraudes em licitações em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXRLSXozMldNQ1JDYnYxWVJpTnY2Q0doQV8zUGRidTZhcW5TSzgxLXhHdDJ4bFhhTDh3Y3MxeDZiVV9iU3ZrRzdnV2VmQjFtUlkxWDlJSE1CbHN5Zm5mWFJkNmluNnpuT2k1eGJ3WDVucE1pYk5aaFJOM1hBYmZMNS05N1dUcDBfRHNPRnVBSlpxZW13NzkybVRUSEQyZzFhZHh5MkFuZnczY2U0TEE?oc=5",
-      "fonte": "radiocaicara.com.br",
+      "id": "33e209d5ad4d",
+      "titulo": "Operação da Polícia Civil mira fraudes em licitações e pagamentos irregulares na prefeitura de Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNYUt5QkJzdVJhRFRreDhlZGlGOTVaMFVqN0xacFM4YjdKdFZkZ1BPNUthVy1FbW1HZ2I0TG41MERvb3QtNHh4TXBZdVFtMF9Mc1F3cUs3UDRHVkE0dFhUM3F4bHV1MG1Ick9jUlNmdnYwU2Jtclo3cW1VdWVadTVNVGFsVjliWEJTQ2tiMDVwY3BEdVpGZlByVEdCSFl2SkZXaHFNejZhUFBCMnpRdlBmN2ZkZjNDdHNkQ2EwRmF5Z25pSDYtV2tyTmZ2cUo1TG9fSFNoZWRWS3pjSXptb2hnS21lYlQxRnk5WWJ3SVZYSThQcWtlSVU4N0Y2Zk9sQ3NMQ2pzR3BFR1pPNWE3Qk5kRTE0OUFHTDk5dmhEWkFUcF9UZw?oc=5",
+      "fonte": "Terra",
       "tipo": "licitacao",
       "publicado_em": "2026-10-22T07:00:00+00:00",
       "feed": "licitacao"
