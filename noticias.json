@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T10:26:35.159244+00:00",
+  "gerado_em": "2026-12-18T17:24:25.587791+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -140,7 +140,7 @@
       "fonte": "G1",
       "publicado_em": "2026-12-18T05:19:46+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove G1"
     },
     {
@@ -164,14 +164,14 @@
       "resumo": "Gestão da prefeita Claudinha Jardim garante incremento de R$ 15,53 milhões de ICMS para Guaíba Jornal O Sul"
     },
     {
-      "id": "21f46bd07906",
-      "titulo": "Polícia alega legítima defesa em caso de morte em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkhlUF9mOXVUeHcxT3I1amtaT0pGR19iaHQ1V01OUm1EWWtiYzA0VHp5eG1KT05FTFE2Tnh4alY4UzEzVXNfSGxfWFF0WDFzQWVFeFpWWnVWNWszRUk5S1Yxekc4OHA4SFA1Q29kX3FtUHE4Y3Azck9jcTlYSkZrdmYwMEx6QTFVWmxsQkd3MExnZTZuZmFXZUtPNkhHREE5SzRSWGtzb1JoeUV1M2NyUlBVYkt3U1JsOWNhZm5YMWVlZVZQcXg5U3FmbmRNNEtDZEZ2UGo3MERyUlHSAeoBQVVfeXFMTWQxOWNfbjRhdnFncF9YR2Y3NDJsS2QyX1lVX1dXTHpqYnJEMldzMUsxeGdjcXF6cmZ6aFkzeGdnOVJ3N3lnaHRvcTFEUTNsTnZyV0xPTXZWTFRYd0FHaWdtQ084UmZWb28zd2ZfdF9sMkZoeFRYRkdWM0d5bFNyVGptbmtFWnd5SzZ1Y0dEbGN2ZzJHOU84eGR2UUR6c2pucmF5em1oQjJ4Q3Y0V29fd3VfNkVkaHl1LWVhNHFfSWhPQ2VLZ3VaSUNzdVlDcTZwaWU4MjBpTlBpTzBsdFdINl95WUk1ZkZQSU5B?oc=5",
+      "id": "c9b57167edca",
+      "titulo": "Vídeo: Polícia alega legítima defesa em caso de morte em Guaíba | Vídeos Jornal do Almoço",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkhlUF9mOXVUeHcxT3I1amtaT0pGR19iaHQ1V01OUm1EWWtiYzA0VHp5eG1KT05FTFE2Tnh4alY4UzEzVXNfSGxfWFF0WDFzQWVFeFpWWnVWNWszRUk5S1Yxekc4OHA4SFA1Q29kX3FtUHE4Y3Azck9jcTlYSkZrdmYwMEx6QTFVWmxsQkd3MExnZTZuZmFXZUtPNkhHREE5SzRSWGtzb1JoeUV1M2NyUlBVYkt3U1JsOWNhZm5YMWVlZVZQcXg5U3FmbmRNNEtDZEZ2UGo3MERyUlE?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-17T16:38:04+00:00",
       "categoria": null,
       "feed": "vizinhos",
-      "resumo": "Polícia alega legítima defesa em caso de morte em Guaíba G1"
+      "resumo": "Vídeo: Polícia alega legítima defesa em caso de morte em Guaíba | Vídeos Jornal do Almoço G1"
     },
     {
       "id": "826311502ae1",
@@ -264,6 +264,16 @@
       "resumo": "Atendimento em parceria com o Procon amplia acesso aos serviços de saneamento em Guaíba, Cachoeirinha e Esteio CORSAN"
     },
     {
+      "id": "82c98e36236d",
+      "titulo": "Pesquisa estuda os impactos ocultos das enchentes de 2024 no Lago Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3RXeFVsREwtaVE2b3Z1Z2ZMQnRCdGt6anNNeGozc0VMTjkyeTlZbVlkbU5TOTVDTU5wbm1yamdtSDJCS0VJRk5BS0pPd0cyV3hBZXk1WjhsUXkwdm9zQ0VYcUtoa1o3MVhDNHpocnpzMlFTMWwzbkFTcTVFTmF3aFMtQVU2MGZ1WjJDdVBra1BpZ0V4cndlRERuenZuY3NwZzJGaFRFNURfQ3lUUXZKM21B?oc=5",
+      "fonte": "bra1.com.br",
+      "publicado_em": "2026-12-14T20:15:58+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Pesquisa estuda os impactos ocultos das enchentes de 2024 no Lago Guaíba bra1.com.br"
+    },
+    {
       "id": "e1304efdd3c1",
       "titulo": "Projeto Guaíba: entre o tempo da ciência e a pressa do desenvolvimento",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHZIeFhfemM0di01cUc0Mno4aURpRjNEYml4Y3NhVU03Z0wxMVBieERJT1NLZEpoVGlITWMzMGhTbURnaENHLW50T1NrTEktN3lhbU9iMFA3TkMtdmVtaDhFa0tiZ2xqenRaSlo4TnBseVZPZFBCbm0yUFBPcS1MaTk5YUlSVnNHZHNNVDNWRVh5LV9sVkExd0RGM2JyWUtzeTNGTk1idGo0NWVjb3VZeDIzaw?oc=5",
@@ -274,14 +284,14 @@
       "resumo": "Projeto Guaíba: entre o tempo da ciência e a pressa do desenvolvimento Brasil de Fato"
     },
     {
-      "id": "1bb063e483f2",
-      "titulo": "Pesquisa da Unisinos aponta que enchente de 2024 não provocou assoreamento generalizado do Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGdueF91dnpaMDhzTi1FVmVnWFp0NmhmM0RiN3pOUHAxYVM5MnNGcGRTSEstOWlBcHNwWjdkYzVnVnB4WWtZbkNJWmxYSmtIMklBNkhPNGdHX0VFYkxZcUJHdGlfYU5uajVhcFVUZFl3QnF0QlgzWV92NWFpQm05bnNCY1o3WUxBNURXdTdETUloR3A4bmtscjJaWlZZTHIxU3VEdnVSZjZFanhTd0VOdDc4dlhad2NPLWJYS3BobUFKRnVLUGc?oc=5",
-      "fonte": "Berlinda News",
-      "publicado_em": "2026-12-13T12:42:13+00:00",
+      "id": "262a8b489257",
+      "titulo": "Pedal ao pôr do sol: estúdio de Porto Alegre leva o indoor cycling à orla do Guaíba neste domingo",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UbXNkWk9fNUtMdGFOTXBnQ3p4SllsVmRpY2VSZFBYNTNZZlRRakNaYTZTNkg5QnJfOFVrZllmVl9EQXNZYU1uWm5VZ0FBX0Y2N3lUUHhIWGdfTXkwejd3OFNqb2ozNloxMDE40gFwQVVfeXFMTnRKb0F6aFRfWEVRYmpiSmZpQm41WUlrM1RNUWZIMHkwOFBIN29KallhVGEwWnRmZFVOSnRlaldpanM1djhOVXIwN04yNW5INXhKZTZwTmxES3hSMWJBdXYtbXhCY0RXVENiVEV5RjBfNA?oc=5",
+      "fonte": "Jornal O Sul",
+      "publicado_em": "2026-12-13T15:31:57+00:00",
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Pesquisa da Unisinos aponta que enchente de 2024 não provocou assoreamento generalizado do Guaíba Berlinda News"
+      "feed": "vizinhos",
+      "resumo": "Pedal ao pôr do sol: estúdio de Porto Alegre leva o indoor cycling à orla do Guaíba neste domingo Jornal O Sul"
     },
     {
       "id": "187664d2695e",
@@ -354,24 +364,14 @@
       "resumo": "Pesquisa da Unisinos investiga como a inundação de maio de 2024 modificou a morfologia do sistema formado pelo Delta do Jacuí e pelo Lago Guaíba – Notícias Unisinos Unisinos"
     },
     {
-      "id": "989349ecce46",
-      "titulo": "Enchente de 2024: pesquisa aponta erosão, transporte e deposição de materiais no Guaíba, Jacuí e Laguna dos Patos",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPd2JFUUVRZDVERnE4TklKbUp4VHBxNGl5MWNfZFcxMFQwVFdSRVRyOUlEbF9rQ19EemdyT1Z4RzVXWHpGTFNzX1ZTdVNCR2ppdzNGT3ozVTVQWG95ejgyX2NrYmJOTUNMU05SVnM1NWp5aHpoQWp4SWM3a09YYms0OHFIMVY2UUo5X25GbXZTRF81SU9JLUN1T1ZRVGVwVUswNnRldmRFeTExWnRETUQ4TkstNmd3Y21Ma05YbDF1N3hDTVlwZDFJSnBVQk1OUmExZi1pa0lKNGZzWjl0Y1VtNDlWRURCZkVDQnFORzk3Vk10VUF1aGNwUTBIc3doRzBMTXR3MkVqWVF5VmxCQWFpWmRwblpyYjZDYms4azZBNllKeG1Jbl9QM01nMGllZVFmQWVnMlhyYXBGZw?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-11T16:42:47+00:00",
+      "id": "9112ccf730b9",
+      "titulo": "Arambaré e Guaíba recebem novas ambulâncias do SAMU em investimento de R$ 6,4 milhões no RS",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRHR1alhVYUdVeTg1bC1oNmtXazRqRTNDd1pkR2xBbUpNcFJmR0E2QkhXUlctX25zbmMzSkFGUlB5ODg5R2k4SUNNX0NvWmNGSUdnSXM4N3VxazFkQ3ppM2N5OHN6M1FVV1pjV2RjdFdRN0V6RVFpS2h4WlZZZ2hsMWRxVUJPREd2cUdTVDhrdWo3b2hJcXMyX0d0OE0welFlT3JXUWt6am1EekdHVzFsdHVnQ2VQN0ZnSjRGUFZpUUZaV2RnMkNFaUtha2phb1VfN0lDUjZZOGxtVnpmZzdJ?oc=5",
+      "fonte": "Portal de Camaquã",
+      "publicado_em": "2026-12-11T17:28:36+00:00",
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Enchente de 2024: pesquisa aponta erosão, transporte e deposição de materiais no Guaíba, Jacuí e Laguna dos Patos GZH"
-    },
-    {
-      "id": "979455afb037",
-      "titulo": "Guaíba tem dois pontos em condições de receber banhistas no bairro Lami",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRE5Lc2V6eW8yYlBrdU9xODVydEsxX2g1YmVScU5hUmlfZDZfdW40RjFRUjJ1TmVfX0kyZFNVQ2FnYzZqeVZvS2hUcTJ4RmM5bjc1M2tYb3Y0alhPbG5IYUhwUk10OWczVzQ1c3lRZG5tYi16eUV3T2xJQVVZU2cwUzlxNjVKdlY2eXlqMFIzMWdLZkpxTmJWdjl5TmJZalFtZEZpSEdWVnZlY0R3cVQyTw?oc=5",
-      "fonte": "Prefeitura de Porto Alegre",
-      "publicado_em": "2026-12-11T13:31:39+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Guaíba tem dois pontos em condições de receber banhistas no bairro Lami Prefeitura de Porto Alegre"
+      "feed": "vizinhos",
+      "resumo": "Arambaré e Guaíba recebem novas ambulâncias do SAMU em investimento de R$ 6,4 milhões no RS Portal de Camaquã"
     }
   ],
   "noticias_home": [
@@ -442,7 +442,7 @@
       "fonte": "G1",
       "publicado_em": "2026-12-18T05:19:46+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove G1"
     },
     {
