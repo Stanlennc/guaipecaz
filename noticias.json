@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T23:20:55.583436+00:00",
+  "gerado_em": "2026-12-18T03:58:45.137851+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -132,6 +132,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
+      "id": "9d6705d88a1b",
+      "titulo": "Guaíba amplia repasses do ICMS",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zTkkweFhHQ1FtOUhuY2FLV050YkVZQi1lZ3BxVmdIcW1WNGw3bnNxVzd6aENTV0x4cWI4bHhFc0FnYm5hVi0tTGpkUmY4dWNjckFjUk9HZ2hyZDBjdlZuWlk5V2Nkd9IBa0FVX3lxTE5DcFVJZmdwVVNpWnh5bGY1ZUw5TTgxOE1FRmlZS1NuYld3dkRVZzg0SVBPeEtQcTNfTm1mWHhlWXVpNjYtMEVJdktyaXJ5WjdJcjE2QVNpMWlTa191WDRNYVRjN3lUUjBDcUtz?oc=5",
+      "fonte": "Jornal O Sul",
+      "publicado_em": "2026-12-18T02:33:05+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Guaíba amplia repasses do ICMS Jornal O Sul"
     },
     {
       "id": "94f4026ca2f9",
@@ -362,16 +372,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Prefeitura de Porto Alegre"
-    },
-    {
-      "id": "a74ccb7e0dac",
-      "titulo": "\"Transformamos sonhos não realizados em medidas de fracasso\": estreia filme premiado feito em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONERKZTVuQV9BUXVUTW9VZnN3b0xtSnV5Ym9QbEtKMHM3VXNxMzZEMnVrMU83TnJkTXpWNGZGajVWblk1QXBlUk55WkpZbDhKSWRkMk1IX2FTTHp5bjJ3Y0pUS0tsemZYM1JIQWhaaXJyT2hJaW4zeFhrcUI3b2NmRWZnMWVkTVYwLUdYcWpadDg2Q0pTOUpPMmVTb0ZOQ0taWTVKajQ3UUVtSHp3VGgtYmhIZGs2WG9OMmdTeXR4Z3Bvb1BFZ1J2OWMzM1NlWDZISF9kMGc2cFdETGhlVlR2TWdIZ0N1czAwV1N1Vk50MGdfcDRaeEJIR0NGT0FjNmlYUThwTDdJRzUxOWd0YmhURUZMWHVVdTVIa1hoLUpISVFNa3doenZOWE13?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-11T07:35:05+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "\"Transformamos sonhos não realizados em medidas de fracasso\": estreia filme premiado feito em Guaíba GZH"
     }
   ],
   "noticias_home": [
@@ -436,6 +436,16 @@
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
+      "id": "9d6705d88a1b",
+      "titulo": "Guaíba amplia repasses do ICMS",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zTkkweFhHQ1FtOUhuY2FLV050YkVZQi1lZ3BxVmdIcW1WNGw3bnNxVzd6aENTV0x4cWI4bHhFc0FnYm5hVi0tTGpkUmY4dWNjckFjUk9HZ2hyZDBjdlZuWlk5V2Nkd9IBa0FVX3lxTE5DcFVJZmdwVVNpWnh5bGY1ZUw5TTgxOE1FRmlZS1NuYld3dkRVZzg0SVBPeEtQcTNfTm1mWHhlWXVpNjYtMEVJdktyaXJ5WjdJcjE2QVNpMWlTa191WDRNYVRjN3lUUjBDcUtz?oc=5",
+      "fonte": "Jornal O Sul",
+      "publicado_em": "2026-12-18T02:33:05+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Guaíba amplia repasses do ICMS Jornal O Sul"
+    },
+    {
       "id": "94f4026ca2f9",
       "titulo": "Gestão da prefeita Claudinha Jardim garante incremento de R$ 15,53 milhões de ICMS para Guaíba",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM3FscVhKS1hGcEg3M1pSME9rTUE3Zjluc0poNlVLNzhQT3BiQlQzeWpNMlBwRko5VklPQ3JZVzRSMUh3REJVYUluOUJiRDlxaXR0M1hLMGltTzNEaGFmWHpKRFp1RUtJNjBCbWY0UGxKNlFMNlpvVkwtN0NXbjlxSXpTbFpVekNzTzRJMGFZUGxISl85Tjc1c1ZfbnYwLVFzOGk0LTJreUFUMngxZ21QdlBzeWxvazNR0gG-AUFVX3lxTFA3VHRPaHRRdTJmSmVlNFRpZ1I5dEYyR21tY3NQdWp0QlNjQ09Id1Q5V0doQjUzYldwWVI3NVZldFl5RndsQndHbG9nY3M0anczVFJ2QVZLcE9tMm5oMFJxczhrdm1hbG1rUGpna2kzcVJ4SHVtUVM0blBBeWxtTHM5RnZUS3dyOENHTnpYZXBkbWFjemQ1MWMzRGJoOW9jWWJ5M29RXzRKZ0NmM1A3OXVBN0twRWNfT1d0bDh3a0E?oc=5",
@@ -444,16 +454,6 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Gestão da prefeita Claudinha Jardim garante incremento de R$ 15,53 milhões de ICMS para Guaíba Jornal O Sul"
-    },
-    {
-      "id": "21f46bd07906",
-      "titulo": "Polícia alega legítima defesa em caso de morte em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkhlUF9mOXVUeHcxT3I1amtaT0pGR19iaHQ1V01OUm1EWWtiYzA0VHp5eG1KT05FTFE2Tnh4alY4UzEzVXNfSGxfWFF0WDFzQWVFeFpWWnVWNWszRUk5S1Yxekc4OHA4SFA1Q29kX3FtUHE4Y3Azck9jcTlYSkZrdmYwMEx6QTFVWmxsQkd3MExnZTZuZmFXZUtPNkhHREE5SzRSWGtzb1JoeUV1M2NyUlBVYkt3U1JsOWNhZm5YMWVlZVZQcXg5U3FmbmRNNEtDZEZ2UGo3MERyUlHSAeoBQVVfeXFMTWQxOWNfbjRhdnFncF9YR2Y3NDJsS2QyX1lVX1dXTHpqYnJEMldzMUsxeGdjcXF6cmZ6aFkzeGdnOVJ3N3lnaHRvcTFEUTNsTnZyV0xPTXZWTFRYd0FHaWdtQ084UmZWb28zd2ZfdF9sMkZoeFRYRkdWM0d5bFNyVGptbmtFWnd5SzZ1Y0dEbGN2ZzJHOU84eGR2UUR6c2pucmF5em1oQjJ4Q3Y0V29fd3VfNkVkaHl1LWVhNHFfSWhPQ2VLZ3VaSUNzdVlDcTZwaWU4MjBpTlBpTzBsdFdINl95WUk1ZkZQSU5B?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-17T16:38:04+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Polícia alega legítima defesa em caso de morte em Guaíba G1"
     }
   ]
 }
