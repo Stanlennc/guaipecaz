@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T03:58:45.137851+00:00",
+  "gerado_em": "2026-12-18T10:26:35.159244+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -132,6 +132,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
+      "id": "e13e5ce2a734",
+      "titulo": "Previsão do tempo hoje para Guaíba (RS): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQU0ZkT05kcmx0OXVHOTVRS1dWb0pqeE9NX3g3bGVrOVJzbnpmdVpXMnhSX0I0a2ttZW43SkJOeS0tTjcyTDZ3NER3dnF3UGdxX1dBWEo4azVUVGg4aHlwYVpCczlZWlE1QV9UR19UZmVqbHJxZGZvaXlzSG9lcUtpMDJlNEZYLXF4Qm4zU1dEeE5CeGJxN09qdHRadlZFMFJuUmw5RzBlRkdoZEp5RkF0Umd4UTdyUl9OZktOUWpCeXpHTXl5RmxGN3o2b0kzbFFDYW9Vd0JoM2tLRVZ1SmhwcWlKQUNiMHNOV29Hc3hIZjhsTUNENlZtYUhpb0lpNmxXdjlTbHVpeHY0MUk4bFNnai1oWkVNdDZ5RlZmQlg0MTdtZzlzMkZqS182WlBodmRmd3ZnM0tvb9IBxgJBVV95cUxNTkJhTGkxeTNFNDllTmFXREUtbkJmdEZnWVJqc0lRcG80aF9KblZSVjhHQTV1Sk9PWVpxaTZVZGF5NFNxaG4zNDZEMGtDS3lwbllfXzZ3Vkxid1RlMnlRMWlBMEUtV3ZZSGJpUHRzaXJiaERYWDNOVmMySkNxQmtzdWZnblpFb29JRHpBTzEyMDFhSWtEWFlTbmZxSFlPeTFNMGdCdFZ4dlRzYnR3cWxhaC04cG13N1VmY3plZDY4ckxQOWZ0OVNheERCY2lVMkxyaVU1VTFWczhGb1d2QmV2OXRtQWlNUW5kMm1FMVl6QUphOEQ1dldqTVFKaE51VmcycnNQYzFTLVM1NF9kazZrSHRBSW1id0F3a1BwX09kSnZKZzlDajhpeFpNSzE3VjhnMVJhcGJGYzFXZ1k2YnJpQ2NwR01kZw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T05:19:46+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove G1"
     },
     {
       "id": "9d6705d88a1b",
@@ -290,7 +300,7 @@
       "fonte": "UOL Economia",
       "publicado_em": "2026-12-12T09:11:16+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "google",
       "resumo": "Gasolina em Guaíba (RS) subiu ou caiu nesta semana? Veja preço UOL Economia"
     },
     {
@@ -362,16 +372,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "Guaíba tem dois pontos em condições de receber banhistas no bairro Lami Prefeitura de Porto Alegre"
-    },
-    {
-      "id": "63cfe92cd0ca",
-      "titulo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEI0WTJMTVRtZ2pwRHlJTXJ1WU1VUnhfZ1JoYnYzdHlPN3RrUzRyZ3FwZmFlNUpzOFpKTG1mSS10UG9zUGJBeVJCZGNjMF9SUTBwRUk5YTUzX0xQcGRMeWJ1eDRyRVNDbWZaOGFOdjc4VWd3RFNIWGJ6d0tkSmxpR0VEUFFyVTUxaGFjQ1ZnOTdSYV9LUFRWMlNKX2RLQ3M2REU3ajE0MkxDOHBrMUo5N3pTV1JwUFd5RFVFU0lR?oc=5",
-      "fonte": "Prefeitura de Porto Alegre",
-      "publicado_em": "2026-12-11T08:00:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Dmae divulga primeiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Prefeitura de Porto Alegre"
     }
   ],
   "noticias_home": [
@@ -436,6 +436,16 @@
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
+      "id": "e13e5ce2a734",
+      "titulo": "Previsão do tempo hoje para Guaíba (RS): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQU0ZkT05kcmx0OXVHOTVRS1dWb0pqeE9NX3g3bGVrOVJzbnpmdVpXMnhSX0I0a2ttZW43SkJOeS0tTjcyTDZ3NER3dnF3UGdxX1dBWEo4azVUVGg4aHlwYVpCczlZWlE1QV9UR19UZmVqbHJxZGZvaXlzSG9lcUtpMDJlNEZYLXF4Qm4zU1dEeE5CeGJxN09qdHRadlZFMFJuUmw5RzBlRkdoZEp5RkF0Umd4UTdyUl9OZktOUWpCeXpHTXl5RmxGN3o2b0kzbFFDYW9Vd0JoM2tLRVZ1SmhwcWlKQUNiMHNOV29Hc3hIZjhsTUNENlZtYUhpb0lpNmxXdjlTbHVpeHY0MUk4bFNnai1oWkVNdDZ5RlZmQlg0MTdtZzlzMkZqS182WlBodmRmd3ZnM0tvb9IBxgJBVV95cUxNTkJhTGkxeTNFNDllTmFXREUtbkJmdEZnWVJqc0lRcG80aF9KblZSVjhHQTV1Sk9PWVpxaTZVZGF5NFNxaG4zNDZEMGtDS3lwbllfXzZ3Vkxid1RlMnlRMWlBMEUtV3ZZSGJpUHRzaXJiaERYWDNOVmMySkNxQmtzdWZnblpFb29JRHpBTzEyMDFhSWtEWFlTbmZxSFlPeTFNMGdCdFZ4dlRzYnR3cWxhaC04cG13N1VmY3plZDY4ckxQOWZ0OVNheERCY2lVMkxyaVU1VTFWczhGb1d2QmV2OXRtQWlNUW5kMm1FMVl6QUphOEQ1dldqTVFKaE51VmcycnNQYzFTLVM1NF9kazZrSHRBSW1id0F3a1BwX09kSnZKZzlDajhpeFpNSzE3VjhnMVJhcGJGYzFXZ1k2YnJpQ2NwR01kZw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T05:19:46+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove G1"
+    },
+    {
       "id": "9d6705d88a1b",
       "titulo": "Guaíba amplia repasses do ICMS",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zTkkweFhHQ1FtOUhuY2FLV050YkVZQi1lZ3BxVmdIcW1WNGw3bnNxVzd6aENTV0x4cWI4bHhFc0FnYm5hVi0tTGpkUmY4dWNjckFjUk9HZ2hyZDBjdlZuWlk5V2Nkd9IBa0FVX3lxTE5DcFVJZmdwVVNpWnh5bGY1ZUw5TTgxOE1FRmlZS1NuYld3dkRVZzg0SVBPeEtQcTNfTm1mWHhlWXVpNjYtMEVJdktyaXJ5WjdJcjE2QVNpMWlTa191WDRNYVRjN3lUUjBDcUtz?oc=5",
@@ -444,16 +454,6 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Guaíba amplia repasses do ICMS Jornal O Sul"
-    },
-    {
-      "id": "94f4026ca2f9",
-      "titulo": "Gestão da prefeita Claudinha Jardim garante incremento de R$ 15,53 milhões de ICMS para Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM3FscVhKS1hGcEg3M1pSME9rTUE3Zjluc0poNlVLNzhQT3BiQlQzeWpNMlBwRko5VklPQ3JZVzRSMUh3REJVYUluOUJiRDlxaXR0M1hLMGltTzNEaGFmWHpKRFp1RUtJNjBCbWY0UGxKNlFMNlpvVkwtN0NXbjlxSXpTbFpVekNzTzRJMGFZUGxISl85Tjc1c1ZfbnYwLVFzOGk0LTJreUFUMngxZ21QdlBzeWxvazNR0gG-AUFVX3lxTFA3VHRPaHRRdTJmSmVlNFRpZ1I5dEYyR21tY3NQdWp0QlNjQ09Id1Q5V0doQjUzYldwWVI3NVZldFl5RndsQndHbG9nY3M0anczVFJ2QVZLcE9tMm5oMFJxczhrdm1hbG1rUGpna2kzcVJ4SHVtUVM0blBBeWxtTHM5RnZUS3dyOENHTnpYZXBkbWFjemQ1MWMzRGJoOW9jWWJ5M29RXzRKZ0NmM1A3OXVBN0twRWNfT1d0bDh3a0E?oc=5",
-      "fonte": "Jornal O Sul",
-      "publicado_em": "2026-12-17T18:31:51+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Gestão da prefeita Claudinha Jardim garante incremento de R$ 15,53 milhões de ICMS para Guaíba Jornal O Sul"
     }
   ]
 }
