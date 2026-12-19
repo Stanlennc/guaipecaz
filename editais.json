@@ -1,17 +1,8 @@
 {
-  "gerado_em": "2026-12-18T21:36:09.406368+00:00",
+  "gerado_em": "2026-12-19T03:53:53.629335+00:00",
   "fonte_oficial": "https://www.diariomunicipal.com.br/famurs/pesquisar",
   "entidade_famurs": "963876",
   "editais": [
-    {
-      "id": "0cb3bc445167",
-      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWRPcDdmQ0hJdTJhY0dDVTQ2cS1sc3cwel82MFNEUS1NeWFTNno1cTRKY2RobWd3ZENXZXdfZ1BiMlJvTkRNSzhnWUFqR0hEeS1qYnNvWXE3MnFfMU44UVNJV1NjOWlXcUtUOFN4ZUFqemdMX3FqeTV2RVlmMGRjc3N1WEZ2dDdMVkFhRXBsOUF3Y2NQQnJya0pxNVRvTGQwcFM1SkNJWVBXWmt1Q05PVGhhTVlhWjNYZEZRMTJkaEtEdldjUnEtTXkxbEVpRENNRldMT0Jhd1Y5cnZq?oc=5",
-      "fonte": "Repórter Guaibense",
-      "tipo": "vaga",
-      "publicado_em": "2026-12-17T18:20:00+00:00",
-      "feed": "vagas"
-    },
     {
       "id": "4b89f0e761c4",
       "titulo": "Sine Guaíba oferece pelo menos 18 vagas de emprego nesta semana; veja a lista",
@@ -31,12 +22,30 @@
       "feed": "vagas"
     },
     {
+      "id": "6dc364aa5379",
+      "titulo": "SECRETARIA MUNICIPAL DE CULTURA ERRATA Nº 01/2026 RESULTADO PRELIMINAR RETIFICADO EDITAL DE CHAMAMENTO PÚBLICO Nº 03/2026 OCUPA GUAÍBA – INTERVENÇÕES URBANAS POLÍTICA NACIONAL ALDIR BLANC – PNAB — Diá",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWGJoTGFfbnI3QWE0NXAxY3FPQjlyV3E3T2N1anZKV1Z0QnFpNVVCSFBaVFdxNWZoeHJlMi1IQnZZUUpidVlBYWRRRVh6VWVuWU40YzZuVU8tdkF5RmMyM3B5Qlh3dkhvUlE?oc=5",
+      "fonte": "Agiliza Sergipe",
+      "tipo": "diario",
+      "publicado_em": "2026-11-30T08:00:00+00:00",
+      "feed": "famurs"
+    },
+    {
       "id": "fb60e256a92d",
       "titulo": "Frentista, vendedor, eletricista e mais: Sine Guaíba oferta 19 vagas de emprego nesta quinta-feira",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLVJrbkRmUFVMNlBxemhwYTJpbGJvWlpZZ3QzTW9aV0ZlaHk0T19fS0kwWkZiU1JidWlsYS1haUx2TXh5a1c3STFzMEs1VExlR01RaDdDc3RMZUtaLUhEQUNaTXVMNkZGZG5uc0lpMURrdlJQSFlWbWZiTGRBSkdBNWZYc2RrSXNEcmxicjYwXzhsdTlQSHpwSmoyb0c5aGVhSk9sVDM2cHJiMWtKd1B2LWFNQU5iY2VJRGhSRlg4clZnV0FoaFZnSjMzUGdPUkFUR0QxZUtIZw?oc=5",
       "fonte": "Repórter Guaibense",
       "tipo": "vaga",
       "publicado_em": "2026-11-19T08:00:00+00:00",
+      "feed": "vagas"
+    },
+    {
+      "id": "aa26f6cd84b1",
+      "titulo": "Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana; veja a lista",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2hwRlZwd21ncHZ5c2UzUXpxeEw4Z0Jpdmp5S0dMVV9HVndjbEZSNlcwTUFGcmZaSEVFSFZHOXFYcUN4cVEzQnBIR0xCTHRvQ1lTYW1KTjdrYTI1Vzc5MUZ1aUsybFBSbktxU3ZHcmFZb2dDUm12T2F2RlIzeV9mMS1UdDZ4WmVSTU16dDJfS0tkdzdRd29CdHNVcFR5aGlVYlk1Q2Y5X2h4dHdSYUd1c2UzUmp0NzlFVnNZ?oc=5",
+      "fonte": "Repórter Guaibense",
+      "tipo": "vaga",
+      "publicado_em": "2026-11-10T08:00:00+00:00",
       "feed": "vagas"
     },
     {
@@ -98,15 +107,6 @@
       "titulo": "PGM e ex-subprocurador de Guaíba estão entre os alvos de operação que investiga fraude em licitações",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOY0kwcGxWX0dLV25TSWJQTEhMbnp5cF9NRmtKRW1iaGJ3Y2h2eHVfSWVxUXV5d0Z5ck5SY2x0eWpfb0hwdlhZU0Jtc1FXeWFuZlVqa0JLc1Q0eEQtS0M5WFR0c3h1ZGNUTjBpVGVlRFZXWF9PSWpGZUh1T0h3ZTJsckJSUENJSzhJcWRRdGRzX1JnaVk3MG8tZGFfcTNzb3NTNGI3R25OSWZSUkt3MjNIcm43MkVfOVBLczIyVU9pTzkyUUVBUWs3WEtxWmY1Yk5SZ1l1WGllejljYVFsWUZtdFlkZjZINFpJQjdROV9vdUZfd3hWdktUNW41b3hId1U?oc=5",
       "fonte": "Correio do Povo",
-      "tipo": "licitacao",
-      "publicado_em": "2026-10-22T07:00:00+00:00",
-      "feed": "licitacao"
-    },
-    {
-      "id": "33e209d5ad4d",
-      "titulo": "Operação da Polícia Civil mira fraudes em licitações e pagamentos irregulares na prefeitura de Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNYUt5QkJzdVJhRFRreDhlZGlGOTVaMFVqN0xacFM4YjdKdFZkZ1BPNUthVy1FbW1HZ2I0TG41MERvb3QtNHh4TXBZdVFtMF9Mc1F3cUs3UDRHVkE0dFhUM3F4bHV1MG1Ick9jUlNmdnYwU2Jtclo3cW1VdWVadTVNVGFsVjliWEJTQ2tiMDVwY3BEdVpGZlByVEdCSFl2SkZXaHFNejZhUFBCMnpRdlBmN2ZkZjNDdHNkQ2EwRmF5Z25pSDYtV2tyTmZ2cUo1TG9fSFNoZWRWS3pjSXptb2hnS21lYlQxRnk5WWJ3SVZYSThQcWtlSVU4N0Y2Zk9sQ3NMQ2pzR3BFR1pPNWE3Qk5kRTE0OUFHTDk5dmhEWkFUcF9UZw?oc=5",
-      "fonte": "Terra",
       "tipo": "licitacao",
       "publicado_em": "2026-10-22T07:00:00+00:00",
       "feed": "licitacao"
