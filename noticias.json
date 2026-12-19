@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T21:36:54.630614+00:00",
+  "gerado_em": "2026-12-19T01:00:38.137325+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -74,6 +74,66 @@
   ],
   "noticias": [
     {
+      "id": "9996b933bd22",
+      "titulo": "Ulbra Guaíba lança 20 cursos de graduação em nova modalidade, com aulas práticas no campus às terças e quintas",
+      "url": "https://www.reporterguaibense.com.br/noticia/ulbra-guaiba-lanca-20-cursos-de-graduacao-em-nova-modalidade-com-aulas-praticas-no-campus-as-tercas-e-quintas",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Inteligência artificial, engenharia química, comércio exterior e fisioterapia estão entre as ofertas do Ulbra Signature no município"
+    },
+    {
+      "id": "df46675f97b9",
+      "titulo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/estudantes-de-guaiba-conquistam-premios-na-olimpiada-brasileira-de-matematica-20256",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Dois alunos receberam medalha nacional de ouro e prata, da EMEF Anita Garibaldi"
+    },
+    {
+      "id": "d8ffe2e086d0",
+      "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
+      "url": "https://www.reporterguaibense.com.br/noticia/circulo-saude-amplia-rede-credenciada-com-clinicas-alo-doutor-em-guaiba-e-outras-quatro-cidades-gauchas",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Em Guaíba, estão disponíveis consultas em Traumatologia, Dermatologia, Pediatria, Clínica Médica e Ginecologia"
+    },
+    {
+      "id": "1565fa6fa615",
+      "titulo": "24º Festival de Cinema Estudantil anuncia destaques da edição do centenário de Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/24-festival-de-cinema-estudantil-anuncia-destaques-da-edicao-do-centenario-de-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "A programação também contemplou homenagens a personalidades e instituições que contribuem para o desenvolvimento do audiovisual e da educação"
+    },
+    {
+      "id": "c494b95529ce",
+      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
+      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
+    },
+    {
+      "id": "8f03aa4fd548",
+      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
+      "url": "https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
       "id": "27de8f90ecbd",
       "titulo": "Dá pra tomar banho no Guaíba? Veja os locais que estão liberados",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUdxMWtENVhhbW5mc1UtUkxNaDRuMV9Gc1JmcUJ4eXJGLWd6WVA0SkQwOUFuOU03djJjb3JId2IwNndydzEwRE1kUG1EQzFRVGl3d2xWbDdYSmgxNU9pc2twa01xb2hUTEZMQnBEWnRTMkFCbVBrVTlFc3pYbTFZelVtaVZhNXVXMm9tQ2JLLTJYZnY4RUtUY0tLSFZWX1pCYm1STjFwb1YtUmZvTnRHUWdfNA?oc=5",
@@ -120,7 +180,7 @@
       "fonte": "G1",
       "publicado_em": "2026-12-18T05:19:46+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove G1"
     },
     {
@@ -142,16 +202,6 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Gestão da prefeita Claudinha Jardim garante incremento de R$ 15,53 milhões de ICMS para Guaíba Jornal O Sul"
-    },
-    {
-      "id": "0cb3bc445167",
-      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWRPcDdmQ0hJdTJhY0dDVTQ2cS1sc3cwel82MFNEUS1NeWFTNno1cTRKY2RobWd3ZENXZXdfZ1BiMlJvTkRNSzhnWUFqR0hEeS1qYnNvWXE3MnFfMU44UVNJV1NjOWlXcUtUOFN4ZUFqemdMX3FqeTV2RVlmMGRjc3N1WEZ2dDdMVkFhRXBsOUF3Y2NQQnJya0pxNVRvTGQwcFM1SkNJWVBXWmt1Q05PVGhhTVlhWjNYZEZRMTJkaEtEdldjUnEtTXkxbEVpRENNRldMT0Jhd1Y5cnZq?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-17T18:20:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana Repórter Guaibense"
     },
     {
       "id": "c9b57167edca",
@@ -192,16 +242,6 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens G1"
-    },
-    {
-      "id": "d904010c398b",
-      "titulo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdVFxYURPQS1TRTRncjd5VDNCa3FoZ2tIR0ZfZldhWXJvZ183bmtNZmd0U2VYTEVBTlAtdlptcDNyRUdOOGdIREZZZTkyWm5wbUpHQUpyTGdzX2ZtcDU0OWdGeFJ2b2dNWWRHaUhJWEpGMG5OZTFPRXZCSHd3QWs1am5BcXJGdzdHRHJQU0hiSW9GenhVOU9pZkNiRk5hajkwcWRkWW5kLVNCOXRTaDVnRGJVUnNLcjRMTWY3NnotZ0Q2by1yb0Q4?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-16T23:04:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026 Repórter Guaibense"
     },
     {
       "id": "c12352bba3e9",
@@ -264,16 +304,6 @@
       "resumo": "Atendimento em parceria com o Procon amplia acesso aos serviços de saneamento em Guaíba, Cachoeirinha e Esteio CORSAN"
     },
     {
-      "id": "82c98e36236d",
-      "titulo": "Pesquisa estuda os impactos ocultos das enchentes de 2024 no Lago Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3RXeFVsREwtaVE2b3Z1Z2ZMQnRCdGt6anNNeGozc0VMTjkyeTlZbVlkbU5TOTVDTU5wbm1yamdtSDJCS0VJRk5BS0pPd0cyV3hBZXk1WjhsUXkwdm9zQ0VYcUtoa1o3MVhDNHpocnpzMlFTMWwzbkFTcTVFTmF3aFMtQVU2MGZ1WjJDdVBra1BpZ0V4cndlRERuenZuY3NwZzJGaFRFNURfQ3lUUXZKM21B?oc=5",
-      "fonte": "bra1.com.br",
-      "publicado_em": "2026-12-14T20:15:58+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Pesquisa estuda os impactos ocultos das enchentes de 2024 no Lago Guaíba bra1.com.br"
-    },
-    {
       "id": "e1304efdd3c1",
       "titulo": "Projeto Guaíba: entre o tempo da ciência e a pressa do desenvolvimento",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHZIeFhfemM0di01cUc0Mno4aURpRjNEYml4Y3NhVU03Z0wxMVBieERJT1NLZEpoVGlITWMzMGhTbURnaENHLW50T1NrTEktN3lhbU9iMFA3TkMtdmVtaDhFa0tiZ2xqenRaSlo4TnBseVZPZFBCbm0yUFBPcS1MaTk5YUlSVnNHZHNNVDNWRVh5LV9sVkExd0RGM2JyWUtzeTNGTk1idGo0NWVjb3VZeDIzaw?oc=5",
@@ -284,14 +314,14 @@
       "resumo": "Projeto Guaíba: entre o tempo da ciência e a pressa do desenvolvimento Brasil de Fato"
     },
     {
-      "id": "18015f4b42be",
-      "titulo": "Ulbra Guaíba lança 20 cursos de graduação em nova modalidade, com aulas práticas no campus às terças e quintas",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM00xaHdBT3VuOXY1LWw0Q2ZXVU9Gd3Nja0VibUQ3Vi1sT3VtOGIyLVh6VDRQRmJJMk5ZbXY1anl5ZXFpMDk5ck9sYzlUNmJHbTVaT0ZkQm12VmlHeklVTzI5WjQyQzE4YjlkRkVmbVhOVWQ3bzhqN2RFMm1qWVBKMnBtRTlXRVZySUxfcU5MOUpOUHo0bUwxTXNMbEtuVXBoYWpVTG9NUldhTzRRemhXYTBSUUlLaWlscmlPTmgxX2UwYVJaVUlIRmg1d2lOR3JULUo1VTJTMXVwS05LdlNad1VUS1gzY2g2ckE?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-14T14:33:00+00:00",
+      "id": "95f048894808",
+      "titulo": "Só dois pontos do Guaíba estão liberados para banho em Porto Alegre, mostra relatório",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTDhydXMyVHZKMWtXRGpWOVdYbmR2c3RvWF9yR2UzUmpGczY2X2pxZkV2MG5sckEya3JCNVhpNGxaZDVheHlYWGxNUEtUR2VwaWZfTjl1aU9GUmc4a2p4SWVfZnFqdWJmVzk1c1E0VmR3X0wxN0puOE1wOEJFYnQzX2ZHNkU4QTZHT2diMDloY2FuS3U1aHp6Y0hrQXo3aFl2aUdScDgwekhaWmhaMTNMYm1vOEJ6S1hBcHlMb1hCQ05xQQ?oc=5",
+      "fonte": "bra1.com.br",
+      "publicado_em": "2026-12-13T20:15:53+00:00",
       "categoria": null,
-      "feed": "reporter",
-      "resumo": "Ulbra Guaíba lança 20 cursos de graduação em nova modalidade, com aulas práticas no campus às terças e quintas Repórter Guaibense"
+      "feed": "vizinhos",
+      "resumo": "Só dois pontos do Guaíba estão liberados para banho em Porto Alegre, mostra relatório bra1.com.br"
     },
     {
       "id": "187664d2695e",
@@ -300,7 +330,7 @@
       "fonte": "Brasil de Fato",
       "publicado_em": "2026-12-13T12:00:00+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "Apenas dois pontos do Guaíba estão próprios para banho em Porto Alegre, aponta relatório Brasil de Fato"
     },
     {
@@ -324,26 +354,6 @@
       "resumo": "Quatro dos seis pontos monitorados no Guaíba estão impróprios para banho em Porto Alegre GZH"
     },
     {
-      "id": "8b860825ecd5",
-      "titulo": "Guaíba tem dois pontos próprios para banho no Lami",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkZIV1gwbGREWlB6RlE0TFhKamNOVzFJOUV4Z21CSVh4STJLNTB0NVpRbHBxU2RLdGwxeFp5Y2o2UFNRV3RyOFVkRkVsX0h1aXdjNUM5cTJneFNuOVF2VWIwaEN4T3hlUzFEUmI2bGgtTjZ6cHpfQ1JlRVFnNTY1OUFtdXg3cjEyRGtMaTY1X0NOR0dXUjByVnZMNzc?oc=5",
-      "fonte": "Real News",
-      "publicado_em": "2026-12-11T23:05:03+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Guaíba tem dois pontos próprios para banho no Lami Real News"
-    },
-    {
-      "id": "ffa0b63e359d",
-      "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONXVKTEF1MlVuY0pVdTR4UUJEbnZEM0ZVVWZHT2syb0JNYXc0NEs1bFBSY0NjN2hkWExPekdkOGU5aXFZTFVNN09ZRThabmoxcFVHal9GLWZEN29ZLVZpZzhrbkZFaDRnd3cwcXNGN1hOU2RKS1hRV0pSeXFfYkNldFQ2eF9PN3VxamNtb2U5YlBpeGlaT0FId1BNY29QYkxVd2hENXNiVnlaQVBkNE1aVUxoVDdWYWttekN1RjBTY2dMbUhrVS05NDJKcTlHRmNoRGlLQkhBQ3dyWG5vVmhJVm5R?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-11T17:05:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas Repórter Guaibense"
-    },
-    {
       "id": "4b89f0e761c4",
       "titulo": "Sine Guaíba oferece pelo menos 18 vagas de emprego nesta semana; veja a lista",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0hwdV9nX2QwZmo2ZndYLUQ0eXZzRURhYlNheDFoU3hWaTh4RVV2M0tpRmJCV192UFhnRzEtekVtT2xsVFVTZ29CSnFPaHRWZkhWRm1nWWsxU2syTTlud0JfLVVURS1rVUVBLTVKaDVLWHBhMUpyTUNWNzFwU2lFbHBjNmUzU2tnNXR4cW1VU1JrbUFRNTVVbGtDVHZqRE9mbGM5ZFVKSVJhZFRfajNwcDVTYjM4azBUUWFoMjJB?oc=5",
@@ -362,19 +372,69 @@
       "categoria": null,
       "feed": "reporter",
       "resumo": "https://buritionline.com.br/rs/guaiba/terrenoshowdebola/?utm_medium=banner&utm_source=port Repórter Guaibense"
-    },
-    {
-      "id": "5add27c768ca",
-      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2ZCSHRDenhTU2swWTRDemNzcUNqd1A0UjN2cGxkcnZIaUhsWkl0V2U5OERBUnVUdS1DelRGekN2UENGNjBILXJ5WXdSZUdqb25hbnNkaUVMQXc4N1dxdkVuQXFWZUticzRKXzBnOTBUTmZvN3lHMlp2c3BwV3FnVTZRbU1IWEtqV0kyMl9Gci1hS0x2WE9HeVlxek9rZkIzX1Y0eFJ2ZGR0TElhbkNtQTU3Y2MwRmpGRWhRVldua2lEcFhqTWF4RFYwNTdSRjJmT1I2Qk1vMDFtbHEyeGc?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-09T08:00:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz Repórter Guaibense"
     }
   ],
   "noticias_home": [
+    {
+      "id": "9996b933bd22",
+      "titulo": "Ulbra Guaíba lança 20 cursos de graduação em nova modalidade, com aulas práticas no campus às terças e quintas",
+      "url": "https://www.reporterguaibense.com.br/noticia/ulbra-guaiba-lanca-20-cursos-de-graduacao-em-nova-modalidade-com-aulas-praticas-no-campus-as-tercas-e-quintas",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Inteligência artificial, engenharia química, comércio exterior e fisioterapia estão entre as ofertas do Ulbra Signature no município"
+    },
+    {
+      "id": "df46675f97b9",
+      "titulo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/estudantes-de-guaiba-conquistam-premios-na-olimpiada-brasileira-de-matematica-20256",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Dois alunos receberam medalha nacional de ouro e prata, da EMEF Anita Garibaldi"
+    },
+    {
+      "id": "d8ffe2e086d0",
+      "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
+      "url": "https://www.reporterguaibense.com.br/noticia/circulo-saude-amplia-rede-credenciada-com-clinicas-alo-doutor-em-guaiba-e-outras-quatro-cidades-gauchas",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Em Guaíba, estão disponíveis consultas em Traumatologia, Dermatologia, Pediatria, Clínica Médica e Ginecologia"
+    },
+    {
+      "id": "1565fa6fa615",
+      "titulo": "24º Festival de Cinema Estudantil anuncia destaques da edição do centenário de Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/24-festival-de-cinema-estudantil-anuncia-destaques-da-edicao-do-centenario-de-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "A programação também contemplou homenagens a personalidades e instituições que contribuem para o desenvolvimento do audiovisual e da educação"
+    },
+    {
+      "id": "c494b95529ce",
+      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
+      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
+    },
+    {
+      "id": "8f03aa4fd548",
+      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
+      "url": "https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
     {
       "id": "27de8f90ecbd",
       "titulo": "Dá pra tomar banho no Guaíba? Veja os locais que estão liberados",
@@ -394,66 +454,6 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Divulgado o terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Jornal O Sul"
-    },
-    {
-      "id": "033f702c469c",
-      "titulo": "Porto Alegre: Orla do Guaíba tem quatro pontos impróprios para banho",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWd1dUw1dmpjdDBjSWNNS1hhYnItRVBFSmE0Y3ZidmQ1MUVRWUJiX0VIdXFjdnZQSklMcVFfZWdHc3pabllVRTB3eFdval9QWGM3LTVqV1daeTdtc240SzkxVnZSdjFUR0lMS25wQ0ZvbzVFbmt6YU5pSkVJTzdSUUxRajVzaW93MU9TNHF5X3M5bEtzbm1EUE9kVzFXa1czU3lFYTVUSQ?oc=5",
-      "fonte": "Agora RS",
-      "publicado_em": "2026-12-18T18:50:20+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Porto Alegre: Orla do Guaíba tem quatro pontos impróprios para banho Agora RS"
-    },
-    {
-      "id": "d029b97f3185",
-      "titulo": "Audiência Pública em Viamão trata da qualidade da água do Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYVowVU0wSllwcEwxdTJ4bEN2VDVMTU84dWxPNUdsb2RlazhHTmhSRnJ5ZW95TkYtMjZ0R3lUbWh6SlJYczB4VzNCY0lYNFJydXVZQ1NsSGZrVEV6cDhodXdUa3dKaDFna1VvSW5kLUhTYlEzeEEyVTBNeE9fcVBsN0FDMVJyajc3NU9Ob2MwWTlGVnNDWkFBOWFKYkFyRlAyZi1qOWg0dEZodw?oc=5",
-      "fonte": "PT Assembleia RS",
-      "publicado_em": "2026-12-18T18:36:29+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Audiência Pública em Viamão trata da qualidade da água do Guaíba PT Assembleia RS"
-    },
-    {
-      "id": "e13e5ce2a734",
-      "titulo": "Previsão do tempo hoje para Guaíba (RS): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQU0ZkT05kcmx0OXVHOTVRS1dWb0pqeE9NX3g3bGVrOVJzbnpmdVpXMnhSX0I0a2ttZW43SkJOeS0tTjcyTDZ3NER3dnF3UGdxX1dBWEo4azVUVGg4aHlwYVpCczlZWlE1QV9UR19UZmVqbHJxZGZvaXlzSG9lcUtpMDJlNEZYLXF4Qm4zU1dEeE5CeGJxN09qdHRadlZFMFJuUmw5RzBlRkdoZEp5RkF0Umd4UTdyUl9OZktOUWpCeXpHTXl5RmxGN3o2b0kzbFFDYW9Vd0JoM2tLRVZ1SmhwcWlKQUNiMHNOV29Hc3hIZjhsTUNENlZtYUhpb0lpNmxXdjlTbHVpeHY0MUk4bFNnai1oWkVNdDZ5RlZmQlg0MTdtZzlzMkZqS182WlBodmRmd3ZnM0tvb9IBxgJBVV95cUxNTkJhTGkxeTNFNDllTmFXREUtbkJmdEZnWVJqc0lRcG80aF9KblZSVjhHQTV1Sk9PWVpxaTZVZGF5NFNxaG4zNDZEMGtDS3lwbllfXzZ3Vkxid1RlMnlRMWlBMEUtV3ZZSGJpUHRzaXJiaERYWDNOVmMySkNxQmtzdWZnblpFb29JRHpBTzEyMDFhSWtEWFlTbmZxSFlPeTFNMGdCdFZ4dlRzYnR3cWxhaC04cG13N1VmY3plZDY4ckxQOWZ0OVNheERCY2lVMkxyaVU1VTFWczhGb1d2QmV2OXRtQWlNUW5kMm1FMVl6QUphOEQ1dldqTVFKaE51VmcycnNQYzFTLVM1NF9kazZrSHRBSW1id0F3a1BwX09kSnZKZzlDajhpeFpNSzE3VjhnMVJhcGJGYzFXZ1k2YnJpQ2NwR01kZw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T05:19:46+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove G1"
-    },
-    {
-      "id": "9d6705d88a1b",
-      "titulo": "Guaíba amplia repasses do ICMS",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zTkkweFhHQ1FtOUhuY2FLV050YkVZQi1lZ3BxVmdIcW1WNGw3bnNxVzd6aENTV0x4cWI4bHhFc0FnYm5hVi0tTGpkUmY4dWNjckFjUk9HZ2hyZDBjdlZuWlk5V2Nkd9IBa0FVX3lxTE5DcFVJZmdwVVNpWnh5bGY1ZUw5TTgxOE1FRmlZS1NuYld3dkRVZzg0SVBPeEtQcTNfTm1mWHhlWXVpNjYtMEVJdktyaXJ5WjdJcjE2QVNpMWlTa191WDRNYVRjN3lUUjBDcUtz?oc=5",
-      "fonte": "Jornal O Sul",
-      "publicado_em": "2026-12-18T02:33:05+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Guaíba amplia repasses do ICMS Jornal O Sul"
-    },
-    {
-      "id": "94f4026ca2f9",
-      "titulo": "Gestão da prefeita Claudinha Jardim garante incremento de R$ 15,53 milhões de ICMS para Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM3FscVhKS1hGcEg3M1pSME9rTUE3Zjluc0poNlVLNzhQT3BiQlQzeWpNMlBwRko5VklPQ3JZVzRSMUh3REJVYUluOUJiRDlxaXR0M1hLMGltTzNEaGFmWHpKRFp1RUtJNjBCbWY0UGxKNlFMNlpvVkwtN0NXbjlxSXpTbFpVekNzTzRJMGFZUGxISl85Tjc1c1ZfbnYwLVFzOGk0LTJreUFUMngxZ21QdlBzeWxvazNR0gG-AUFVX3lxTFA3VHRPaHRRdTJmSmVlNFRpZ1I5dEYyR21tY3NQdWp0QlNjQ09Id1Q5V0doQjUzYldwWVI3NVZldFl5RndsQndHbG9nY3M0anczVFJ2QVZLcE9tMm5oMFJxczhrdm1hbG1rUGpna2kzcVJ4SHVtUVM0blBBeWxtTHM5RnZUS3dyOENHTnpYZXBkbWFjemQ1MWMzRGJoOW9jWWJ5M29RXzRKZ0NmM1A3OXVBN0twRWNfT1d0bDh3a0E?oc=5",
-      "fonte": "Jornal O Sul",
-      "publicado_em": "2026-12-17T18:31:51+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Gestão da prefeita Claudinha Jardim garante incremento de R$ 15,53 milhões de ICMS para Guaíba Jornal O Sul"
-    },
-    {
-      "id": "0cb3bc445167",
-      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWRPcDdmQ0hJdTJhY0dDVTQ2cS1sc3cwel82MFNEUS1NeWFTNno1cTRKY2RobWd3ZENXZXdfZ1BiMlJvTkRNSzhnWUFqR0hEeS1qYnNvWXE3MnFfMU44UVNJV1NjOWlXcUtUOFN4ZUFqemdMX3FqeTV2RVlmMGRjc3N1WEZ2dDdMVkFhRXBsOUF3Y2NQQnJya0pxNVRvTGQwcFM1SkNJWVBXWmt1Q05PVGhhTVlhWjNYZEZRMTJkaEtEdldjUnEtTXkxbEVpRENNRldMT0Jhd1Y5cnZq?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-17T18:20:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana Repórter Guaibense"
     }
   ]
 }
