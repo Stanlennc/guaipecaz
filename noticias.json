@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-20T15:33:00.745238+00:00",
+  "gerado_em": "2026-12-20T19:47:20.763851+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -144,24 +144,24 @@
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
-      "id": "e1423890ccc1",
-      "titulo": "Guaíba segue com quatro pontos impróprios para banho, aponta relatório de balneabilidade",
-      "url": "https://sul21.com.br/noticias/geral/2026/12/guaiba-segue-com-quatro-pontos-improprios-para-banho-aponta-relatorio-de-balneabilidade/",
-      "fonte": "Sul21",
-      "publicado_em": "2026-12-19T14:15:00+00:00",
-      "categoria": "Geral",
-      "feed": "sul21_direto",
-      "resumo": "O terceiro relatório de balneabilidade do Guaíba da temporada 2026/2027, divulgado pelo Departamento Municipal de Água e Esgotos (Dmae) nesta sexta-feira (18), mantém apenas dois pontos em condições de receber banhistas. Ambos estão no bairro Lami: o posto 1 (nas imediações da segunda guarita de…"
+      "id": "12146c499f38",
+      "titulo": "Prova inspirada em fugas da Ilha do Presídio movimenta o Guaíba em Porto Alegre",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSGplLUdDTnNsd0hOOVFYTDhhOGxjS2thT1lxdlNma2dOdHVTQVFxNDVoUUxXZmRiT09hVzFtZ2p0VEcyWnlwVjVIVmZKWFEzVnk4OGV4ZDRhVHRVSURHSWg1alpPRG9xS2V1endrNlFhZGFkUHp3RDdlOExLMHJLbzdzRzAwWFFrRUJhaFZwbmo1TnpyVG9OZ3NxMWZGTG9iMHdwX2RVczBOWGRXWFJONUV3TU9zdkJDVjlkbFRaOFJuYWVKRm1wRjFOZENMOFhwclJpQ2FoYVhUTWNi?oc=5",
+      "fonte": "Correio do Povo",
+      "publicado_em": "2026-12-20T16:24:10+00:00",
+      "categoria": null,
+      "feed": "correio",
+      "resumo": "Prova inspirada em fugas da Ilha do Presídio movimenta o Guaíba em Porto Alegre Correio do Povo"
     },
     {
       "id": "56f16186e55f",
-      "titulo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "titulo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQeksxVlFqM2lIRzd2WlQtcGhHei1uYnpIUkh3T0taQUZFRlJYWEZlZXl0aHFjcTZZa3k1MVhEN0xkT19Zak5KeFljRGw4TlFGZVNvRzg4SlRBakNVUXY1UGtPTlgwZ202V0ttN1dmam5sRmp4MmpHTGE5LVpLN3JXM1ZuWTlMNGVyQWl1Y2ZNQ2FkQjBIaXNYNVNOSUVOZndPUU9fbE9uWlZYVVRsTnNyZ3c2TG44R3RHMzUxaFQ0TGlFUkItWFo4ZDBHNTd2N3JTcGwxRnZOTlN2dDFTV0RkbEVDbHdMLXJVZjlIbTlveC02VU1GTk9HNmFGQjFzZUUyN1hISlVkNUJabnNxU3REVS1sRWZkSVNGQUw3SHZEeThKVjZ20gGzAkFVX3lxTFBzWXhpdndYSmM3WjROczdMMmZ6c21vaHFMcDZVMTZrNVMtUUt1Mjh2TFJ2Nll0Y0VGZzBGVzh2OTNNMGZrQ0dXc01SdTRYbFlWVmJ5NmVOWlhCSGlPY3BQbG5NQ3MwN2FJSkhzWWVCeTZ5VGtkYUdVNEtLRENnRm1YS0RsWEFlYmstTmFJNV9yRFFWZXEtUnEtMFVGMU9uWXBraEg3UWx6VHJqZ1g3d0gyQzlUS1E3eEpmU1BMeEtLRndZNk1QZkJNNi16ZHp5eHhlQXlTVnpfdGREMUQxblYwTkFMTC1FT0lJckQzcHNsOG1MM1FVUlBrNXNkYnh0cnUxRmdyOWtvNEVyMGFFRHk0Z1MzejlaLVdtZTlPRjVpSHo0eEYtdi1Ma2kyTTJ6WVQ1Qjg?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-20T05:21:26+00:00",
       "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva G1"
+      "feed": "google",
+      "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite G1"
     },
     {
       "id": "3aba9259380a",
@@ -172,6 +172,16 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Hospital em Guaíba disponibiliza planos a partir de R$ 70 por pessoa Porto Alegre 24 Horas"
+    },
+    {
+      "id": "e0214d38a56b",
+      "titulo": "Guaíba segue com quatro pontos impróprios para banho, aponta relatório de balneabilidade",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVFMR2xTOXVqR2o2VFo5d3FQTklGRmNmZTJ3RWVGZkx1eHJsZE1oNl9iNm1yNmxDdi1uSXkzb21tb0lNcGRvQmJIZHZkN01zZmJWTnZJRmI4THFIc2VCdkl1dVZOTmcxZnQyZFNNVGdNNFNtMUJJZjA5Z3pIdVBTbVJxekctU1IwcFJRUkJLUThZZnpjclQyQ0ZPelVHTUtJcWNBUW5OdTFIaVZQUUNuYkROQ2VHOFlzb1lzMU1GdlQ4V05pcXJhejFpcVc?oc=5",
+      "fonte": "Sul 21",
+      "publicado_em": "2026-12-19T14:15:00+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Guaíba segue com quatro pontos impróprios para banho, aponta relatório de balneabilidade Sul 21"
     },
     {
       "id": "e02986714f26",
@@ -200,7 +210,7 @@
       "fonte": "G1",
       "publicado_em": "2026-12-19T05:21:25+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para G1"
     },
     {
@@ -362,16 +372,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "Atendimento em parceria com o Procon amplia acesso aos serviços de saneamento em Guaíba, Cachoeirinha e Esteio CORSAN"
-    },
-    {
-      "id": "95f048894808",
-      "titulo": "Só dois pontos do Guaíba estão liberados para banho em Porto Alegre, mostra relatório",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTDhydXMyVHZKMWtXRGpWOVdYbmR2c3RvWF9yR2UzUmpGczY2X2pxZkV2MG5sckEya3JCNVhpNGxaZDVheHlYWGxNUEtUR2VwaWZfTjl1aU9GUmc4a2p4SWVfZnFqdWJmVzk1c1E0VmR3X0wxN0puOE1wOEJFYnQzX2ZHNkU4QTZHT2diMDloY2FuS3U1aHp6Y0hrQXo3aFl2aUdScDgwekhaWmhaMTNMYm1vOEJ6S1hBcHlMb1hCQ05xQQ?oc=5",
-      "fonte": "bra1.com.br",
-      "publicado_em": "2026-12-13T20:15:53+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Só dois pontos do Guaíba estão liberados para banho em Porto Alegre, mostra relatório bra1.com.br"
     }
   ],
   "noticias_home": [
@@ -446,14 +446,14 @@
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
-      "id": "e1423890ccc1",
-      "titulo": "Guaíba segue com quatro pontos impróprios para banho, aponta relatório de balneabilidade",
-      "url": "https://sul21.com.br/noticias/geral/2026/12/guaiba-segue-com-quatro-pontos-improprios-para-banho-aponta-relatorio-de-balneabilidade/",
-      "fonte": "Sul21",
-      "publicado_em": "2026-12-19T14:15:00+00:00",
-      "categoria": "Geral",
-      "feed": "sul21_direto",
-      "resumo": "O terceiro relatório de balneabilidade do Guaíba da temporada 2026/2027, divulgado pelo Departamento Municipal de Água e Esgotos (Dmae) nesta sexta-feira (18), mantém apenas dois pontos em condições de receber banhistas. Ambos estão no bairro Lami: o posto 1 (nas imediações da segunda guarita de…"
+      "id": "12146c499f38",
+      "titulo": "Prova inspirada em fugas da Ilha do Presídio movimenta o Guaíba em Porto Alegre",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSGplLUdDTnNsd0hOOVFYTDhhOGxjS2thT1lxdlNma2dOdHVTQVFxNDVoUUxXZmRiT09hVzFtZ2p0VEcyWnlwVjVIVmZKWFEzVnk4OGV4ZDRhVHRVSURHSWg1alpPRG9xS2V1endrNlFhZGFkUHp3RDdlOExLMHJLbzdzRzAwWFFrRUJhaFZwbmo1TnpyVG9OZ3NxMWZGTG9iMHdwX2RVczBOWGRXWFJONUV3TU9zdkJDVjlkbFRaOFJuYWVKRm1wRjFOZENMOFhwclJpQ2FoYVhUTWNi?oc=5",
+      "fonte": "Correio do Povo",
+      "publicado_em": "2026-12-20T16:24:10+00:00",
+      "categoria": null,
+      "feed": "correio",
+      "resumo": "Prova inspirada em fugas da Ilha do Presídio movimenta o Guaíba em Porto Alegre Correio do Povo"
     }
   ]
 }
