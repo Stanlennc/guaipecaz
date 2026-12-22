@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T03:00:14.828683+00:00",
+  "gerado_em": "2026-12-22T10:59:45.643356+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -124,16 +124,6 @@
       "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
     },
     {
-      "id": "667f17b9d3f5",
-      "titulo": "Sine Guaíba oferece pelo menos 18 vagas de emprego nesta semana; veja a lista",
-      "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-oferece-pelo-menos-18-vagas-de-emprego-nesta-semana-veja-a-lista",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Os interessados podem cadastrar seus currículos de segunda a sexta-feira diretamente na agência"
-    },
-    {
       "id": "5147931ee80b",
       "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
       "url": "https://www.reporterguaibense.com.br/noticia/gerente-de-agronegocio-de-guaiba-apresenta-resultados-e-acoes-desenvolvidas-em-2026",
@@ -232,16 +222,6 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite G1"
-    },
-    {
-      "id": "e0214d38a56b",
-      "titulo": "Guaíba segue com quatro pontos impróprios para banho, aponta relatório de balneabilidade",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVFMR2xTOXVqR2o2VFo5d3FQTklGRmNmZTJ3RWVGZkx1eHJsZE1oNl9iNm1yNmxDdi1uSXkzb21tb0lNcGRvQmJIZHZkN01zZmJWTnZJRmI4THFIc2VCdkl1dVZOTmcxZnQyZFNNVGdNNFNtMUJJZjA5Z3pIdVBTbVJxekctU1IwcFJRUkJLUThZZnpjclQyQ0ZPelVHTUtJcWNBUW5OdTFIaVZQUUNuYkROQ2VHOFlzb1lzMU1GdlQ4V05pcXJhejFpcVc?oc=5",
-      "fonte": "Sul 21",
-      "publicado_em": "2026-12-19T14:15:00+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Guaíba segue com quatro pontos impróprios para banho, aponta relatório de balneabilidade Sul 21"
     },
     {
       "id": "e02986714f26",
@@ -354,6 +334,16 @@
       "resumo": "Natal à beira do Guaíba reúne música, desfiles e encontros com o Papai Noel no Parque Pontal Rádio Guaíba"
     },
     {
+      "id": "583a9c74c325",
+      "titulo": "Estudantes de Guaíba conquistam medalhas na Obmep 2026",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOFlFV3NQMnFUaHZfTUttaWpPOVNucDFsNmNQQjhZYW02MkdNSWZYcEtIcjVXcmt0VVJSUkY2aEtHWmpQLThRdDhRUHBBZTY1TXM3d3hOTzdIb3ZOX3JENUZMZUcwV0tkNy1aTUNxc0Jwc0hLdWVTR2xkV200QUdaUQ?oc=5",
+      "fonte": "Expansão",
+      "publicado_em": "2026-12-17T13:04:45+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Estudantes de Guaíba conquistam medalhas na Obmep 2026 Expansão"
+    },
+    {
       "id": "d24418944570",
       "titulo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPMVRLakc3WFI2NTNsY0VSTGNrYkY2Tm1NMk1GdGtjRlZwZHR4b0g5ellIZ1o5NjhJejZReGE1X182bzVmRGNVX3UwRURyUFRfVVNDWTFHNE9nMDZXM1hUbnpFa0IySkZ4M2VaUXFjcW8tZTNtREVMcW5ISkxUT2dzU2wyaVJ3MTM0bTJXWm1lZG5NcHdBWlB6S3NjckpfNXdhWEpNNjV0cWhTb19lOWE4WWtGNExrVGp2WGtTSXZaeUw1ZzN1dXExdWxpZzNTdWZscUU2U0V1djN2eTlxLTlCb2cxNUk4cFZDVFh6bmt6X3kzR3JESFlUenNteDVHd3QtazRyNUloMDhDN2NOaHFxODZKYzNOVDhhXzBzY1lEQlp4Y3FWRE00VElwSmNueWQ3M2fSAcACQVVfeXFMTlA4QS1Kc2dVTjJDR09faXZTaUJZYUFFcU5TSnBTSk53aXF3ckxOM0JjWWVfazZBVW9YZHRDdTdxOTRheDlFSE44VV9Sc1lNaVFiRjMwZ0VUZGhWRGI3Y2R1TXhnbHhxZ3pBdEtsUFlPZ2VvQ3V5eUh5OW4tMmJUN0Q0WVJNdDRyNjNscGlPQjVDa2h0WUZnNXNGZGM4NW16bWpCNmE1Q0JhdDJuWi02aHVzUU1VdEMza2ZndDFBQkVSTzJzNEFHWFhTUF9Nc2tReXVqRkhzeWFrZVA4Z1JHWUxzRXZ4WWZNWjBGekpjWG9WX25ETU5xX1J0eTFYZEhnVGVZRTgwV2VpVXRJOUxKQ3lvRjJpMGV2aHV5Q3h2bTRHdUxwazRmdzRFNUxfUDZmczNvMHBERzZQSjExbDcxMEo?oc=5",
@@ -372,6 +362,16 @@
       "categoria": null,
       "feed": "correio",
       "resumo": "Como a enchente modificou o Guaíba? Projeto investiga impactos geológicos nas profundezas do corpo hídrico Correio do Povo"
+    },
+    {
+      "id": "1d318e1e4d6d",
+      "titulo": "Jovem de 26 anos morre baleado pela Brigada Militar em atendimento durante crise de saúde mental em Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQaWRvRUZRU3FHVllsN3BKSk94aXpSbThfbG1sTDA2LXdEUGg4eFducnZLbkRhNnB6Qllwai04SVRyc0o0QXR0QzhvczdZNHVNRWdQc1YtRmdJdjdtNV9fUzdrQkZ2cDY2cnZPYUhqeUZ3OUM3bGtramJybkhUOF8tNzd6YkFPTFI4OGhMMlFyR1hzNUhmaFItUFlmUEY0RGVVSVVIT2VPSFdBVGpjdldoVGpDaGZKejdrb24xZURkdldWZVlYeUxfN2p6TWJzZ3QwTndCWXZfOGhyanJDc1JHVExXVE5zN09zX2ZZNnVTMi1NVDc5elgyVHA1WUwzTkU1TV9VOGxJTlU0QTNBT2FKbUZBSVVjbGl2djNmSFhUQnU?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-15T22:06:07+00:00",
+      "categoria": null,
+      "feed": "gzh_metro",
+      "resumo": "Jovem de 26 anos morre baleado pela Brigada Militar em atendimento durante crise de saúde mental em Guaíba GZH"
     }
   ],
   "noticias_home": [
@@ -426,16 +426,6 @@
       "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
     },
     {
-      "id": "667f17b9d3f5",
-      "titulo": "Sine Guaíba oferece pelo menos 18 vagas de emprego nesta semana; veja a lista",
-      "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-oferece-pelo-menos-18-vagas-de-emprego-nesta-semana-veja-a-lista",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Os interessados podem cadastrar seus currículos de segunda a sexta-feira diretamente na agência"
-    },
-    {
       "id": "5147931ee80b",
       "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
       "url": "https://www.reporterguaibense.com.br/noticia/gerente-de-agronegocio-de-guaiba-apresenta-resultados-e-acoes-desenvolvidas-em-2026",
@@ -454,6 +444,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
+      "id": "c87b554338f2",
+      "titulo": "Fuga da Ilha do Presídio transforma o Guaíba em arena de natação e aquathlon",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWE5wb3VWS3NfM1J4RVRUeW9JUTBIdHBCZHo5QjNiNk1lTGNCSzhzRmtjV2VMZU43alV0Y3B5bmxOYndZLW81enQ0V0QzaFVyTEpmU2c3Z3pfNjdQQXotQm1aZ3hsTWVaaXFPNUV2Q3NadnVZeGl6U0R1N244QkdWTHQtTnluVURGQXlodnMxZXNaRENvc2JQMU5iV1ZiYjM4dGRv0gGoAUFVX3lxTFBtblRkOGxVZm9sTUxwU0tyVUwxTERJbmM3TGNmSmhBSW1VLUs3aF9QdGp3clEtVmFycUpXN2I5eEJIMnMyUEMwbGY3clNLa19BUm1KWXkxYldtYUQyT2RfUGVONjF4d1oxNnVzYVB2WC10ckgyVHBaeFBialZ5dEFSVHpvWFZUYTdiaHgyTjVrVS1LNTk3M1lXRDJyelZ2eGRBZ1dLcjR1ag?oc=5",
+      "fonte": "Jornal O Sul",
+      "publicado_em": "2026-12-22T02:35:28+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Fuga da Ilha do Presídio transforma o Guaíba em arena de natação e aquathlon Jornal O Sul"
     }
   ]
 }
