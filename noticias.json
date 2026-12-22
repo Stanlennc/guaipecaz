@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T10:59:45.643356+00:00",
+  "gerado_em": "2026-12-22T18:46:15.128430+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -94,6 +94,16 @@
       "resumo": "Dois alunos receberam medalha nacional de ouro e prata, da EMEF Anita Garibaldi"
     },
     {
+      "id": "5147931ee80b",
+      "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/gerente-de-agronegocio-de-guaiba-apresenta-resultados-e-acoes-desenvolvidas-em-2026",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Danky Ovalhe apresentou o relatório na última terça-feira (18), na Câmara de Vereadores"
+    },
+    {
       "id": "d8ffe2e086d0",
       "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
       "url": "https://www.reporterguaibense.com.br/noticia/circulo-saude-amplia-rede-credenciada-com-clinicas-alo-doutor-em-guaiba-e-outras-quatro-cidades-gauchas",
@@ -124,14 +134,14 @@
       "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
     },
     {
-      "id": "5147931ee80b",
-      "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
-      "url": "https://www.reporterguaibense.com.br/noticia/gerente-de-agronegocio-de-guaiba-apresenta-resultados-e-acoes-desenvolvidas-em-2026",
+      "id": "765ac2516b8d",
+      "titulo": "Instituto CMPC encerra 2026 com mais de 60% das obras concluídas em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/instituto-cmpc-encerra-2026-com-mais-de-60-das-obras-concluidas-em-guaiba",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "Danky Ovalhe apresentou o relatório na última terça-feira (18), na Câmara de Vereadores"
+      "resumo": "Além do avanço na construção, foram promovidas atividades inclusivas de educação e cultura nas cidades de Guaíba e Barra do Ribeiro"
     },
     {
       "id": "8f03aa4fd548",
@@ -274,16 +284,6 @@
       "resumo": "Divulgado o terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Jornal O Sul"
     },
     {
-      "id": "033f702c469c",
-      "titulo": "Porto Alegre: Orla do Guaíba tem quatro pontos impróprios para banho",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWd1dUw1dmpjdDBjSWNNS1hhYnItRVBFSmE0Y3ZidmQ1MUVRWUJiX0VIdXFjdnZQSklMcVFfZWdHc3pabllVRTB3eFdval9QWGM3LTVqV1daeTdtc240SzkxVnZSdjFUR0lMS25wQ0ZvbzVFbmt6YU5pSkVJTzdSUUxRajVzaW93MU9TNHF5X3M5bEtzbm1EUE9kVzFXa1czU3lFYTVUSQ?oc=5",
-      "fonte": "Agora RS",
-      "publicado_em": "2026-12-18T18:50:20+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "Porto Alegre: Orla do Guaíba tem quatro pontos impróprios para banho Agora RS"
-    },
-    {
       "id": "d029b97f3185",
       "titulo": "Audiência Pública em Viamão trata da qualidade da água do Guaíba",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYVowVU0wSllwcEwxdTJ4bEN2VDVMTU84dWxPNUdsb2RlazhHTmhSRnJ5ZW95TkYtMjZ0R3lUbWh6SlJYczB4VzNCY0lYNFJydXVZQ1NsSGZrVEV6cDhodXdUa3dKaDFna1VvSW5kLUhTYlEzeEEyVTBNeE9fcVBsN0FDMVJyajc3NU9Ob2MwWTlGVnNDWkFBOWFKYkFyRlAyZi1qOWg0dEZodw?oc=5",
@@ -320,7 +320,7 @@
       "fonte": "G1",
       "publicado_em": "2026-12-17T16:38:04+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "Polícia alega legítima defesa em caso de morte em Guaíba G1"
     },
     {
@@ -396,6 +396,16 @@
       "resumo": "Dois alunos receberam medalha nacional de ouro e prata, da EMEF Anita Garibaldi"
     },
     {
+      "id": "5147931ee80b",
+      "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/gerente-de-agronegocio-de-guaiba-apresenta-resultados-e-acoes-desenvolvidas-em-2026",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Danky Ovalhe apresentou o relatório na última terça-feira (18), na Câmara de Vereadores"
+    },
+    {
       "id": "d8ffe2e086d0",
       "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
       "url": "https://www.reporterguaibense.com.br/noticia/circulo-saude-amplia-rede-credenciada-com-clinicas-alo-doutor-em-guaiba-e-outras-quatro-cidades-gauchas",
@@ -426,14 +436,14 @@
       "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
     },
     {
-      "id": "5147931ee80b",
-      "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
-      "url": "https://www.reporterguaibense.com.br/noticia/gerente-de-agronegocio-de-guaiba-apresenta-resultados-e-acoes-desenvolvidas-em-2026",
+      "id": "765ac2516b8d",
+      "titulo": "Instituto CMPC encerra 2026 com mais de 60% das obras concluídas em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/instituto-cmpc-encerra-2026-com-mais-de-60-das-obras-concluidas-em-guaiba",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "Danky Ovalhe apresentou o relatório na última terça-feira (18), na Câmara de Vereadores"
+      "resumo": "Além do avanço na construção, foram promovidas atividades inclusivas de educação e cultura nas cidades de Guaíba e Barra do Ribeiro"
     },
     {
       "id": "8f03aa4fd548",
@@ -444,16 +454,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
-    },
-    {
-      "id": "c87b554338f2",
-      "titulo": "Fuga da Ilha do Presídio transforma o Guaíba em arena de natação e aquathlon",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWE5wb3VWS3NfM1J4RVRUeW9JUTBIdHBCZHo5QjNiNk1lTGNCSzhzRmtjV2VMZU43alV0Y3B5bmxOYndZLW81enQ0V0QzaFVyTEpmU2c3Z3pfNjdQQXotQm1aZ3hsTWVaaXFPNUV2Q3NadnVZeGl6U0R1N244QkdWTHQtTnluVURGQXlodnMxZXNaRENvc2JQMU5iV1ZiYjM4dGRv0gGoAUFVX3lxTFBtblRkOGxVZm9sTUxwU0tyVUwxTERJbmM3TGNmSmhBSW1VLUs3aF9QdGp3clEtVmFycUpXN2I5eEJIMnMyUEMwbGY3clNLa19BUm1KWXkxYldtYUQyT2RfUGVONjF4d1oxNnVzYVB2WC10ckgyVHBaeFBialZ5dEFSVHpvWFZUYTdiaHgyTjVrVS1LNTk3M1lXRDJyelZ2eGRBZ1dLcjR1ag?oc=5",
-      "fonte": "Jornal O Sul",
-      "publicado_em": "2026-12-22T02:35:28+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Fuga da Ilha do Presídio transforma o Guaíba em arena de natação e aquathlon Jornal O Sul"
     }
   ]
 }
