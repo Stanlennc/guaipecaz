@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-21T20:49:03.322404+00:00",
+  "gerado_em": "2026-12-22T03:00:14.828683+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -154,6 +154,16 @@
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
+      "id": "c87b554338f2",
+      "titulo": "Fuga da Ilha do Presídio transforma o Guaíba em arena de natação e aquathlon",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWE5wb3VWS3NfM1J4RVRUeW9JUTBIdHBCZHo5QjNiNk1lTGNCSzhzRmtjV2VMZU43alV0Y3B5bmxOYndZLW81enQ0V0QzaFVyTEpmU2c3Z3pfNjdQQXotQm1aZ3hsTWVaaXFPNUV2Q3NadnVZeGl6U0R1N244QkdWTHQtTnluVURGQXlodnMxZXNaRENvc2JQMU5iV1ZiYjM4dGRv0gGoAUFVX3lxTFBtblRkOGxVZm9sTUxwU0tyVUwxTERJbmM3TGNmSmhBSW1VLUs3aF9QdGp3clEtVmFycUpXN2I5eEJIMnMyUEMwbGY3clNLa19BUm1KWXkxYldtYUQyT2RfUGVONjF4d1oxNnVzYVB2WC10ckgyVHBaeFBialZ5dEFSVHpvWFZUYTdiaHgyTjVrVS1LNTk3M1lXRDJyelZ2eGRBZ1dLcjR1ag?oc=5",
+      "fonte": "Jornal O Sul",
+      "publicado_em": "2026-12-22T02:35:28+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Fuga da Ilha do Presídio transforma o Guaíba em arena de natação e aquathlon Jornal O Sul"
+    },
+    {
       "id": "8b9b3f5b0edf",
       "titulo": "Especialistas, nós e o Guaíba",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94WXZ1cENfVUFrcXhfeTlBRDk5Uy0tMHliQkp2Sjg5RDE2MHRibmZZY3VBTzZuX19vdlg3M1pWYk8yaE5DMXpaamV1dEFablBmNG9NUldkUl9DU3NYSXlNanVLNNIBaEFVX3lxTE45aWIyWE03R1pFLWlzMkdGaU9TRi03TnZ2ZDloZmJjSFNWb3hyZ2dTMWZHY25mVWNfbXJ5eGxNUzRVMUpQSW9mVlJsazVJUXZ3SGFHbTJBeGlpNkpJTGk3ZnlpbTBDaFh4?oc=5",
@@ -290,7 +300,7 @@
       "fonte": "Agora RS",
       "publicado_em": "2026-12-18T18:50:20+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "google",
       "resumo": "Porto Alegre: Orla do Guaíba tem quatro pontos impróprios para banho Agora RS"
     },
     {
@@ -302,6 +312,16 @@
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Audiência Pública em Viamão trata da qualidade da água do Guaíba PT Assembleia RS"
+    },
+    {
+      "id": "8dc52aeed86f",
+      "titulo": "Dmae divulga terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU2VFdFNnSTh0cnRHVkJMdGM3VjVIVS1fZ3FlbWdrWDNONnMxWW5vOE5EejNQbm00eDgxU3pDZlVSTzQ4N3p3Y21iS3hNVFZGTjdmSGxRSUNvd0FPZlJ0MUduZVBRQkxwbjFMZ2RIUTRwRDQyNlRVdDVadXYxV3VNSnJFaFI3b1ZTdGRheThXdkkxT1k3NnNkWlVsblJhZUJMNGU0Q2dlY1paZGYxVTR3LU55dTBxaXFEaTRSbjBB?oc=5",
+      "fonte": "Prefeitura de Porto Alegre",
+      "publicado_em": "2026-12-18T17:24:00+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Dmae divulga terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Prefeitura de Porto Alegre"
     },
     {
       "id": "9d6705d88a1b",
@@ -352,26 +372,6 @@
       "categoria": null,
       "feed": "correio",
       "resumo": "Como a enchente modificou o Guaíba? Projeto investiga impactos geológicos nas profundezas do corpo hídrico Correio do Povo"
-    },
-    {
-      "id": "1d318e1e4d6d",
-      "titulo": "Jovem de 26 anos morre baleado pela Brigada Militar em atendimento durante crise de saúde mental em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQaWRvRUZRU3FHVllsN3BKSk94aXpSbThfbG1sTDA2LXdEUGg4eFducnZLbkRhNnB6Qllwai04SVRyc0o0QXR0QzhvczdZNHVNRWdQc1YtRmdJdjdtNV9fUzdrQkZ2cDY2cnZPYUhqeUZ3OUM3bGtramJybkhUOF8tNzd6YkFPTFI4OGhMMlFyR1hzNUhmaFItUFlmUEY0RGVVSVVIT2VPSFdBVGpjdldoVGpDaGZKejdrb24xZURkdldWZVlYeUxfN2p6TWJzZ3QwTndCWXZfOGhyanJDc1JHVExXVE5zN09zX2ZZNnVTMi1NVDc5elgyVHA1WUwzTkU1TV9VOGxJTlU0QTNBT2FKbUZBSVVjbGl2djNmSFhUQnU?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-15T22:06:07+00:00",
-      "categoria": null,
-      "feed": "gzh_metro",
-      "resumo": "Jovem de 26 anos morre baleado pela Brigada Militar em atendimento durante crise de saúde mental em Guaíba GZH"
-    },
-    {
-      "id": "a40eef622295",
-      "titulo": "Atendimento em parceria com o Procon amplia acesso aos serviços de saneamento em Guaíba, Cachoeirinha e Esteio",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbllCSUtVNjRxUjE3d3FZcXZ6em8wQ3lHYlRHOEJxOWpjSlJZeml6NXpNeng1QnlVVnNjM2syMm9UMEhtSVdWWjB2UzRRWGRJNG9Vek0zUlItdmpJYWM2UHRoUlY5NHpvWDVXaUhBUEE3MWRtOXBrMUxoWXF2YXpNNzdIREZXUDFEUVhnaS1lZFpRTVRrVHVmcVZuTEFzWmZtaE1pOWl0NzA?oc=5",
-      "fonte": "CORSAN",
-      "publicado_em": "2026-12-15T11:30:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Atendimento em parceria com o Procon amplia acesso aos serviços de saneamento em Guaíba, Cachoeirinha e Esteio CORSAN"
     }
   ],
   "noticias_home": [
