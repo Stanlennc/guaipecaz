@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T00:10:13.016194+00:00",
+  "gerado_em": "2026-12-23T08:20:45.619673+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -74,34 +74,94 @@
   ],
   "noticias": [
     {
-      "id": "f4bded0352f7",
-      "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMUVnZVlwOE5TWDlZVVZTa1hWZ2tBVGFuS2FFeDI5ZENnYnEyWFdaRmlrSkl3elQ4OVVIRWpYZ1JJYjIzcjBSWk56bkc1RkFJUDhGUzV3cGQ0MVpkQS1qdVBvVllLODh0YlBrWnJxSldJTFc2LTZuOFR1MWNLR2VzWUlORE5UMlpYNGdHNURjdkRocEVQUkFlMDZ4TFRTYUpUdVhLX1VOVjg1bTdzWi13WmJTd3ZXdVVSYjhNb3J5TQ?oc=5",
+      "id": "9996b933bd22",
+      "titulo": "Ulbra Guaíba lança 20 cursos de graduação em nova modalidade, com aulas práticas no campus às terças e quintas",
+      "url": "https://www.reporterguaibense.com.br/noticia/ulbra-guaiba-lanca-20-cursos-de-graduacao-em-nova-modalidade-com-aulas-praticas-no-campus-as-tercas-e-quintas",
       "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-22T22:26:00+00:00",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "reporter",
-      "resumo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan Repórter Guaibense"
+      "feed": "reporter_direto",
+      "resumo": "Inteligência artificial, engenharia química, comércio exterior e fisioterapia estão entre as ofertas do Ulbra Signature no município"
+    },
+    {
+      "id": "df46675f97b9",
+      "titulo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/estudantes-de-guaiba-conquistam-premios-na-olimpiada-brasileira-de-matematica-20256",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Dois alunos receberam medalha nacional de ouro e prata, da EMEF Anita Garibaldi"
+    },
+    {
+      "id": "5147931ee80b",
+      "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/gerente-de-agronegocio-de-guaiba-apresenta-resultados-e-acoes-desenvolvidas-em-2026",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Danky Ovalhe apresentou o relatório na última terça-feira (18), na Câmara de Vereadores"
+    },
+    {
+      "id": "765ac2516b8d",
+      "titulo": "Instituto CMPC encerra 2026 com mais de 60% das obras concluídas em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/instituto-cmpc-encerra-2026-com-mais-de-60-das-obras-concluidas-em-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Além do avanço na construção, foram promovidas atividades inclusivas de educação e cultura nas cidades de Guaíba e Barra do Ribeiro"
+    },
+    {
+      "id": "d8ffe2e086d0",
+      "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
+      "url": "https://www.reporterguaibense.com.br/noticia/circulo-saude-amplia-rede-credenciada-com-clinicas-alo-doutor-em-guaiba-e-outras-quatro-cidades-gauchas",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Em Guaíba, estão disponíveis consultas em Traumatologia, Dermatologia, Pediatria, Clínica Médica e Ginecologia"
+    },
+    {
+      "id": "c494b95529ce",
+      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
+      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
+    },
+    {
+      "id": "8f03aa4fd548",
+      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
+      "url": "https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
+      "id": "03ead577ac9a",
+      "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-a-substituicao-de-mais-de-1-mil-hidrometros-em-2027-afirma-corsan",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Ao todo, serão 78 mil em 317 municípios no Rio Grande do Sul"
     },
     {
       "id": "0706953df131",
       "titulo": "Quatro dos seis pontos monitorados no Guaíba continuam impróprios para banho em Porto Alegre",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPY0NnaDU1UTJyQTRUZFkxY01DRmRkekh2SDNRb2pFVFNVYmV4bmp1Yzc2NXlBLWpNUWFLWlFJQS1rcmgxTEY5STNpVDRrcTRZbEZaSFFXN3plNmJkM1ZoUHlNQWpjcVI3OVhBMk9XelFTcEVZZG95Qi1XT2hVQjlSblJrLXJqOGhGOGI4em5jMFdVWUVRdUQtYkpqd2dMTUxhS045cnR0N19fazMtSkNJYUs5UjJvQjBUU3NOOW5pQ0pHN0F3N1luMGYtNmJ5V1NGcnV3UmpXQWFQX09YRktiNkxWSUxlTGJRc01xN1JXek1YYzhqWkVHTGNIakhMYmJnWGFJR0lLcHgtd1VyaUNFQTF3?oc=5",
       "fonte": "GZH",
-      "publicado_em": "2026-12-22T21:49:49+00:00",
+      "publicado_em": "2026-12-22T22:09:44+00:00",
       "categoria": null,
       "feed": "recentes",
       "resumo": "Quatro dos seis pontos monitorados no Guaíba continuam impróprios para banho em Porto Alegre GZH"
-    },
-    {
-      "id": "fe7c599df8b7",
-      "titulo": "Instituto CMPC encerra 2026 com mais de 60% das obras concluídas em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSElaNlpPREpMMGkyYmxFeVF0WFhBaTJlLXRFM29USFZyRXZIZy1FcVlFVDI1Z2VyTktPa3lZTWxrVmlYV2dMTXg5UGlHT3ZWVEotYnNGakZyc1NqR2lxV2NjQkJGWm5sR1k0bW9SNXpLLXNGUEgyczZiWmZDdnZYLWVDODM2d1JaVTNPZU9icThra29sTUtkZGp3c1M1enl1dTN4QkxiWW9VN1gxbjh0TmEzd0ZlNzNXNEE?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-22T13:53:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Instituto CMPC encerra 2026 com mais de 60% das obras concluídas em Guaíba Repórter Guaibense"
     },
     {
       "id": "c87b554338f2",
@@ -110,27 +170,17 @@
       "fonte": "Jornal O Sul",
       "publicado_em": "2026-12-22T02:35:28+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Fuga da Ilha do Presídio transforma o Guaíba em arena de natação e aquathlon Jornal O Sul"
-    },
-    {
-      "id": "dd79904c72c4",
-      "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLU0zX25uMUdKTEFEQUc4UWFJLXZVVG1ETTFzblpkS21KSGc3Tl85VXR4NE5La0VyckNJeVZnenBPSHhyR3NoZWZhTGIwQnRMbUNqZ2tWM1dvZmVzUVZ0OUlBVWpaeVdGZjRHOU9WZUpsd2l4X0ItMlBJUldtLXNEUFFfSEZMUFdGbEo0NW45Q2tyeWduV1Jtb2hSUkRUVzRaSUt6c05UUXRHMVczb2w5MFJxNG95Z3AzbXB1cjE2eEpaT1AxNGVV?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-21T20:07:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026 Repórter Guaibense"
     },
     {
       "id": "8b9b3f5b0edf",
       "titulo": "Especialistas, nós e o Guaíba",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94WXZ1cENfVUFrcXhfeTlBRDk5Uy0tMHliQkp2Sjg5RDE2MHRibmZZY3VBTzZuX19vdlg3M1pWYk8yaE5DMXpaamV1dEFablBmNG9NUldkUl9DU3NYSXlNanVLNNIBaEFVX3lxTE45aWIyWE03R1pFLWlzMkdGaU9TRi03TnZ2ZDloZmJjSFNWb3hyZ2dTMWZHY25mVWNfbXJ5eGxNUzRVMUpQSW9mVlJsazVJUXZ3SGFHbTJBeGlpNkpJTGk3ZnlpbTBDaFh4?oc=5",
       "fonte": "Jornal O Sul",
-      "publicado_em": "2026-12-21T16:13:54+00:00",
+      "publicado_em": "2026-12-21T16:24:38+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Especialistas, nós e o Guaíba Jornal O Sul"
     },
     {
@@ -194,13 +244,23 @@
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite G1"
     },
     {
+      "id": "3aba9259380a",
+      "titulo": "Hospital em Guaíba disponibiliza planos a partir de R$ 70 por pessoa",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRW5RYVFMNUxGVTdQQVRiMDlXS2NIWTQ3NVBSR19XWDVDZS04aDlIbkpWZmxmNXY3Q21zMG1RVmo4QW0wZzVzUVVRSlBUMzBTNGNaeUZVTEJ1cFoyanFDQXFyVU13VDB1REsxNXdXTjN1dkZoUFZsRV91SW13ZnBmTkNvam9wX3RmcFJpTEpFcDUzUWZLN09YMVFHbGxPdWpDaU1TZmRHSEZhZmFvLTJOQQ?oc=5",
+      "fonte": "Porto Alegre 24 Horas",
+      "publicado_em": "2026-12-19T20:54:36+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Hospital em Guaíba disponibiliza planos a partir de R$ 70 por pessoa Porto Alegre 24 Horas"
+    },
+    {
       "id": "e0214d38a56b",
       "titulo": "Guaíba segue com quatro pontos impróprios para banho, aponta relatório de balneabilidade",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVFMR2xTOXVqR2o2VFo5d3FQTklGRmNmZTJ3RWVGZkx1eHJsZE1oNl9iNm1yNmxDdi1uSXkzb21tb0lNcGRvQmJIZHZkN01zZmJWTnZJRmI4THFIc2VCdkl1dVZOTmcxZnQyZFNNVGdNNFNtMUJJZjA5Z3pIdVBTbVJxekctU1IwcFJRUkJLUThZZnpjclQyQ0ZPelVHTUtJcWNBUW5OdTFIaVZQUUNuYkROQ2VHOFlzb1lzMU1GdlQ4V05pcXJhejFpcVc?oc=5",
       "fonte": "Sul 21",
       "publicado_em": "2026-12-19T14:15:00+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Guaíba segue com quatro pontos impróprios para banho, aponta relatório de balneabilidade Sul 21"
     },
     {
@@ -224,6 +284,16 @@
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para G1"
     },
     {
+      "id": "8641c1962b8e",
+      "titulo": "Divulgado o terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkVMVWo2ZFFwNVBxbm9mWmgxUU85VkRMMEpRVklBbnNZMWQtUXJtRHRoVFdKQnRMa1JPdGpleUFRNGlDYjFDWVZkajNraDdhcUlGMFY2SWZpR3puYWNNNTBCMVlUeGQtUG1aSldfeF9uZTd1T1B2ZE5OamV2VDg1LWxkdlFsT0FVbWZaM01KS25iM1JMSkdGQVB3UkxzNDFRR1FQU0hxVGxLQdIBrwFBVV95cUxOQWs5bTRWOVd6LU5zc1Z1c0V1UkpLckxXS2t6M0I3ZjhzbkZtNWpHVGtjNWo2RkJUZVJXeHNrbmlYTXZmSm0yRTB1THZibTRzUTVSbkt5NnlDVWpuMUtGZDBRMlZFTV9BcDhOWEhxXzJZaUNiSGwtbTkyMm1RVXBGeERKR0VqQUxDRzg4RXl3akFDNGN1cTRyZTd3bnlXZTktbDdyY21wUGRuZHVwZExZ?oc=5",
+      "fonte": "Jornal O Sul",
+      "publicado_em": "2026-12-18T19:18:42+00:00",
+      "categoria": null,
+      "feed": "vizinhos",
+      "resumo": "Divulgado o terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Jornal O Sul"
+    },
+    {
       "id": "033f702c469c",
       "titulo": "Porto Alegre: Orla do Guaíba tem quatro pontos impróprios para banho",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWd1dUw1dmpjdDBjSWNNS1hhYnItRVBFSmE0Y3ZidmQ1MUVRWUJiX0VIdXFjdnZQSklMcVFfZWdHc3pabllVRTB3eFdval9QWGM3LTVqV1daeTdtc240SzkxVnZSdjFUR0lMS25wQ0ZvbzVFbmt6YU5pSkVJTzdSUUxRajVzaW93MU9TNHF5X3M5bEtzbm1EUE9kVzFXa1czU3lFYTVUSQ?oc=5",
@@ -240,7 +310,7 @@
       "fonte": "PT Assembleia RS",
       "publicado_em": "2026-12-18T18:36:29+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Audiência Pública em Viamão trata da qualidade da água do Guaíba PT Assembleia RS"
     },
     {
@@ -260,18 +330,8 @@
       "fonte": "Jornal O Sul",
       "publicado_em": "2026-12-18T02:33:05+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Guaíba amplia repasses do ICMS Jornal O Sul"
-    },
-    {
-      "id": "0cb3bc445167",
-      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWRPcDdmQ0hJdTJhY0dDVTQ2cS1sc3cwel82MFNEUS1NeWFTNno1cTRKY2RobWd3ZENXZXdfZ1BiMlJvTkRNSzhnWUFqR0hEeS1qYnNvWXE3MnFfMU44UVNJV1NjOWlXcUtUOFN4ZUFqemdMX3FqeTV2RVlmMGRjc3N1WEZ2dDdMVkFhRXBsOUF3Y2NQQnJya0pxNVRvTGQwcFM1SkNJWVBXWmt1Q05PVGhhTVlhWjNYZEZRMTJkaEtEdldjUnEtTXkxbEVpRENNRldMT0Jhd1Y5cnZq?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-17T18:20:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana Repórter Guaibense"
     },
     {
       "id": "21f46bd07906",
@@ -310,150 +370,90 @@
       "fonte": "G1",
       "publicado_em": "2026-12-17T05:21:17+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "vizinhos",
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens G1"
-    },
-    {
-      "id": "d904010c398b",
-      "titulo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdVFxYURPQS1TRTRncjd5VDNCa3FoZ2tIR0ZfZldhWXJvZ183bmtNZmd0U2VYTEVBTlAtdlptcDNyRUdOOGdIREZZZTkyWm5wbUpHQUpyTGdzX2ZtcDU0OWdGeFJ2b2dNWWRHaUhJWEpGMG5OZTFPRXZCSHd3QWs1am5BcXJGdzdHRHJQU0hiSW9GenhVOU9pZkNiRk5hajkwcWRkWW5kLVNCOXRTaDVnRGJVUnNLcjRMTWY3NnotZ0Q2by1yb0Q4?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-16T23:04:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026 Repórter Guaibense"
-    },
-    {
-      "id": "dea4c1a86e99",
-      "titulo": "Como a enchente modificou o Guaíba? Projeto investiga impactos geológicos nas profundezas do corpo hídrico",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNENBMnNRQlNPamVBVEUtTmJSbk1qRUs4SlE5RjVpRWJreC1HLUdzVU1FbUVTRDVLU2JiZVJyNWdFamplVVAwUEY2MnhuWGc4VnN2TFZNX1FwYzdMYy1FM1dMcmg0MlBWZnVtbmx4NG1GWGE2WllYckNxdXZ2LUMzblk5UkMzSzZKa2gwOUJyNWhLc19RbkJBanowcUJwUkNqSkg1aEw4bDFJTm9VdGlOVWtvQmRWMmpFbjhTVWVVQWJsVnNlODVjalJSNy1IV3VUa1c2SEI1dWZhMkRTZy00ZVB4cnJnd3FXaWFvSk1RVHU2dUJSSEJ1MnZXaWpPbGM?oc=5",
-      "fonte": "Correio do Povo",
-      "publicado_em": "2026-12-16T10:03:48+00:00",
-      "categoria": null,
-      "feed": "correio",
-      "resumo": "Como a enchente modificou o Guaíba? Projeto investiga impactos geológicos nas profundezas do corpo hídrico Correio do Povo"
-    },
-    {
-      "id": "1d318e1e4d6d",
-      "titulo": "Jovem de 26 anos morre baleado pela Brigada Militar em atendimento durante crise de saúde mental em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQaWRvRUZRU3FHVllsN3BKSk94aXpSbThfbG1sTDA2LXdEUGg4eFducnZLbkRhNnB6Qllwai04SVRyc0o0QXR0QzhvczdZNHVNRWdQc1YtRmdJdjdtNV9fUzdrQkZ2cDY2cnZPYUhqeUZ3OUM3bGtramJybkhUOF8tNzd6YkFPTFI4OGhMMlFyR1hzNUhmaFItUFlmUEY0RGVVSVVIT2VPSFdBVGpjdldoVGpDaGZKejdrb24xZURkdldWZVlYeUxfN2p6TWJzZ3QwTndCWXZfOGhyanJDc1JHVExXVE5zN09zX2ZZNnVTMi1NVDc5elgyVHA1WUwzTkU1TV9VOGxJTlU0QTNBT2FKbUZBSVVjbGl2djNmSFhUQnU?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-15T22:06:07+00:00",
-      "categoria": null,
-      "feed": "gzh_metro",
-      "resumo": "Jovem de 26 anos morre baleado pela Brigada Militar em atendimento durante crise de saúde mental em Guaíba GZH"
-    },
-    {
-      "id": "f36e73ec4949",
-      "titulo": "Previsão do tempo hoje para Guaíba (RS): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNdUpaWFFOdmtCM3pmWGlSMXhtbmpFQTF2RTFUaEszR1NjUzBRVWFGdUVVckJkd0Y0VUY5QzVpRFJSUVFacVRiOU1uT01uSnBZbnI0RHdxWWxLeXh6T2lqSjhTUk9qdkxpQkt5S0lLM0szOTI3M1g5ZFoxMnV4MUROSFZaOVhBcVZDSmo0RV9TYjU5eDNYTW5VeUtEZjNta19DMjVublI3T0JSRmJPZ201cl9XWk84WnpNTHNxQzQtdEllbDJUM0oyc1h5cUxUTklvSTE3N2w1ZTdMRGZRVHhDWFQxZlNTR1RZbDVyZWctb3QtdFVkUFRBR3JjcXZPWHlKSHkxXzJFVExKeWt1UHhXUjNPcVQxRTI3blVwQXh5ZXNTek95TERGTlNubHh2LWpFS3fSAcACQVVfeXFMTXFxbEsxdUhvTXRvQ2QxTUdQREQwOFdhX2tOZWJmYWZOQktlWDNHcE04MUpSc1ppeEpNLWZrVUFPaDJoLUQ3RmNRTkdGV3VScy1PZTcwUUJSaXlxUWdwY2NxUjlHQUNIeURmWTBCMEVLNHVmMzYwYlhVV3plaVZVSDFGTDVyeGpFOHhxZG1NOENIQVYzb2pNR3dHVXlDSzQ1Vnd5VjRfekZrX2JXa3czQWJXWmliTmwxdlFla0k0R2hpWC1qVGl6eHNYWkpoaWNFelp5Zmh1VXBtYWt5QUxVaXh5OG5NYlk1a1htRXhxTUJLUWx5RHZXOHg3bW5KWE9lY0lJRm8tTktCSTFIYXV1M1VGUngxN2pYVVJfWlBkWXdRa1ZlUGFzVHlJcUxNZTFTeTZ6UDE3RlIzVDBCQUZGVkE?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-15T07:56:23+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "Previsão do tempo hoje para Guaíba (RS): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite G1"
-    },
-    {
-      "id": "18015f4b42be",
-      "titulo": "Ulbra Guaíba lança 20 cursos de graduação em nova modalidade, com aulas práticas no campus às terças e quintas",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM00xaHdBT3VuOXY1LWw0Q2ZXVU9Gd3Nja0VibUQ3Vi1sT3VtOGIyLVh6VDRQRmJJMk5ZbXY1anl5ZXFpMDk5ck9sYzlUNmJHbTVaT0ZkQm12VmlHeklVTzI5WjQyQzE4YjlkRkVmbVhOVWQ3bzhqN2RFMm1qWVBKMnBtRTlXRVZySUxfcU5MOUpOUHo0bUwxTXNMbEtuVXBoYWpVTG9NUldhTzRRemhXYTBSUUlLaWlscmlPTmgxX2UwYVJaVUlIRmg1d2lOR3JULUo1VTJTMXVwS05LdlNad1VUS1gzY2g2ckE?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-14T14:33:00+00:00",
-      "categoria": null,
-      "feed": "reporter",
-      "resumo": "Ulbra Guaíba lança 20 cursos de graduação em nova modalidade, com aulas práticas no campus às terças e quintas Repórter Guaibense"
-    },
-    {
-      "id": "7bfae8d92f30",
-      "titulo": "Gasolina em Guaíba (RS) subiu ou caiu nesta semana? Veja preço",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU1ZLdTZIUzRVUnZub2h0WkFrLVlpdlRoM0R0eEU2R3ZHb1NoajRFLUloVG5yODBpWEpQR3VIdDVHcFBMUWRzYUZucVd3dndvaTY3V21fRndNVHhUd2ZnM0dVbDFXY2RLUzJfYk5JeGZmZzhXX1pxOXJMby01V2YxN1Q0aHIyLVVlMWpmYUN1WDRjTDFHaUt0b0xpYjM5Wng4ZFpHa2JleHFMLUtacHJwRlRxZWJFSlFVU3U3bg?oc=5",
-      "fonte": "UOL Economia",
-      "publicado_em": "2026-12-12T08:00:00+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "Gasolina em Guaíba (RS) subiu ou caiu nesta semana? Veja preço UOL Economia"
     }
   ],
   "noticias_home": [
     {
-      "id": "f4bded0352f7",
-      "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMUVnZVlwOE5TWDlZVVZTa1hWZ2tBVGFuS2FFeDI5ZENnYnEyWFdaRmlrSkl3elQ4OVVIRWpYZ1JJYjIzcjBSWk56bkc1RkFJUDhGUzV3cGQ0MVpkQS1qdVBvVllLODh0YlBrWnJxSldJTFc2LTZuOFR1MWNLR2VzWUlORE5UMlpYNGdHNURjdkRocEVQUkFlMDZ4TFRTYUpUdVhLX1VOVjg1bTdzWi13WmJTd3ZXdVVSYjhNb3J5TQ?oc=5",
+      "id": "9996b933bd22",
+      "titulo": "Ulbra Guaíba lança 20 cursos de graduação em nova modalidade, com aulas práticas no campus às terças e quintas",
+      "url": "https://www.reporterguaibense.com.br/noticia/ulbra-guaiba-lanca-20-cursos-de-graduacao-em-nova-modalidade-com-aulas-praticas-no-campus-as-tercas-e-quintas",
       "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-22T22:26:00+00:00",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "reporter",
-      "resumo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan Repórter Guaibense"
+      "feed": "reporter_direto",
+      "resumo": "Inteligência artificial, engenharia química, comércio exterior e fisioterapia estão entre as ofertas do Ulbra Signature no município"
     },
     {
-      "id": "0706953df131",
-      "titulo": "Quatro dos seis pontos monitorados no Guaíba continuam impróprios para banho em Porto Alegre",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPY0NnaDU1UTJyQTRUZFkxY01DRmRkekh2SDNRb2pFVFNVYmV4bmp1Yzc2NXlBLWpNUWFLWlFJQS1rcmgxTEY5STNpVDRrcTRZbEZaSFFXN3plNmJkM1ZoUHlNQWpjcVI3OVhBMk9XelFTcEVZZG95Qi1XT2hVQjlSblJrLXJqOGhGOGI4em5jMFdVWUVRdUQtYkpqd2dMTUxhS045cnR0N19fazMtSkNJYUs5UjJvQjBUU3NOOW5pQ0pHN0F3N1luMGYtNmJ5V1NGcnV3UmpXQWFQX09YRktiNkxWSUxlTGJRc01xN1JXek1YYzhqWkVHTGNIakhMYmJnWGFJR0lLcHgtd1VyaUNFQTF3?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-22T21:49:49+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Quatro dos seis pontos monitorados no Guaíba continuam impróprios para banho em Porto Alegre GZH"
-    },
-    {
-      "id": "fe7c599df8b7",
-      "titulo": "Instituto CMPC encerra 2026 com mais de 60% das obras concluídas em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSElaNlpPREpMMGkyYmxFeVF0WFhBaTJlLXRFM29USFZyRXZIZy1FcVlFVDI1Z2VyTktPa3lZTWxrVmlYV2dMTXg5UGlHT3ZWVEotYnNGakZyc1NqR2lxV2NjQkJGWm5sR1k0bW9SNXpLLXNGUEgyczZiWmZDdnZYLWVDODM2d1JaVTNPZU9icThra29sTUtkZGp3c1M1enl1dTN4QkxiWW9VN1gxbjh0TmEzd0ZlNzNXNEE?oc=5",
+      "id": "df46675f97b9",
+      "titulo": "Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/estudantes-de-guaiba-conquistam-premios-na-olimpiada-brasileira-de-matematica-20256",
       "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-22T13:53:00+00:00",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "reporter",
-      "resumo": "Instituto CMPC encerra 2026 com mais de 60% das obras concluídas em Guaíba Repórter Guaibense"
+      "feed": "reporter_direto",
+      "resumo": "Dois alunos receberam medalha nacional de ouro e prata, da EMEF Anita Garibaldi"
     },
     {
-      "id": "c87b554338f2",
-      "titulo": "Fuga da Ilha do Presídio transforma o Guaíba em arena de natação e aquathlon",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWE5wb3VWS3NfM1J4RVRUeW9JUTBIdHBCZHo5QjNiNk1lTGNCSzhzRmtjV2VMZU43alV0Y3B5bmxOYndZLW81enQ0V0QzaFVyTEpmU2c3Z3pfNjdQQXotQm1aZ3hsTWVaaXFPNUV2Q3NadnVZeGl6U0R1N244QkdWTHQtTnluVURGQXlodnMxZXNaRENvc2JQMU5iV1ZiYjM4dGRv0gGoAUFVX3lxTFBtblRkOGxVZm9sTUxwU0tyVUwxTERJbmM3TGNmSmhBSW1VLUs3aF9QdGp3clEtVmFycUpXN2I5eEJIMnMyUEMwbGY3clNLa19BUm1KWXkxYldtYUQyT2RfUGVONjF4d1oxNnVzYVB2WC10ckgyVHBaeFBialZ5dEFSVHpvWFZUYTdiaHgyTjVrVS1LNTk3M1lXRDJyelZ2eGRBZ1dLcjR1ag?oc=5",
-      "fonte": "Jornal O Sul",
-      "publicado_em": "2026-12-22T02:35:28+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Fuga da Ilha do Presídio transforma o Guaíba em arena de natação e aquathlon Jornal O Sul"
-    },
-    {
-      "id": "dd79904c72c4",
+      "id": "5147931ee80b",
       "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLU0zX25uMUdKTEFEQUc4UWFJLXZVVG1ETTFzblpkS21KSGc3Tl85VXR4NE5La0VyckNJeVZnenBPSHhyR3NoZWZhTGIwQnRMbUNqZ2tWM1dvZmVzUVZ0OUlBVWpaeVdGZjRHOU9WZUpsd2l4X0ItMlBJUldtLXNEUFFfSEZMUFdGbEo0NW45Q2tyeWduV1Jtb2hSUkRUVzRaSUt6c05UUXRHMVczb2w5MFJxNG95Z3AzbXB1cjE2eEpaT1AxNGVV?oc=5",
+      "url": "https://www.reporterguaibense.com.br/noticia/gerente-de-agronegocio-de-guaiba-apresenta-resultados-e-acoes-desenvolvidas-em-2026",
       "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-21T20:07:00+00:00",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "reporter",
-      "resumo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026 Repórter Guaibense"
+      "feed": "reporter_direto",
+      "resumo": "Danky Ovalhe apresentou o relatório na última terça-feira (18), na Câmara de Vereadores"
     },
     {
-      "id": "8b9b3f5b0edf",
-      "titulo": "Especialistas, nós e o Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94WXZ1cENfVUFrcXhfeTlBRDk5Uy0tMHliQkp2Sjg5RDE2MHRibmZZY3VBTzZuX19vdlg3M1pWYk8yaE5DMXpaamV1dEFablBmNG9NUldkUl9DU3NYSXlNanVLNNIBaEFVX3lxTE45aWIyWE03R1pFLWlzMkdGaU9TRi03TnZ2ZDloZmJjSFNWb3hyZ2dTMWZHY25mVWNfbXJ5eGxNUzRVMUpQSW9mVlJsazVJUXZ3SGFHbTJBeGlpNkpJTGk3ZnlpbTBDaFh4?oc=5",
-      "fonte": "Jornal O Sul",
-      "publicado_em": "2026-12-21T16:13:54+00:00",
+      "id": "765ac2516b8d",
+      "titulo": "Instituto CMPC encerra 2026 com mais de 60% das obras concluídas em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/instituto-cmpc-encerra-2026-com-mais-de-60-das-obras-concluidas-em-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Especialistas, nós e o Guaíba Jornal O Sul"
+      "feed": "reporter_direto",
+      "resumo": "Além do avanço na construção, foram promovidas atividades inclusivas de educação e cultura nas cidades de Guaíba e Barra do Ribeiro"
     },
     {
-      "id": "e7213408552f",
-      "titulo": "Claudinha Jardim garante incremento de R$ 15 milhões em retorno de ICMS para Guaíba em meio a cenário de aperto fiscal",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPNWxYZXc5ZmdnT2ZJTkNEMFJ5cWJxbmF3ZU1YaF94U3gtZVJMa2tnbmpFbVRNRmZSQjliV00yVDdxTXVHeHlDQ3ZIRG1vSldTZzhhN1pEVGYwTFVqRldmcUFtV1dEQTNOZVRUZG9BZkY0emhUb3FlUHNpMXBQcXBpanZ3bE9ucFpLVU91M2JSbXpLb0J0RG00elhiX1ltUmpnN09DS1c1cS1vYnpUS3YybW94ODFHMXBSTHBBTTBnMks1Q1k0WnQ4WmJUYTh1QTg4MWdsWHc1cTZiZERJTkJoT2tENUtGaEg1SkpfZlVIaFdLMUlpRlAtNXdia0ktNlJtRm1lalBKS0t3end1S3hF?oc=5",
-      "fonte": "Correio do Povo",
-      "publicado_em": "2026-12-21T15:36:53+00:00",
+      "id": "d8ffe2e086d0",
+      "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
+      "url": "https://www.reporterguaibense.com.br/noticia/circulo-saude-amplia-rede-credenciada-com-clinicas-alo-doutor-em-guaiba-e-outras-quatro-cidades-gauchas",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "correio",
-      "resumo": "Claudinha Jardim garante incremento de R$ 15 milhões em retorno de ICMS para Guaíba em meio a cenário de aperto fiscal Correio do Povo"
+      "feed": "reporter_direto",
+      "resumo": "Em Guaíba, estão disponíveis consultas em Traumatologia, Dermatologia, Pediatria, Clínica Médica e Ginecologia"
     },
     {
-      "id": "d611ef49c8e9",
-      "titulo": "Com 2,9 km, a nova Ponte do Guaíba deixa 40 metros livres para os navios passarem sem que a pista precise subir em Porto Alegre",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OT2g0cFY0RDZYaEhBZUtRZDZ4Q1pjQjkwd1lQR05aUzBmN0NNM2xhYWNJVmItd3o0NmlLSGpiM3Z4X3lPZk9CbkppZHlWTHVhd0xudjhaMDhzcGpWTTE5ZGgxbHBjeEpSQkE?oc=5",
-      "fonte": "Crusoé",
-      "publicado_em": "2026-12-21T14:51:00+00:00",
+      "id": "c494b95529ce",
+      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
+      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "metro_recentes",
-      "resumo": "Com 2,9 km, a nova Ponte do Guaíba deixa 40 metros livres para os navios passarem sem que a pista precise subir em Porto Alegre Crusoé"
+      "feed": "reporter_direto",
+      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
+    },
+    {
+      "id": "8f03aa4fd548",
+      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
+      "url": "https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
+      "id": "03ead577ac9a",
+      "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-a-substituicao-de-mais-de-1-mil-hidrometros-em-2027-afirma-corsan",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Ao todo, serão 78 mil em 317 municípios no Rio Grande do Sul"
     }
   ]
 }
