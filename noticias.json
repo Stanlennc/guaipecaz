@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T19:46:46.610228+00:00",
+  "gerado_em": "2026-12-24T23:54:20.099996+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -122,16 +122,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Em Guaíba, estão disponíveis consultas em Traumatologia, Dermatologia, Pediatria, Clínica Médica e Ginecologia"
-    },
-    {
-      "id": "c494b95529ce",
-      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
-      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
     },
     {
       "id": "33e7d586ec8c",
@@ -324,16 +314,6 @@
       "resumo": "Dmae divulga terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Prefeitura de Porto Alegre"
     },
     {
-      "id": "9d6705d88a1b",
-      "titulo": "Guaíba amplia repasses do ICMS",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zTkkweFhHQ1FtOUhuY2FLV050YkVZQi1lZ3BxVmdIcW1WNGw3bnNxVzd6aENTV0x4cWI4bHhFc0FnYm5hVi0tTGpkUmY4dWNjckFjUk9HZ2hyZDBjdlZuWlk5V2Nkd9IBa0FVX3lxTE5DcFVJZmdwVVNpWnh5bGY1ZUw5TTgxOE1FRmlZS1NuYld3dkRVZzg0SVBPeEtQcTNfTm1mWHhlWXVpNjYtMEVJdktyaXJ5WjdJcjE2QVNpMWlTa191WDRNYVRjN3lUUjBDcUtz?oc=5",
-      "fonte": "Jornal O Sul",
-      "publicado_em": "2026-12-18T02:33:05+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Guaíba amplia repasses do ICMS Jornal O Sul"
-    },
-    {
       "id": "d24418944570",
       "titulo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPMVRLakc3WFI2NTNsY0VSTGNrYkY2Tm1NMk1GdGtjRlZwZHR4b0g5ellIZ1o5NjhJejZReGE1X182bzVmRGNVX3UwRURyUFRfVVNDWTFHNE9nMDZXM1hUbnpFa0IySkZ4M2VaUXFjcW8tZTNtREVMcW5ISkxUT2dzU2wyaVJ3MTM0bTJXWm1lZG5NcHdBWlB6S3NjckpfNXdhWEpNNjV0cWhTb19lOWE4WWtGNExrVGp2WGtTSXZaeUw1ZzN1dXExdWxpZzNTdWZscUU2U0V1djN2eTlxLTlCb2cxNUk4cFZDVFh6bmt6X3kzR3JESFlUenNteDVHd3QtazRyNUloMDhDN2NOaHFxODZKYzNOVDhhXzBzY1lEQlp4Y3FWRE00VElwSmNueWQ3M2fSAcACQVVfeXFMTlA4QS1Kc2dVTjJDR09faXZTaUJZYUFFcU5TSnBTSk53aXF3ckxOM0JjWWVfazZBVW9YZHRDdTdxOTRheDlFSE44VV9Sc1lNaVFiRjMwZ0VUZGhWRGI3Y2R1TXhnbHhxZ3pBdEtsUFlPZ2VvQ3V5eUh5OW4tMmJUN0Q0WVJNdDRyNjNscGlPQjVDa2h0WUZnNXNGZGM4NW16bWpCNmE1Q0JhdDJuWi02aHVzUU1VdEMza2ZndDFBQkVSTzJzNEFHWFhTUF9Nc2tReXVqRkhzeWFrZVA4Z1JHWUxzRXZ4WWZNWjBGekpjWG9WX25ETU5xX1J0eTFYZEhnVGVZRTgwV2VpVXRJOUxKQ3lvRjJpMGV2aHV5Q3h2bTRHdUxwazRmdzRFNUxfUDZmczNvMHBERzZQSjExbDcxMEo?oc=5",
@@ -372,6 +352,26 @@
       "categoria": null,
       "feed": "reporter",
       "resumo": "https://buritionline.com.br/rs/guaiba/terrenoshowdebola/?utm_medium=banner&utm_source=port Repórter Guaibense"
+    },
+    {
+      "id": "06187bd18778",
+      "titulo": "Fábrica de aviões em Guaíba será erguida em 2027; empresa já investiu R$ 150 milhões",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWJOdmlLTkVhYmprTDZkc054ODdTTlRZWkJ2LUZ4dWNENUpUVHhtc3ByaFd0b3dtVzVOakVVMmlOVHA4d2hXcElLT3JFSDBmUVZIWFJhMVZtLW5hbV9NT0tWNFdLSkhvM3N6YVhfU1QtUUFrSlhsLU1TOERydjBjcm9ubjdvZVZMczRmTGN5eE5kVTAybXRXSkl1RkdlNVFzU01wTlB6WmVzNXJ4ZzBDNnplSDNnaDVTM0xha3RSZlZYcDNtakdDZElXTWdzVm9SdHhZQmdLUk1CdGRfbldhRzZIUEd5MXpoMk9YUlFqaXZoNVpXdllLTXY2T1F5M3MwZ2c?oc=5",
+      "fonte": "Jornal do Comércio",
+      "publicado_em": "2026-12-10T08:00:00+00:00",
+      "categoria": null,
+      "feed": "google",
+      "resumo": "Fábrica de aviões em Guaíba será erguida em 2027; empresa já investiu R$ 150 milhões Jornal do Comércio"
+    },
+    {
+      "id": "5add27c768ca",
+      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2ZCSHRDenhTU2swWTRDemNzcUNqd1A0UjN2cGxkcnZIaUhsWkl0V2U5OERBUnVUdS1DelRGekN2UENGNjBILXJ5WXdSZUdqb25hbnNkaUVMQXc4N1dxdkVuQXFWZUticzRKXzBnOTBUTmZvN3lHMlp2c3BwV3FnVTZRbU1IWEtqV0kyMl9Gci1hS0x2WE9HeVlxek9rZkIzX1Y0eFJ2ZGR0TElhbkNtQTU3Y2MwRmpGRWhRVldua2lEcFhqTWF4RFYwNTdSRjJmT1I2Qk1vMDFtbHEyeGc?oc=5",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": "2026-12-09T08:00:00+00:00",
+      "categoria": null,
+      "feed": "reporter",
+      "resumo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz Repórter Guaibense"
     }
   ],
   "noticias_home": [
@@ -426,16 +426,6 @@
       "resumo": "Em Guaíba, estão disponíveis consultas em Traumatologia, Dermatologia, Pediatria, Clínica Médica e Ginecologia"
     },
     {
-      "id": "c494b95529ce",
-      "titulo": "Filme gravado em Guaíba estreia nos cinemas nesta quinta-feira: “É um presente para a cidade”, diz atriz",
-      "url": "https://www.reporterguaibense.com.br/noticia/filme-gravado-em-guaiba-estreia-nos-cinemas-nesta-quinta-feira-e-um-presente-para-a-cidade-diz-atriz",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "Talismã foi reexibido na noite desta terça-feira no auditório da Escola Estadual Gomes Jardim"
-    },
-    {
       "id": "33e7d586ec8c",
       "titulo": "Sine Guaíba realiza quase 6 mil atendimentos e encaminha 1,5 mil trabalhadores a empregos em 2026",
       "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-realiza-quase-6-mil-atendimentos-e-encaminha-1-5-mil-trabalhadores-a-empregos-em-2026",
@@ -454,6 +444,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
+      "id": "03ead577ac9a",
+      "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-a-substituicao-de-mais-de-1-mil-hidrometros-em-2027-afirma-corsan",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Ao todo, serão 78 mil em 317 municípios no Rio Grande do Sul"
     }
   ]
 }
