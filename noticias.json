@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T13:15:52.283738+00:00",
+  "gerado_em": "2026-12-24T19:46:46.610228+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -208,7 +208,7 @@
       "titulo": "Especialistas, nós e o Guaíba",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94WXZ1cENfVUFrcXhfeTlBRDk5Uy0tMHliQkp2Sjg5RDE2MHRibmZZY3VBTzZuX19vdlg3M1pWYk8yaE5DMXpaamV1dEFablBmNG9NUldkUl9DU3NYSXlNanVLNNIBaEFVX3lxTE45aWIyWE03R1pFLWlzMkdGaU9TRi03TnZ2ZDloZmJjSFNWb3hyZ2dTMWZHY25mVWNfbXJ5eGxNUzRVMUpQSW9mVlJsazVJUXZ3SGFHbTJBeGlpNkpJTGk3ZnlpbTBDaFh4?oc=5",
       "fonte": "Jornal O Sul",
-      "publicado_em": "2026-12-21T16:13:54+00:00",
+      "publicado_em": "2026-12-21T16:24:38+00:00",
       "categoria": null,
       "feed": "vizinhos",
       "resumo": "Especialistas, nós e o Guaíba Jornal O Sul"
@@ -294,16 +294,6 @@
       "resumo": "Dá pra tomar banho no Guaíba? Veja os locais que estão liberados abc+"
     },
     {
-      "id": "8641c1962b8e",
-      "titulo": "Divulgado o terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkVMVWo2ZFFwNVBxbm9mWmgxUU85VkRMMEpRVklBbnNZMWQtUXJtRHRoVFdKQnRMa1JPdGpleUFRNGlDYjFDWVZkajNraDdhcUlGMFY2SWZpR3puYWNNNTBCMVlUeGQtUG1aSldfeF9uZTd1T1B2ZE5OamV2VDg1LWxkdlFsT0FVbWZaM01KS25iM1JMSkdGQVB3UkxzNDFRR1FQU0hxVGxLQdIBrwFBVV95cUxOQWs5bTRWOVd6LU5zc1Z1c0V1UkpLckxXS2t6M0I3ZjhzbkZtNWpHVGtjNWo2RkJUZVJXeHNrbmlYTXZmSm0yRTB1THZibTRzUTVSbkt5NnlDVWpuMUtGZDBRMlZFTV9BcDhOWEhxXzJZaUNiSGwtbTkyMm1RVXBGeERKR0VqQUxDRzg4RXl3akFDNGN1cTRyZTd3bnlXZTktbDdyY21wUGRuZHVwZExZ?oc=5",
-      "fonte": "Jornal O Sul",
-      "publicado_em": "2026-12-18T19:18:42+00:00",
-      "categoria": null,
-      "feed": "vizinhos",
-      "resumo": "Divulgado o terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Jornal O Sul"
-    },
-    {
       "id": "033f702c469c",
       "titulo": "Porto Alegre: Orla do Guaíba tem quatro pontos impróprios para banho",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWd1dUw1dmpjdDBjSWNNS1hhYnItRVBFSmE0Y3ZidmQ1MUVRWUJiX0VIdXFjdnZQSklMcVFfZWdHc3pabllVRTB3eFdval9QWGM3LTVqV1daeTdtc240SzkxVnZSdjFUR0lMS25wQ0ZvbzVFbmt6YU5pSkVJTzdSUUxRajVzaW93MU9TNHF5X3M5bEtzbm1EUE9kVzFXa1czU3lFYTVUSQ?oc=5",
@@ -344,26 +334,6 @@
       "resumo": "Guaíba amplia repasses do ICMS Jornal O Sul"
     },
     {
-      "id": "21f46bd07906",
-      "titulo": "Polícia alega legítima defesa em caso de morte em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkhlUF9mOXVUeHcxT3I1amtaT0pGR19iaHQ1V01OUm1EWWtiYzA0VHp5eG1KT05FTFE2Tnh4alY4UzEzVXNfSGxfWFF0WDFzQWVFeFpWWnVWNWszRUk5S1Yxekc4OHA4SFA1Q29kX3FtUHE4Y3Azck9jcTlYSkZrdmYwMEx6QTFVWmxsQkd3MExnZTZuZmFXZUtPNkhHREE5SzRSWGtzb1JoeUV1M2NyUlBVYkt3U1JsOWNhZm5YMWVlZVZQcXg5U3FmbmRNNEtDZEZ2UGo3MERyUlHSAeoBQVVfeXFMTWQxOWNfbjRhdnFncF9YR2Y3NDJsS2QyX1lVX1dXTHpqYnJEMldzMUsxeGdjcXF6cmZ6aFkzeGdnOVJ3N3lnaHRvcTFEUTNsTnZyV0xPTXZWTFRYd0FHaWdtQ084UmZWb28zd2ZfdF9sMkZoeFRYRkdWM0d5bFNyVGptbmtFWnd5SzZ1Y0dEbGN2ZzJHOU84eGR2UUR6c2pucmF5em1oQjJ4Q3Y0V29fd3VfNkVkaHl1LWVhNHFfSWhPQ2VLZ3VaSUNzdVlDcTZwaWU4MjBpTlBpTzBsdFdINl95WUk1ZkZQSU5B?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-17T16:38:04+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Polícia alega legítima defesa em caso de morte em Guaíba G1"
-    },
-    {
-      "id": "826311502ae1",
-      "titulo": "Natal à beira do Guaíba reúne música, desfiles e encontros com o Papai Noel no Parque Pontal",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZU93aUZLYktiMHdCX2VpWG5MT0pkZnZCem5JVFA5QWV6MmwzbHJxU2Y2YTRHQUVrMmZ5NGpja2EtdnVPN3A4ZGU0eE1JeHk3aXp3eklMNktKa2Y2d2RLTVhPU3Bsc2FXc2tOYTU0dDVVeHYwbWxIRUFpY0JESTB5dHZNb3NfMERIVUlET3dsZEtTV21haWNlbGRfTmZjd0FpbWxkZmI2YkJTaFVFcmtzejF4UVQ?oc=5",
-      "fonte": "Rádio Guaíba",
-      "publicado_em": "2026-12-17T14:31:43+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Natal à beira do Guaíba reúne música, desfiles e encontros com o Papai Noel no Parque Pontal Rádio Guaíba"
-    },
-    {
       "id": "d24418944570",
       "titulo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPMVRLakc3WFI2NTNsY0VSTGNrYkY2Tm1NMk1GdGtjRlZwZHR4b0g5ellIZ1o5NjhJejZReGE1X182bzVmRGNVX3UwRURyUFRfVVNDWTFHNE9nMDZXM1hUbnpFa0IySkZ4M2VaUXFjcW8tZTNtREVMcW5ISkxUT2dzU2wyaVJ3MTM0bTJXWm1lZG5NcHdBWlB6S3NjckpfNXdhWEpNNjV0cWhTb19lOWE4WWtGNExrVGp2WGtTSXZaeUw1ZzN1dXExdWxpZzNTdWZscUU2U0V1djN2eTlxLTlCb2cxNUk4cFZDVFh6bmt6X3kzR3JESFlUenNteDVHd3QtazRyNUloMDhDN2NOaHFxODZKYzNOVDhhXzBzY1lEQlp4Y3FWRE00VElwSmNueWQ3M2fSAcACQVVfeXFMTlA4QS1Kc2dVTjJDR09faXZTaUJZYUFFcU5TSnBTSk53aXF3ckxOM0JjWWVfazZBVW9YZHRDdTdxOTRheDlFSE44VV9Sc1lNaVFiRjMwZ0VUZGhWRGI3Y2R1TXhnbHhxZ3pBdEtsUFlPZ2VvQ3V5eUh5OW4tMmJUN0Q0WVJNdDRyNjNscGlPQjVDa2h0WUZnNXNGZGM4NW16bWpCNmE1Q0JhdDJuWi02aHVzUU1VdEMza2ZndDFBQkVSTzJzNEFHWFhTUF9Nc2tReXVqRkhzeWFrZVA4Z1JHWUxzRXZ4WWZNWjBGekpjWG9WX25ETU5xX1J0eTFYZEhnVGVZRTgwV2VpVXRJOUxKQ3lvRjJpMGV2aHV5Q3h2bTRHdUxwazRmdzRFNUxfUDZmczNvMHBERzZQSjExbDcxMEo?oc=5",
@@ -372,6 +342,36 @@
       "categoria": null,
       "feed": "google",
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens G1"
+    },
+    {
+      "id": "f36e73ec4949",
+      "titulo": "Previsão do tempo hoje para Guaíba (RS): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNdUpaWFFOdmtCM3pmWGlSMXhtbmpFQTF2RTFUaEszR1NjUzBRVWFGdUVVckJkd0Y0VUY5QzVpRFJSUVFacVRiOU1uT01uSnBZbnI0RHdxWWxLeXh6T2lqSjhTUk9qdkxpQkt5S0lLM0szOTI3M1g5ZFoxMnV4MUROSFZaOVhBcVZDSmo0RV9TYjU5eDNYTW5VeUtEZjNta19DMjVublI3T0JSRmJPZ201cl9XWk84WnpNTHNxQzQtdEllbDJUM0oyc1h5cUxUTklvSTE3N2w1ZTdMRGZRVHhDWFQxZlNTR1RZbDVyZWctb3QtdFVkUFRBR3JjcXZPWHlKSHkxXzJFVExKeWt1UHhXUjNPcVQxRTI3blVwQXh5ZXNTek95TERGTlNubHh2LWpFS3fSAcACQVVfeXFMTXFxbEsxdUhvTXRvQ2QxTUdQREQwOFdhX2tOZWJmYWZOQktlWDNHcE04MUpSc1ppeEpNLWZrVUFPaDJoLUQ3RmNRTkdGV3VScy1PZTcwUUJSaXlxUWdwY2NxUjlHQUNIeURmWTBCMEVLNHVmMzYwYlhVV3plaVZVSDFGTDVyeGpFOHhxZG1NOENIQVYzb2pNR3dHVXlDSzQ1Vnd5VjRfekZrX2JXa3czQWJXWmliTmwxdlFla0k0R2hpWC1qVGl6eHNYWkpoaWNFelp5Zmh1VXBtYWt5QUxVaXh5OG5NYlk1a1htRXhxTUJLUWx5RHZXOHg3bW5KWE9lY0lJRm8tTktCSTFIYXV1M1VGUngxN2pYVVJfWlBkWXdRa1ZlUGFzVHlJcUxNZTFTeTZ6UDE3RlIzVDBCQUZGVkE?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-15T08:00:00+00:00",
+      "categoria": null,
+      "feed": "google",
+      "resumo": "Previsão do tempo hoje para Guaíba (RS): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite G1"
+    },
+    {
+      "id": "7bfae8d92f30",
+      "titulo": "Gasolina em Guaíba (RS) subiu ou caiu nesta semana? Veja preço",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU1ZLdTZIUzRVUnZub2h0WkFrLVlpdlRoM0R0eEU2R3ZHb1NoajRFLUloVG5yODBpWEpQR3VIdDVHcFBMUWRzYUZucVd3dndvaTY3V21fRndNVHhUd2ZnM0dVbDFXY2RLUzJfYk5JeGZmZzhXX1pxOXJMby01V2YxN1Q0aHIyLVVlMWpmYUN1WDRjTDFHaUt0b0xpYjM5Wng4ZFpHa2JleHFMLUtacHJwRlRxZWJFSlFVU3U3bg?oc=5",
+      "fonte": "UOL Economia",
+      "publicado_em": "2026-12-12T08:00:00+00:00",
+      "categoria": null,
+      "feed": "google",
+      "resumo": "Gasolina em Guaíba (RS) subiu ou caiu nesta semana? Veja preço UOL Economia"
+    },
+    {
+      "id": "326c59758375",
+      "titulo": "https://buritionline.com.br/rs/guaiba/terrenoshowdebola/?utm_medium=banner&utm_source=port",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkFoU3BGVUhDcU9jQWc1N3o0Z3lFZl9pSWhBQmRBdXhreE1NUnVYQ0paczRYcTllYzd0ZlVkYnV3TnhZRjZjZjZONl9DazZYdUNxZFduWHJfTDdOOVpiaEdBNXJCdUcweHJoNW9mLWw0cUZQSXd6bUY4YVZtaUhmS3NHaGVTWnpBTUpUOHMzQVRjSFFRR3d1UkhkcEEtdGdwbExrbktNRGVHOGlrYUs0dVdkVzJFV0lka0pHUWdkbVNmWUpFVDlzTXRKYW4wZw?oc=5",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": "2026-12-10T17:12:29+00:00",
+      "categoria": null,
+      "feed": "reporter",
+      "resumo": "https://buritionline.com.br/rs/guaiba/terrenoshowdebola/?utm_medium=banner&utm_source=port Repórter Guaibense"
     }
   ],
   "noticias_home": [
