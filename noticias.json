@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T22:35:23.375611+00:00",
+  "gerado_em": "2026-12-24T04:55:52.915418+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -184,16 +184,6 @@
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite G1"
     },
     {
-      "id": "826311502ae1",
-      "titulo": "Natal à beira do Guaíba reúne música, desfiles e encontros com o Papai Noel no Parque Pontal",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZU93aUZLYktiMHdCX2VpWG5MT0pkZnZCem5JVFA5QWV6MmwzbHJxU2Y2YTRHQUVrMmZ5NGpja2EtdnVPN3A4ZGU0eE1JeHk3aXp3eklMNktKa2Y2d2RLTVhPU3Bsc2FXc2tOYTU0dDVVeHYwbWxIRUFpY0JESTB5dHZNb3NfMERIVUlET3dsZEtTV21haWNlbGRfTmZjd0FpbWxkZmI2YkJTaFVFcmtzejF4UVQ?oc=5",
-      "fonte": "Rádio Guaíba",
-      "publicado_em": "2026-12-23T01:45:31+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Natal à beira do Guaíba reúne música, desfiles e encontros com o Papai Noel no Parque Pontal Rádio Guaíba"
-    },
-    {
       "id": "0706953df131",
       "titulo": "Quatro dos seis pontos monitorados no Guaíba continuam impróprios para banho em Porto Alegre",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPY0NnaDU1UTJyQTRUZFkxY01DRmRkekh2SDNRb2pFVFNVYmV4bmp1Yzc2NXlBLWpNUWFLWlFJQS1rcmgxTEY5STNpVDRrcTRZbEZaSFFXN3plNmJkM1ZoUHlNQWpjcVI3OVhBMk9XelFTcEVZZG95Qi1XT2hVQjlSblJrLXJqOGhGOGI4em5jMFdVWUVRdUQtYkpqd2dMTUxhS045cnR0N19fazMtSkNJYUs5UjJvQjBUU3NOOW5pQ0pHN0F3N1luMGYtNmJ5V1NGcnV3UmpXQWFQX09YRktiNkxWSUxlTGJRc01xN1JXek1YYzhqWkVHTGNIakhMYmJnWGFJR0lLcHgtd1VyaUNFQTF3?oc=5",
@@ -210,7 +200,7 @@
       "fonte": "Jornal O Sul",
       "publicado_em": "2026-12-22T02:35:28+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "Fuga da Ilha do Presídio transforma o Guaíba em arena de natação e aquathlon Jornal O Sul"
     },
     {
@@ -232,16 +222,6 @@
       "categoria": null,
       "feed": "correio",
       "resumo": "Claudinha Jardim garante incremento de R$ 15 milhões em retorno de ICMS para Guaíba em meio a cenário de aperto fiscal Correio do Povo"
-    },
-    {
-      "id": "d611ef49c8e9",
-      "titulo": "Com 2,9 km, a nova Ponte do Guaíba deixa 40 metros livres para os navios passarem sem que a pista precise subir em Porto Alegre",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OT2g0cFY0RDZYaEhBZUtRZDZ4Q1pjQjkwd1lQR05aUzBmN0NNM2xhYWNJVmItd3o0NmlLSGpiM3Z4X3lPZk9CbkppZHlWTHVhd0xudjhaMDhzcGpWTTE5ZGgxbHBjeEpSQkE?oc=5",
-      "fonte": "Crusoé",
-      "publicado_em": "2026-12-21T14:51:00+00:00",
-      "categoria": null,
-      "feed": "metro_recentes",
-      "resumo": "Com 2,9 km, a nova Ponte do Guaíba deixa 40 metros livres para os navios passarem sem que a pista precise subir em Porto Alegre Crusoé"
     },
     {
       "id": "98cc84cad8d5",
@@ -280,7 +260,7 @@
       "fonte": "Sul 21",
       "publicado_em": "2026-12-19T14:15:00+00:00",
       "categoria": null,
-      "feed": "vizinhos",
+      "feed": "recentes",
       "resumo": "Guaíba segue com quatro pontos impróprios para banho, aponta relatório de balneabilidade Sul 21"
     },
     {
@@ -290,7 +270,7 @@
       "fonte": "UOL Economia",
       "publicado_em": "2026-12-19T09:11:34+00:00",
       "categoria": null,
-      "feed": "google",
+      "feed": "recentes",
       "resumo": "Gasolina em Guaíba (RS) ficou mais cara ou mais barata nesta semana? Veja preço UOL Economia"
     },
     {
@@ -362,6 +342,26 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "Polícia alega legítima defesa em caso de morte em Guaíba G1"
+    },
+    {
+      "id": "826311502ae1",
+      "titulo": "Natal à beira do Guaíba reúne música, desfiles e encontros com o Papai Noel no Parque Pontal",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZU93aUZLYktiMHdCX2VpWG5MT0pkZnZCem5JVFA5QWV6MmwzbHJxU2Y2YTRHQUVrMmZ5NGpja2EtdnVPN3A4ZGU0eE1JeHk3aXp3eklMNktKa2Y2d2RLTVhPU3Bsc2FXc2tOYTU0dDVVeHYwbWxIRUFpY0JESTB5dHZNb3NfMERIVUlET3dsZEtTV21haWNlbGRfTmZjd0FpbWxkZmI2YkJTaFVFcmtzejF4UVQ?oc=5",
+      "fonte": "Rádio Guaíba",
+      "publicado_em": "2026-12-17T14:31:43+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Natal à beira do Guaíba reúne música, desfiles e encontros com o Papai Noel no Parque Pontal Rádio Guaíba"
+    },
+    {
+      "id": "583a9c74c325",
+      "titulo": "Estudantes de Guaíba conquistam medalhas na Obmep 2026",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOFlFV3NQMnFUaHZfTUttaWpPOVNucDFsNmNQQjhZYW02MkdNSWZYcEtIcjVXcmt0VVJSUkY2aEtHWmpQLThRdDhRUHBBZTY1TXM3d3hOTzdIb3ZOX3JENUZMZUcwV0tkNy1aTUNxc0Jwc0hLdWVTR2xkV200QUdaUQ?oc=5",
+      "fonte": "Expansão",
+      "publicado_em": "2026-12-17T13:04:45+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Estudantes de Guaíba conquistam medalhas na Obmep 2026 Expansão"
     },
     {
       "id": "d24418944570",
