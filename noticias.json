@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T04:55:52.915418+00:00",
+  "gerado_em": "2026-12-24T13:15:52.283738+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -270,7 +270,7 @@
       "fonte": "UOL Economia",
       "publicado_em": "2026-12-19T09:11:34+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "google",
       "resumo": "Gasolina em Guaíba (RS) ficou mais cara ou mais barata nesta semana? Veja preço UOL Economia"
     },
     {
@@ -282,6 +282,16 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para G1"
+    },
+    {
+      "id": "27de8f90ecbd",
+      "titulo": "Dá pra tomar banho no Guaíba? Veja os locais que estão liberados",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUdxMWtENVhhbW5mc1UtUkxNaDRuMV9Gc1JmcUJ4eXJGLWd6WVA0SkQwOUFuOU03djJjb3JId2IwNndydzEwRE1kUG1EQzFRVGl3d2xWbDdYSmgxNU9pc2twa01xb2hUTEZMQnBEWnRTMkFCbVBrVTlFc3pYbTFZelVtaVZhNXVXMm9tQ2JLLTJYZnY4RUtUY0tLSFZWX1pCYm1STjFwb1YtUmZvTnRHUWdfNA?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-18T21:20:39+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Dá pra tomar banho no Guaíba? Veja os locais que estão liberados abc+"
     },
     {
       "id": "8641c1962b8e",
@@ -354,23 +364,13 @@
       "resumo": "Natal à beira do Guaíba reúne música, desfiles e encontros com o Papai Noel no Parque Pontal Rádio Guaíba"
     },
     {
-      "id": "583a9c74c325",
-      "titulo": "Estudantes de Guaíba conquistam medalhas na Obmep 2026",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOFlFV3NQMnFUaHZfTUttaWpPOVNucDFsNmNQQjhZYW02MkdNSWZYcEtIcjVXcmt0VVJSUkY2aEtHWmpQLThRdDhRUHBBZTY1TXM3d3hOTzdIb3ZOX3JENUZMZUcwV0tkNy1aTUNxc0Jwc0hLdWVTR2xkV200QUdaUQ?oc=5",
-      "fonte": "Expansão",
-      "publicado_em": "2026-12-17T13:04:45+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Estudantes de Guaíba conquistam medalhas na Obmep 2026 Expansão"
-    },
-    {
       "id": "d24418944570",
       "titulo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPMVRLakc3WFI2NTNsY0VSTGNrYkY2Tm1NMk1GdGtjRlZwZHR4b0g5ellIZ1o5NjhJejZReGE1X182bzVmRGNVX3UwRURyUFRfVVNDWTFHNE9nMDZXM1hUbnpFa0IySkZ4M2VaUXFjcW8tZTNtREVMcW5ISkxUT2dzU2wyaVJ3MTM0bTJXWm1lZG5NcHdBWlB6S3NjckpfNXdhWEpNNjV0cWhTb19lOWE4WWtGNExrVGp2WGtTSXZaeUw1ZzN1dXExdWxpZzNTdWZscUU2U0V1djN2eTlxLTlCb2cxNUk4cFZDVFh6bmt6X3kzR3JESFlUenNteDVHd3QtazRyNUloMDhDN2NOaHFxODZKYzNOVDhhXzBzY1lEQlp4Y3FWRE00VElwSmNueWQ3M2fSAcACQVVfeXFMTlA4QS1Kc2dVTjJDR09faXZTaUJZYUFFcU5TSnBTSk53aXF3ckxOM0JjWWVfazZBVW9YZHRDdTdxOTRheDlFSE44VV9Sc1lNaVFiRjMwZ0VUZGhWRGI3Y2R1TXhnbHhxZ3pBdEtsUFlPZ2VvQ3V5eUh5OW4tMmJUN0Q0WVJNdDRyNjNscGlPQjVDa2h0WUZnNXNGZGM4NW16bWpCNmE1Q0JhdDJuWi02aHVzUU1VdEMza2ZndDFBQkVSTzJzNEFHWFhTUF9Nc2tReXVqRkhzeWFrZVA4Z1JHWUxzRXZ4WWZNWjBGekpjWG9WX25ETU5xX1J0eTFYZEhnVGVZRTgwV2VpVXRJOUxKQ3lvRjJpMGV2aHV5Q3h2bTRHdUxwazRmdzRFNUxfUDZmczNvMHBERzZQSjExbDcxMEo?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-17T05:21:17+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "google",
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens G1"
     }
   ],
