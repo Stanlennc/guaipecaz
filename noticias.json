@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T13:04:42.200175+00:00",
+  "gerado_em": "2026-12-25T19:33:53.890414+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -124,6 +124,16 @@
       "resumo": "Em Guaíba, estão disponíveis consultas em Traumatologia, Dermatologia, Pediatria, Clínica Médica e Ginecologia"
     },
     {
+      "id": "fa371b6d1fb9",
+      "titulo": "Guaíba registra mais de 1 mil consumidores sem luz neste Natal",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-registra-mais-de-1-mil-consumidores-sem-luz-neste-natal",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Os moradores da região central registraram 19 interrupções em cinco meses"
+    },
+    {
       "id": "33e7d586ec8c",
       "titulo": "Sine Guaíba realiza quase 6 mil atendimentos e encaminha 1,5 mil trabalhadores a empregos em 2026",
       "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-realiza-quase-6-mil-atendimentos-e-encaminha-1-5-mil-trabalhadores-a-empregos-em-2026",
@@ -134,16 +144,6 @@
       "resumo": "Os dados da agência foram apresentados pela gerente Carla Vargas nesta terça-feira, na Câmara"
     },
     {
-      "id": "8f03aa4fd548",
-      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
-      "url": "https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
-    },
-    {
       "id": "03ead577ac9a",
       "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
       "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-a-substituicao-de-mais-de-1-mil-hidrometros-em-2027-afirma-corsan",
@@ -152,6 +152,16 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Ao todo, serão 78 mil em 317 municípios no Rio Grande do Sul"
+    },
+    {
+      "id": "8f03aa4fd548",
+      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
+      "url": "https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
       "id": "7582060ce3f9",
@@ -313,6 +323,16 @@
       "resumo": "Gasolina em Guaíba (RS) ficou mais cara ou mais barata nesta semana? Veja preço UOL Economia"
     },
     {
+      "id": "0799304162f0",
+      "titulo": "Com 13,6 km de pistas e vão a 40 metros da água, a nova ponte do Guaíba deixa os navios passarem sem parar o trânsito de Porto Alegre",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbzZxN2cyS2FkQlBjU2kwRXV0OWpUeGVYVzBwMm14bXBuUFpxaEdFQ21vUXNtYXNfVXRhSHNjNW8yUF9JdldHYzRiLW5mMm5TbXRENVk2cXFHdnhLb19BTVF1VVloNjlhTzlvdGI3VTg0bzg0d1VzRXlZMnV5ZVZZTnVud3lVQVc0M0lhbE9ORVUwM2VWSHVPMDZ1ZzVEZG9zMUdLTkU4QzBmTzJZNUE2cVdoOEd3dUFST1BlWjJjWXYxQ0ZMRUM2YVNZSkk2RFk0X2llRnpBQnItVXBRUC1ZY2pwWUZkdDFQVFJJUVVPYkR3QlJPdXcxSF9jUEVQWDRScE5kWkt5WVNpM0QtOEZN?oc=5",
+      "fonte": "O Antagonista",
+      "publicado_em": "2026-12-19T05:43:00+00:00",
+      "categoria": null,
+      "feed": "recentes",
+      "resumo": "Com 13,6 km de pistas e vão a 40 metros da água, a nova ponte do Guaíba deixa os navios passarem sem parar o trânsito de Porto Alegre O Antagonista"
+    },
+    {
       "id": "dcaf55b94e28",
       "titulo": "Previsão do tempo hoje para Guaíba (RS): Tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para",
       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNT09aQVJpVHVFLW9PcWxZUFFScWNRdG9SMmliTFpvck00R25WbHg0VVdaZU5SalpYYi1lRjlsUl9ydG1zUzl5ZkdsOFlydEhya3lFdWt5UU9RR2R0eTVxMDc3MDRLTkN0aF91b3V0dUlLRjg0TDVQQUFhWDVfUGRpWGJVa2NZek1XTEQ2LUliVllXcXhuVThCc1BSOWF3dWJMZXNlVE9POE9YZFZGV1dFZ1hKRUtReWlqekNfOFhSMGZuYVFrQXhJOUljQ3c1QU9DdmFLbkhNcmJENlR5ZjVOUG1TMGttalNQOTE4c3pBMVFoUXc2SFZCZDRoMzFhWk5nb0NvUlJxUjYyV1VzU09Ha0tfbHJ6S2s0WXI0ZGdYSHN3d2pGVDR1MXFIWkpad2NOQ2RrMklnS29VYjFR0gHLAkFVX3lxTE9jc01YTk1tQTJQOHU2eW5WZHZPU3BVQ05EcmFrRElWQ2RaUVBWTDBUNk5ha1VQUkd6SHdNU3NlRkhvLUJmZXNTMkxvc3RuWV9RMDBWNjVaOTNCOHhjSmJEMmFCVDVGUFBnWVJiTnA1UVRmeVo2UUkxSVVjZUdpdXpUTDdoWVpTZTRXX1JrLW5KSzRtUFl4bnlWbnVxQjU2Ylo5Zk9sMGpEY1VOYmdMMGMtZnIyZEFUd2ZCVllkeHdPMUlNejFJVU5ySUY0X0xLQ1lGMUs0Vmx4MnZFbEZjT0c5VFo5MERVaG1WWGJJYWRrNF9ZQmU1Wk5nc3dLZF9VREEwdXYzSDRJbFQwcDI1VURLRzlDNHRuLXhNdmlHRTIzNW0wYjZDdFpwZkNnMFE3VnVEbS1ESElGTjhlSTdmS3JSMHNPa2gwYjRMRms?oc=5",
@@ -333,34 +353,14 @@
       "resumo": "Dá pra tomar banho no Guaíba? Veja os locais que estão liberados abc+"
     },
     {
-      "id": "033f702c469c",
-      "titulo": "Porto Alegre: Orla do Guaíba tem quatro pontos impróprios para banho",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWd1dUw1dmpjdDBjSWNNS1hhYnItRVBFSmE0Y3ZidmQ1MUVRWUJiX0VIdXFjdnZQSklMcVFfZWdHc3pabllVRTB3eFdval9QWGM3LTVqV1daeTdtc240SzkxVnZSdjFUR0lMS25wQ0ZvbzVFbmt6YU5pSkVJTzdSUUxRajVzaW93MU9TNHF5X3M5bEtzbm1EUE9kVzFXa1czU3lFYTVUSQ?oc=5",
-      "fonte": "Agora RS",
-      "publicado_em": "2026-12-18T18:50:20+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Porto Alegre: Orla do Guaíba tem quatro pontos impróprios para banho Agora RS"
-    },
-    {
       "id": "d029b97f3185",
       "titulo": "Audiência Pública em Viamão trata da qualidade da água do Guaíba",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYVowVU0wSllwcEwxdTJ4bEN2VDVMTU84dWxPNUdsb2RlazhHTmhSRnJ5ZW95TkYtMjZ0R3lUbWh6SlJYczB4VzNCY0lYNFJydXVZQ1NsSGZrVEV6cDhodXdUa3dKaDFna1VvSW5kLUhTYlEzeEEyVTBNeE9fcVBsN0FDMVJyajc3NU9Ob2MwWTlGVnNDWkFBOWFKYkFyRlAyZi1qOWg0dEZodw?oc=5",
       "fonte": "PT Assembleia RS",
       "publicado_em": "2026-12-18T18:36:29+00:00",
       "categoria": null,
-      "feed": "recentes",
+      "feed": "google",
       "resumo": "Audiência Pública em Viamão trata da qualidade da água do Guaíba PT Assembleia RS"
-    },
-    {
-      "id": "8dc52aeed86f",
-      "titulo": "Dmae divulga terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU2VFdFNnSTh0cnRHVkJMdGM3VjVIVS1fZ3FlbWdrWDNONnMxWW5vOE5EejNQbm00eDgxU3pDZlVSTzQ4N3p3Y21iS3hNVFZGTjdmSGxRSUNvd0FPZlJ0MUduZVBRQkxwbjFMZ2RIUTRwRDQyNlRVdDVadXYxV3VNSnJFaFI3b1ZTdGRheThXdkkxT1k3NnNkWlVsblJhZUJMNGU0Q2dlY1paZGYxVTR3LU55dTBxaXFEaTRSbjBB?oc=5",
-      "fonte": "Prefeitura de Porto Alegre",
-      "publicado_em": "2026-12-18T17:24:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Dmae divulga terceiro relatório de balneabilidade do Guaíba na temporada 2026/2027 Prefeitura de Porto Alegre"
     },
     {
       "id": "f36e73ec4949",
@@ -425,6 +425,16 @@
       "resumo": "Em Guaíba, estão disponíveis consultas em Traumatologia, Dermatologia, Pediatria, Clínica Médica e Ginecologia"
     },
     {
+      "id": "fa371b6d1fb9",
+      "titulo": "Guaíba registra mais de 1 mil consumidores sem luz neste Natal",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-registra-mais-de-1-mil-consumidores-sem-luz-neste-natal",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Os moradores da região central registraram 19 interrupções em cinco meses"
+    },
+    {
       "id": "33e7d586ec8c",
       "titulo": "Sine Guaíba realiza quase 6 mil atendimentos e encaminha 1,5 mil trabalhadores a empregos em 2026",
       "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-realiza-quase-6-mil-atendimentos-e-encaminha-1-5-mil-trabalhadores-a-empregos-em-2026",
@@ -433,16 +443,6 @@
       "categoria": null,
       "feed": "reporter_direto",
       "resumo": "Os dados da agência foram apresentados pela gerente Carla Vargas nesta terça-feira, na Câmara"
-    },
-    {
-      "id": "8f03aa4fd548",
-      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
-      "url": "https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": null,
-      "categoria": null,
-      "feed": "reporter_direto",
-      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
     },
     {
       "id": "03ead577ac9a",
