@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-26T12:26:46.896709+00:00",
+  "gerado_em": "2026-12-26T21:23:30.121725+00:00",
   "fonte_oficial": "https://www.diariomunicipal.com.br/famurs/pesquisar",
   "entidade_famurs": "963876",
   "editais": [
@@ -29,15 +29,6 @@
       "tipo": "diario",
       "publicado_em": "2026-12-07T08:00:00+00:00",
       "feed": "famurs"
-    },
-    {
-      "id": "a241473a65d1",
-      "titulo": "Sine de Guaíba oferece cerca de 30 vagas de emprego em diversas áreas nesta semana",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX2tXbHQtc3ZtUTN6cE80UXJrZXpab2pqY2RhZ2dEOVFXNEZQUS1DbWhoMmpMOWQtUENvYXI4MnNLandycFptd3drUTdWSDEyUDVxREhEcHdMLWJsUS0xaTUtaTV3TEZwcWc4SU1GdFpDM1RQSDZMUWNEenlWU29kZGV0cjBFY0tfLTk4YklNNFIzdUJON2dYZ3ZBazZ6eHNKQ1FVOVpac0REUUwtTGk1ajZiN1I5c0dOTFZTZWlRem5JUlJSV3c?oc=5",
-      "fonte": "Repórter Guaibense",
-      "tipo": "vaga",
-      "publicado_em": "2026-12-01T08:00:00+00:00",
-      "feed": "vagas"
     },
     {
       "id": "fb60e256a92d",
@@ -107,6 +98,15 @@
       "titulo": "Polícia Civil realiza operação para combater fraudes em licitações em Guaíba",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDd4cDlmMDlUWGxHeVFEdVd6WkhuVGZHRngtZ2tUSXpaWEpmUG96U1N2RHA1Y2l2RVhmZXdDcmd1a1pFRU1WTjdNUG9Qdlo2ZDd3dm5ydldnd0NnaHZPaTE4eU5DWXBUeWF2NXNBemhJZm5GVmlfUmVGN1FrTnR1bGxfS1VmRUwwbklmRmlva3ZkdFpFajVfSVBnbnhKQXVrdlQw0gGoAUFVX3lxTE0zeTFIX2psb3lKXzA1RG1OLWVVaGpMYm04cEt3SGlneDJGY1pmVjdneUZkb0VyY0RaQUFMSkF4SDdhVkIzblAwY1dtdWRoLUk0YUlEenhyRjZWNGxLQkVTV0NTUlJ2VEFaOEo1QzN4d2ZEOFBLNjRIWUliODI1dm8zOWxMcjU5VVMtMGJfWW9lR2x0WVpvSmdIaF95SnJMQVVDcE16NEI3bQ?oc=5",
       "fonte": "Jornal O Sul",
+      "tipo": "licitacao",
+      "publicado_em": "2026-10-22T07:00:00+00:00",
+      "feed": "licitacao"
+    },
+    {
+      "id": "33e209d5ad4d",
+      "titulo": "Operação da Polícia Civil mira fraudes em licitações e pagamentos irregulares na prefeitura de Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNYUt5QkJzdVJhRFRreDhlZGlGOTVaMFVqN0xacFM4YjdKdFZkZ1BPNUthVy1FbW1HZ2I0TG41MERvb3QtNHh4TXBZdVFtMF9Mc1F3cUs3UDRHVkE0dFhUM3F4bHV1MG1Ick9jUlNmdnYwU2Jtclo3cW1VdWVadTVNVGFsVjliWEJTQ2tiMDVwY3BEdVpGZlByVEdCSFl2SkZXaHFNejZhUFBCMnpRdlBmN2ZkZjNDdHNkQ2EwRmF5Z25pSDYtV2tyTmZ2cUo1TG9fSFNoZWRWS3pjSXptb2hnS21lYlQxRnk5WWJ3SVZYSThQcWtlSVU4N0Y2Zk9sQ3NMQ2pzR3BFR1pPNWE3Qk5kRTE0OUFHTDk5dmhEWkFUcF9UZw?oc=5",
+      "fonte": "Terra",
       "tipo": "licitacao",
       "publicado_em": "2026-10-22T07:00:00+00:00",
       "feed": "licitacao"
