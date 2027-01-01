@@ -5,12 +5,6 @@
 <description>Notícias de Guaíba e da Região Metropolitana de Porto Alegre</description>
 <language>pt-BR</language>
 <item>
-<title>Estudantes de Guaíba conquistam prêmios na Olimpíada Brasileira de Matemática 2026</title>
-<link>https://www.reporterguaibense.com.br/noticia/estudantes-de-guaiba-conquistam-premios-na-olimpiada-brasileira-de-matematica-20256</link>
-<guid>df46675f97b9</guid>
-<source>Repórter Guaibense</source>
-</item>
-<item>
 <title>Guaíba terá redução nas viagens de ônibus a partir desta segunda-feira; veja a nova tabela horária</title>
 <link>https://www.reporterguaibense.com.br/noticia/guaiba-tera-reducao-nas-viagens-de-onibus-a-partir-desta-segunda-feira-veja-a-nova-tabela-horaria</link>
 <guid>3769b6ec047e</guid>
@@ -35,18 +29,6 @@
 <source>Repórter Guaibense</source>
 </item>
 <item>
-<title>Câmara de Vereadores de Guaíba lança novo portal com ferramentas de inteligência artificial</title>
-<link>https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-lanca-novo-portal-com-ferramentas-de-inteligencia-artificial</link>
-<guid>e183b58695c1</guid>
-<source>Repórter Guaibense</source>
-</item>
-<item>
-<title>Mulheres negras lançam livro sobre luta, resistência e superação em Guaíba</title>
-<link>https://www.reporterguaibense.com.br/noticia/mulheres-negras-lancam-livro-sobre-luta-resistencia-e-superacao-em-guaiba</link>
-<guid>d8dce88ed93b</guid>
-<source>Repórter Guaibense</source>
-</item>
-<item>
 <title>Guaíba registra mais de 1 mil consumidores sem luz neste Natal</title>
 <link>https://www.reporterguaibense.com.br/noticia/guaiba-registra-mais-de-1-mil-consumidores-sem-luz-neste-natal</link>
 <guid>fa371b6d1fb9</guid>
@@ -59,9 +41,27 @@
 <source>Repórter Guaibense</source>
 </item>
 <item>
+<title>Câmara de Vereadores de Guaíba lança novo portal com ferramentas de inteligência artificial</title>
+<link>https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-lanca-novo-portal-com-ferramentas-de-inteligencia-artificial</link>
+<guid>e183b58695c1</guid>
+<source>Repórter Guaibense</source>
+</item>
+<item>
+<title>Mulheres negras lançam livro sobre luta, resistência e superação em Guaíba</title>
+<link>https://www.reporterguaibense.com.br/noticia/mulheres-negras-lancam-livro-sobre-luta-resistencia-e-superacao-em-guaiba</link>
+<guid>d8dce88ed93b</guid>
+<source>Repórter Guaibense</source>
+</item>
+<item>
 <title>Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan</title>
 <link>https://www.reporterguaibense.com.br/noticia/guaiba-tera-a-substituicao-de-mais-de-1-mil-hidrometros-em-2027-afirma-corsan</link>
 <guid>03ead577ac9a</guid>
+<source>Repórter Guaibense</source>
+</item>
+<item>
+<title>Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana</title>
+<link>https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana</link>
+<guid>8f03aa4fd548</guid>
 <source>Repórter Guaibense</source>
 </item>
 <item>
@@ -121,17 +121,17 @@
 <source>R7</source>
 </item>
 <item>
-<title>Guaíba no ar #shorts</title>
-<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE9vSGx0NkdGeEF6WllxclRCZFRDamtHU181QVVNbzhVUU54a0JjOTZiSUlKZ2ZFbmp3cUkzSElZdDZQVV9MMFFzQ2d1RWRoQlVVcnRPWWFUTWgyTUpNcGtoeWdycHg2SzlJUzZSWmNkLXZGRzA2V1J2WGZEYw?oc=5</link>
-<guid>7582060ce3f9</guid>
-<pubDate>2026-12-25T11:00:55+00:00</pubDate>
-<source>R7</source>
-</item>
-<item>
 <title>Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva</title>
 <link>https://news.google.com/rss/articles/CBMisgJBVV95cUxQNm0zX2VQQWJiVWk2WGR1WENpanp6QkZiX2dtOE1qdUgwT1dpQkVyblZqODlmUEVUSUMyVWRTUWUyb2trc0RHSlRBUXNES3F5alBnaXgwaXp3SUtkZ1V2TS1VNW9MTEIzTXVPZnJjc3VsX21UalZqMDZDMlh6U3g0VDFGOFRrclFpTmVaTWJZUm9KM3hQSnprZTVRbEFkNk5pWHdCaUcxc1R5aUhzX2R3elMyOHFrYmdHMVpoTkxjMURUM082NVhuYzB4cUtrYXNOaU9QMUFrdXNLWDBMcWFWQXFaNUdzYTZDYi1hNnkyTlJIR3NQMms4ZTZPUkVlZnFMb0p2b19RNklIMU52SDdNaFFVTnR6VFBGTE9ZcjZSZ0IwaFljUHRWc2pzRzJjV3BaX2fSAcACQVVfeXFMTUExTjgzSFFBTEJYT0R0T3FlWHhfSkRYcWpSNDJfYy04YVJ3bXF2Y29xQ29LYlg5dlVyalY0bW5NVUNldUlKM3l1RnNTS3JWRmdQa01GNDFBTmx0M1BXTXdDbHhULTJBUXdKZ2ctcGVBVHEwN3d1N2VsU2IxZG90bWNWRE5qeW8teVhLTGVnLWctcHpiTG0zS25POGtJRE44VGk4OGVLOXBCOUVTSGdXaDkyX1lXbTRXOEF5N2d0RURwRkladFU0cERrNXpWeE1WQmZaMUpvMkNWbmZMYm1kRTlOdmVtemRXTGlYMG9XNW42aHEwNXlWal9sa1BvRE5KQjluOElmb2pHTTVOdDdkeGM2ZWZwOUpqWkR5THBwdXZzSVhocWpfcUZ3bGNkQXo0bVE1LVgzdm9Ocm5UUXAxcmM?oc=5</link>
 <guid>ea9d9c0c07a5</guid>
 <pubDate>2026-12-25T05:21:39+00:00</pubDate>
 <source>G1</source>
+</item>
+<item>
+<title>O Guaíba em disputa: navegando pelas águas da resistência ao ‘Projeto Natureza’</title>
+<link>https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFhhTUVuRi1PTm51UFgyMUdPRF9SNXJ1bUlPbUdrWDV5R0I3TklnOEp0T28wTEpBU2ZqMEV2Tmo0bFMwS3FjYW1nNW9JOW9tY2ZjeUM1bEhCVjY1TzRDZUVlWVpKNUl2d1k5cXN5dWk4X0FzeHJFLVBCb2c0dXV0S3hUM3RtMzFGOXNxR2txS3VZTEdTWnlsLVhaMV9kV2VXeWNLV3hpaWQ1aDE2NlRXcHkyR0NORS05bC1pUA?oc=5</link>
+<guid>0dd86bbea95e</guid>
+<pubDate>2026-12-23T19:28:00+00:00</pubDate>
+<source>Brasil de Fato</source>
 </item>
 </channel></rss>
