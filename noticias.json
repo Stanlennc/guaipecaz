@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2027-01-01T17:56:20.741605+00:00",
+  "gerado_em": "2027-01-01T23:19:05.782005+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -134,14 +134,14 @@
       "resumo": "Os dados da agência foram apresentados pela gerente Carla Vargas nesta terça-feira, na Câmara"
     },
     {
-      "id": "e183b58695c1",
-      "titulo": "Câmara de Vereadores de Guaíba lança novo portal com ferramentas de inteligência artificial",
-      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-lanca-novo-portal-com-ferramentas-de-inteligencia-artificial",
+      "id": "03ead577ac9a",
+      "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-a-substituicao-de-mais-de-1-mil-hidrometros-em-2027-afirma-corsan",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "A modernização marcou a gestão do presidente Airton Elegância à frente do legislativo"
+      "resumo": "Ao todo, serão 78 mil em 317 municípios no Rio Grande do Sul"
     },
     {
       "id": "d8dce88ed93b",
@@ -154,14 +154,14 @@
       "resumo": "A iniciativa foi idealizada pela professora Irlanda Gomes"
     },
     {
-      "id": "03ead577ac9a",
-      "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
-      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-a-substituicao-de-mais-de-1-mil-hidrometros-em-2027-afirma-corsan",
+      "id": "e183b58695c1",
+      "titulo": "Câmara de Vereadores de Guaíba lança novo portal com ferramentas de inteligência artificial",
+      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-lanca-novo-portal-com-ferramentas-de-inteligencia-artificial",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "Ao todo, serão 78 mil em 317 municípios no Rio Grande do Sul"
+      "resumo": "A modernização marcou a gestão do presidente Airton Elegância à frente do legislativo"
     },
     {
       "id": "8f03aa4fd548",
@@ -263,16 +263,6 @@
       "resumo": "Guaíba apresenta representação à AGERGS contra a CEEE Equatorial Correio do Povo"
     },
     {
-      "id": "9f1b1f67c684",
-      "titulo": "Amigo secreto da Record Guaíba tem presentes inusitados, surpresas e muita diversão nos bastidores",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVTMzOF8tNFAyQURQM3VuQm4tWUhoWWU4TGlja09IMEg2ZWE2eWZ1T1Nxc0FpbFAycUlTcU9RSjE0N3M1WXVqWXRvclhsU3ltRENZekc2SEtlSlZ0ZW9qbFEwUUJCcVVwMktIMmQ3UkwtdUQzU2FDWU9UdEhPNGRXWjN0RjR3bW9GemphUXo0SXc4UmxhZnl3WkNoeU02eUNSUjJpWkRUSnhBNG53ZGEyRDVBMEc4enppdmZzRFNTVWZTNE5idTRSUG5acjFmOXpUTG1zbHJCSWNEUEcxMW5KanRJTW85TlV5TmgxbnVIdGVTd3ZHZFJ1VGVn?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-12-28T15:16:40+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Amigo secreto da Record Guaíba tem presentes inusitados, surpresas e muita diversão nos bastidores R7"
-    },
-    {
       "id": "0dd86bbea95e",
       "titulo": "O Guaíba em disputa: navegando pelas águas da resistência ao ‘Projeto Natureza’",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFhhTUVuRi1PTm51UFgyMUdPRF9SNXJ1bUlPbUdrWDV5R0I3TklnOEp0T28wTEpBU2ZqMEV2Tmo0bFMwS3FjYW1nNW9JOW9tY2ZjeUM1bEhCVjY1TzRDZUVlWVpKNUl2d1k5cXN5dWk4X0FzeHJFLVBCb2c0dXV0S3hUM3RtMzFGOXNxR2txS3VZTEdTWnlsLVhaMV9kV2VXeWNLV3hpaWQ1aDE2NlRXcHkyR0NORS05bC1pUA?oc=5",
@@ -371,6 +361,16 @@
       "categoria": null,
       "feed": "google",
       "resumo": "Gasolina em Guaíba (RS) subiu ou caiu nesta semana? Veja preço UOL Economia"
+    },
+    {
+      "id": "ffa0b63e359d",
+      "titulo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONXVKTEF1MlVuY0pVdTR4UUJEbnZEM0ZVVWZHT2syb0JNYXc0NEs1bFBSY0NjN2hkWExPekdkOGU5aXFZTFVNN09ZRThabmoxcFVHal9GLWZEN29ZLVZpZzhrbkZFaDRnd3cwcXNGN1hOU2RKS1hRV0pSeXFfYkNldFQ2eF9PN3VxamNtb2U5YlBpeGlaT0FId1BNY29QYkxVd2hENXNiVnlaQVBkNE1aVUxoVDdWYWttekN1RjBTY2dMbUhrVS05NDJKcTlHRmNoRGlLQkhBQ3dyWG5vVmhJVm5R?oc=5",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": "2026-12-11T08:00:00+00:00",
+      "categoria": null,
+      "feed": "reporter",
+      "resumo": "Círculo Saúde amplia rede credenciada com clínicas Alô Doutor em Guaíba e outras quatro cidades gaúchas Repórter Guaibense"
     }
   ],
   "noticias_home": [
@@ -435,14 +435,14 @@
       "resumo": "Os dados da agência foram apresentados pela gerente Carla Vargas nesta terça-feira, na Câmara"
     },
     {
-      "id": "e183b58695c1",
-      "titulo": "Câmara de Vereadores de Guaíba lança novo portal com ferramentas de inteligência artificial",
-      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-lanca-novo-portal-com-ferramentas-de-inteligencia-artificial",
+      "id": "03ead577ac9a",
+      "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-a-substituicao-de-mais-de-1-mil-hidrometros-em-2027-afirma-corsan",
       "fonte": "Repórter Guaibense",
       "publicado_em": null,
       "categoria": null,
       "feed": "reporter_direto",
-      "resumo": "A modernização marcou a gestão do presidente Airton Elegância à frente do legislativo"
+      "resumo": "Ao todo, serão 78 mil em 317 municípios no Rio Grande do Sul"
     },
     {
       "id": "d8dce88ed93b",
