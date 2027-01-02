@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2027-01-02T13:01:49.867839+00:00",
+  "gerado_em": "2027-01-02T19:13:33.235986+00:00",
   "fontes": [
     {
       "id": "reporter_direto",
@@ -74,6 +74,106 @@
   ],
   "noticias": [
     {
+      "id": "3769b6ec047e",
+      "titulo": "Guaíba terá redução nas viagens de ônibus a partir desta segunda-feira; veja a nova tabela horária",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-reducao-nas-viagens-de-onibus-a-partir-desta-segunda-feira-veja-a-nova-tabela-horaria",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "A redução atinge apenas os horários específicos destinados ao atendimento das escolas"
+    },
+    {
+      "id": "114e74dc5bb1",
+      "titulo": "Com 35 mil reclamações em oito meses, Guaíba apresenta representação contra a CEEE Equatorial",
+      "url": "https://www.reporterguaibense.com.br/noticia/com-35-mil-reclamacoes-em-oito-meses-guaiba-apresenta-representacao-contra-a-ceee-equatorial",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "O documento, assinado pela prefeita Claudinha Jardim, reúne as interrupções de energia em Guaíba e mais 16 municípios da Costa Doce"
+    },
+    {
+      "id": "765ac2516b8d",
+      "titulo": "Instituto CMPC encerra 2026 com mais de 60% das obras concluídas em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/instituto-cmpc-encerra-2026-com-mais-de-60-das-obras-concluidas-em-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Além do avanço na construção, foram promovidas atividades inclusivas de educação e cultura nas cidades de Guaíba e Barra do Ribeiro"
+    },
+    {
+      "id": "5147931ee80b",
+      "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/gerente-de-agronegocio-de-guaiba-apresenta-resultados-e-acoes-desenvolvidas-em-2026",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Danky Ovalhe apresentou o relatório na última terça-feira (18), na Câmara de Vereadores"
+    },
+    {
+      "id": "fa371b6d1fb9",
+      "titulo": "Guaíba registra mais de 1 mil consumidores sem luz neste Natal",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-registra-mais-de-1-mil-consumidores-sem-luz-neste-natal",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Os moradores da região central registraram 19 interrupções em cinco meses"
+    },
+    {
+      "id": "33e7d586ec8c",
+      "titulo": "Sine Guaíba realiza quase 6 mil atendimentos e encaminha 1,5 mil trabalhadores a empregos em 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-realiza-quase-6-mil-atendimentos-e-encaminha-1-5-mil-trabalhadores-a-empregos-em-2026",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Os dados da agência foram apresentados pela gerente Carla Vargas nesta terça-feira, na Câmara"
+    },
+    {
+      "id": "03ead577ac9a",
+      "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-a-substituicao-de-mais-de-1-mil-hidrometros-em-2027-afirma-corsan",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "Ao todo, serão 78 mil em 317 municípios no Rio Grande do Sul"
+    },
+    {
+      "id": "d8dce88ed93b",
+      "titulo": "Mulheres negras lançam livro sobre luta, resistência e superação em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/mulheres-negras-lancam-livro-sobre-luta-resistencia-e-superacao-em-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "A iniciativa foi idealizada pela professora Irlanda Gomes"
+    },
+    {
+      "id": "e183b58695c1",
+      "titulo": "Câmara de Vereadores de Guaíba lança novo portal com ferramentas de inteligência artificial",
+      "url": "https://www.reporterguaibense.com.br/noticia/camara-de-vereadores-de-guaiba-lanca-novo-portal-com-ferramentas-de-inteligencia-artificial",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "A modernização marcou a gestão do presidente Airton Elegância à frente do legislativo"
+    },
+    {
+      "id": "8f03aa4fd548",
+      "titulo": "Vendedor, estoquista, balconista e mais: Sine Guaíba oferece cerca de 20 vagas de emprego nesta semana",
+      "url": "https://www.reporterguaibense.com.br/noticia/vendedor-estoquista-balconista-e-mais-sine-guaiba-oferece-cerca-de-20-vagas-de-emprego-nesta-semana",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
+      "categoria": null,
+      "feed": "reporter_direto",
+      "resumo": "As oportunidades são rotativas, o que significa que podem ser preenchidas ao longo do dia e não necessariamente estarão disponíveis no dia seguinte"
+    },
+    {
       "id": "f6da4fd8dffd",
       "titulo": "Em filme de 1950, veja a travessia do Guaíba antes da ponte",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPellpSTN0c0RGUmE3YU9SdXFUZ1RaTXZHbW5yc25GbHl3aldxZ3RxMU5JckowaTMyY1NPVDhOa0RMaldjU1lqQ09MT3NFLWJaWG5CdURPdlNmZTh2SldiQmhEZmlHUmNBcG02TGFiVGlmUEltMllwRjNJbTNvTWlkSmtjbTFtU0doRGVaVzduQ1N1VDlnSUViNjd2dW92ZXhiYkVvUnpDYVRkSDBrWUhHcW4wQ1h1QmF2TW9xb0NlM2pCV0YzRzdaemxaVXljbjNnNDdOS1NvbGR5T1FSMHlkdlJ4bVN6ZldTQWxvQ3hncExFR0wyMnc?oc=5",
@@ -100,7 +200,7 @@
       "fonte": "Jornal O Sul",
       "publicado_em": "2027-01-01T12:54:51+00:00",
       "categoria": null,
-      "feed": "metro_recentes",
+      "feed": "vizinhos",
       "resumo": "Técnico de canoagem é preso por estupro de vulnerável em Guaíba Jornal O Sul"
     },
     {
@@ -183,16 +283,6 @@
       "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol o dia todo; pancadas de chuva de manhã e à noite G1"
     },
     {
-      "id": "14c2632d1a3d",
-      "titulo": "Câmara de Vereadores de Guaíba lança novo portal com ferramentas de inteligência artificial",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaGRjZ1Nkb29IVkN2NnVpZ2JNbVNuQ2JoLWllb1hHUlpHVFV0RlprRjRlazBERko5UWI3STVNeWpSNHBVRTZDRlh6RzMzR1R4Nm81S1phQ0pKXzV4UUg2Z3haajhKMHJlN3BFZllXSnVRQm5FMnVQWWNMUXB4UHZoQVMwNGxpMWl2X09xQUNpeFc5LTZYUFVhLW5VLTNzd2JuTkYyU2owTmZvcG5UbnhJTndCdURZcjVMaWtqSGE4UzZBSWcxcWY0TUZta2VlRmp3UkE?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-29T21:50:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Câmara de Vereadores de Guaíba lança novo portal com ferramentas de inteligência artificial Repórter Guaibense"
-    },
-    {
       "id": "cab26be32550",
       "titulo": "Guaíba apresenta representação à AGERGS contra a CEEE Equatorial",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTzJ6SW02ZGRGdXZsckxIcUEyUXBmbFMxR1ZJRFBJRmd0cVJnSVhfa0wtbWh6ZHROU2ZLLVBYb3V0NFVwb3V3NDNhbGZ5LXFRNjFXS1g4U3RjbUhEdTNMSDZicU8wVEFIdnJwYlRLNXF2SzFGUUFtaVV0M0NfODRidE4yWXpheXBiZFJ6RGpCZHZaUW5rSFZxc2Iza2ZjX3RyMGYtZXZnVklqTmdFbDBNQkdpamVlMFJDOW9mNVZYaHo4eUZWbjJubA?oc=5",
@@ -203,26 +293,6 @@
       "resumo": "Guaíba apresenta representação à AGERGS contra a CEEE Equatorial Correio do Povo"
     },
     {
-      "id": "92be0ed7b67c",
-      "titulo": "Com 35 mil reclamações em oito meses, Guaíba apresenta representação contra a CEEE Equatorial",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRkx2QWwwOUlETkpGMnNNcUNCZldrVVhLS0ZCRlU1c1cxOEdTRkgtTnc5VXFtMkNQUUhxZ284MFMwa194blZOZE85Q3JKd0FUbkRfMFpGRUI0V2hVVnpYVWNkLXZtNWtlNVk0WUJIMGJkcGZULTFDWWFPd2RaTlBuSjBlaEZzbVRKRE9taFBBcGY1R21XNUMtWnBMVlFkbjFqbjRGOXVpWXplQ2VmMWNnOWlrM2NqV0Y1bkloU2RPbXhKTjIwUHc4TUhtWmFmMHRzcHNN?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-28T20:50:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Com 35 mil reclamações em oito meses, Guaíba apresenta representação contra a CEEE Equatorial Repórter Guaibense"
-    },
-    {
-      "id": "7d75cc6d8f3f",
-      "titulo": "Mulheres negras lançam livro sobre luta, resistência e superação em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1FuT2RraWtmeE1iRnZVUXoyVkVGWFJvZEROalk5UUpGVll1RW1WTnNXYnVuVlJtS0szYkNrZHZuRHlwTHVBazZ0SENlVXNnTHQ5VExRVlltREZwMUJrZG92Tk90bElCcjJjQ3BpdGFEbDZNaFlTMDVTX0Y3WEJmdFV2OUNzREVfNG84ZU1aVnY5RFFTR25MWUx1MFo4N1NXTzNWdURQYWtzMS1tQzZGVklVenNwR2hfeVE?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-28T19:45:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Mulheres negras lançam livro sobre luta, resistência e superação em Guaíba Repórter Guaibense"
-    },
-    {
       "id": "9f1b1f67c684",
       "titulo": "Amigo secreto da Record Guaíba tem presentes inusitados, surpresas e muita diversão nos bastidores",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVTMzOF8tNFAyQURQM3VuQm4tWUhoWWU4TGlja09IMEg2ZWE2eWZ1T1Nxc0FpbFAycUlTcU9RSjE0N3M1WXVqWXRvclhsU3ltRENZekc2SEtlSlZ0ZW9qbFEwUUJCcVVwMktIMmQ3UkwtdUQzU2FDWU9UdEhPNGRXWjN0RjR3bW9GemphUXo0SXc4UmxhZnl3WkNoeU02eUNSUjJpWkRUSnhBNG53ZGEyRDVBMEc4enppdmZzRFNTVWZTNE5idTRSUG5acjFmOXpUTG1zbHJCSWNEUEcxMW5KanRJTW85TlV5TmgxbnVIdGVTd3ZHZFJ1VGVn?oc=5",
@@ -231,16 +301,6 @@
       "categoria": null,
       "feed": "recentes",
       "resumo": "Amigo secreto da Record Guaíba tem presentes inusitados, surpresas e muita diversão nos bastidores R7"
-    },
-    {
-      "id": "31e76116c724",
-      "titulo": "Guaíba terá redução nas viagens de ônibus a partir desta segunda-feira; veja a nova tabela horária",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV09YLW1YVUp2UXNXT0xUSHNfRDJDY09lSHNBTVJNY3pKNXBsN1JNTFQyZUtyM1NLMnlQX0Y1a1hRVFFmQVprUUlRemtMV1ZrMTI4U0xHTjBkQWJRNUJHaXBvQVp4RWtoaVNGd3JWeVUxSmItMVRiNXZ6SnhxSTNnQmZZVkpPZTB6YXVCTVpvUjhXeTZ1bnJnQnI0WEtJR2hhNFhhYzV4enp5a1J4ZV9OWVl0X0V4M2lKSHNJbXpJUl9lTWIzbHlSX0licFF3bmxCRUxLN0RDUHgyUQ?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-28T14:20:00+00:00",
-      "categoria": null,
-      "feed": "recentes",
-      "resumo": "Guaíba terá redução nas viagens de ônibus a partir desta segunda-feira; veja a nova tabela horária Repórter Guaibense"
     },
     {
       "id": "ea9d9c0c07a5",
@@ -311,147 +371,88 @@
       "categoria": null,
       "feed": "google",
       "resumo": "Audiência Pública em Viamão trata da qualidade da água do Guaíba PT Assembleia RS"
-    },
-    {
-      "id": "f36e73ec4949",
-      "titulo": "Previsão do tempo hoje para Guaíba (RS): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNdUpaWFFOdmtCM3pmWGlSMXhtbmpFQTF2RTFUaEszR1NjUzBRVWFGdUVVckJkd0Y0VUY5QzVpRFJSUVFacVRiOU1uT01uSnBZbnI0RHdxWWxLeXh6T2lqSjhTUk9qdkxpQkt5S0lLM0szOTI3M1g5ZFoxMnV4MUROSFZaOVhBcVZDSmo0RV9TYjU5eDNYTW5VeUtEZjNta19DMjVublI3T0JSRmJPZ201cl9XWk84WnpNTHNxQzQtdEllbDJUM0oyc1h5cUxUTklvSTE3N2w1ZTdMRGZRVHhDWFQxZlNTR1RZbDVyZWctb3QtdFVkUFRBR3JjcXZPWHlKSHkxXzJFVExKeWt1UHhXUjNPcVQxRTI3blVwQXh5ZXNTek95TERGTlNubHh2LWpFS3fSAcACQVVfeXFMTXFxbEsxdUhvTXRvQ2QxTUdQREQwOFdhX2tOZWJmYWZOQktlWDNHcE04MUpSc1ppeEpNLWZrVUFPaDJoLUQ3RmNRTkdGV3VScy1PZTcwUUJSaXlxUWdwY2NxUjlHQUNIeURmWTBCMEVLNHVmMzYwYlhVV3plaVZVSDFGTDVyeGpFOHhxZG1NOENIQVYzb2pNR3dHVXlDSzQ1Vnd5VjRfekZrX2JXa3czQWJXWmliTmwxdlFla0k0R2hpWC1qVGl6eHNYWkpoaWNFelp5Zmh1VXBtYWt5QUxVaXh5OG5NYlk1a1htRXhxTUJLUWx5RHZXOHg3bW5KWE9lY0lJRm8tTktCSTFIYXV1M1VGUngxN2pYVVJfWlBkWXdRa1ZlUGFzVHlJcUxNZTFTeTZ6UDE3RlIzVDBCQUZGVkE?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-15T08:00:00+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "Previsão do tempo hoje para Guaíba (RS): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite G1"
-    },
-    {
-      "id": "7bfae8d92f30",
-      "titulo": "Gasolina em Guaíba (RS) subiu ou caiu nesta semana? Veja preço",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU1ZLdTZIUzRVUnZub2h0WkFrLVlpdlRoM0R0eEU2R3ZHb1NoajRFLUloVG5yODBpWEpQR3VIdDVHcFBMUWRzYUZucVd3dndvaTY3V21fRndNVHhUd2ZnM0dVbDFXY2RLUzJfYk5JeGZmZzhXX1pxOXJMby01V2YxN1Q0aHIyLVVlMWpmYUN1WDRjTDFHaUt0b0xpYjM5Wng4ZFpHa2JleHFMLUtacHJwRlRxZWJFSlFVU3U3bg?oc=5",
-      "fonte": "UOL Economia",
-      "publicado_em": "2026-12-12T08:00:00+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "Gasolina em Guaíba (RS) subiu ou caiu nesta semana? Veja preço UOL Economia"
-    },
-    {
-      "id": "06187bd18778",
-      "titulo": "Fábrica de aviões em Guaíba será erguida em 2027; empresa já investiu R$ 150 milhões",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWJOdmlLTkVhYmprTDZkc054ODdTTlRZWkJ2LUZ4dWNENUpUVHhtc3ByaFd0b3dtVzVOakVVMmlOVHA4d2hXcElLT3JFSDBmUVZIWFJhMVZtLW5hbV9NT0tWNFdLSkhvM3N6YVhfU1QtUUFrSlhsLU1TOERydjBjcm9ubjdvZVZMczRmTGN5eE5kVTAybXRXSkl1RkdlNVFzU01wTlB6WmVzNXJ4ZzBDNnplSDNnaDVTM0xha3RSZlZYcDNtakdDZElXTWdzVm9SdHhZQmdLUk1CdGRfbldhRzZIUEd5MXpoMk9YUlFqaXZoNVpXdllLTXY2T1F5M3MwZ2c?oc=5",
-      "fonte": "Jornal do Comércio",
-      "publicado_em": "2026-12-10T08:00:00+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "Fábrica de aviões em Guaíba será erguida em 2027; empresa já investiu R$ 150 milhões Jornal do Comércio"
-    },
-    {
-      "id": "053119f8f648",
-      "titulo": "Audiência pública sobre CMPC destaca desconhecimento sobre Guaíba após enchentes",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelNJd3RFWjhmdm1LLWJRUzFmNzdWQ3k2WkxQT09RaGQ3UkRJc0ZHOFpGRkV2S2lxc2g5Skl0cW9DQXQ2VUdOaUF4c3lldE03elNmTGVPdmFfcmxmODhPOUs5akoxUExzQmlGSUdxci1YQmh4V0Z5VEdrTzExVjlNRWtwSGI1ZUVpN2RuOHJqb01BOTVIWmRXbjFRc2JpY2U5ZFdOdWtyenRKeVJmdlQ1SjZEUEJHQklVUkFsTFZPQlloQQ?oc=5",
-      "fonte": "Brasil de Fato",
-      "publicado_em": "2026-12-08T08:00:00+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "Audiência pública sobre CMPC destaca desconhecimento sobre Guaíba após enchentes Brasil de Fato"
-    },
-    {
-      "id": "c176eb273921",
-      "titulo": "24º Festival de Cinema Estudantil anuncia destaques da edição do centenário de Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSnRwb19Dek1BbFQwd21fWng1OUt0WmxjNXBXOGFLazU5MFhIUXdBVjd3TnRKSDhabjlNZWRidzVhc2lFX0NkamdQbTFmT0ZPLW4zYkRIZjRWMUpVRXRNTFEtbjNZWXZwMUlUUmtQR3pjWGtnUFctc09oVUx2QUVpcWdSdmN6X2VGa0lBa0FvemNzN2cwN1RTYmJwSXRMcmRvZUZhY0g5bEpzYUhmYnBVYXkyZVYwMjN3cjVKR1dPQlRQVTkyX0k3UQ?oc=5",
-      "fonte": "Repórter Guaibense",
-      "publicado_em": "2026-12-07T08:00:00+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "24º Festival de Cinema Estudantil anuncia destaques da edição do centenário de Guaíba Repórter Guaibense"
-    },
-    {
-      "id": "b411082e1801",
-      "titulo": "Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcl9USXRDVXFqcnpPbzdvX0o2OXFGbURzNFhlRHNpY2dnbEtLLV9uMjd0VXJlMV9SYnNCdnhkbkw0RUw3MUJTTWJLTzZLcnRrMlA1Njc5Y01BT3ZCT1lpNFZSUlNlWmNhV1UyWWlJcE5nVmVxOXRXYlFza0FVUTFNQUVLVkhkb0FYM2NXa0RKZWl2cGkxWm5WSnVHTVdKdXBwQ3RNdkRnWkk3OHBGYVdfRmpBSE1zWHBVeFdBUTk1NXdlVmYwZGJPUnRLQ1dxQ3U3SW9FQWlfcHMyalZEVHB3?oc=5",
-      "fonte": "Defesa Civil do Rio Grande do Sul",
-      "publicado_em": "2026-12-07T08:00:00+00:00",
-      "categoria": null,
-      "feed": "google",
-      "resumo": "Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Guaíba Defesa Civil do Rio Grande do Sul"
     }
   ],
   "noticias_home": [
     {
-      "id": "f6da4fd8dffd",
-      "titulo": "Em filme de 1950, veja a travessia do Guaíba antes da ponte",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPellpSTN0c0RGUmE3YU9SdXFUZ1RaTXZHbW5yc25GbHl3aldxZ3RxMU5JckowaTMyY1NPVDhOa0RMaldjU1lqQ09MT3NFLWJaWG5CdURPdlNmZTh2SldiQmhEZmlHUmNBcG02TGFiVGlmUEltMllwRjNJbTNvTWlkSmtjbTFtU0doRGVaVzduQ1N1VDlnSUViNjd2dW92ZXhiYkVvUnpDYVRkSDBrWUhHcW4wQ1h1QmF2TW9xb0NlM2pCV0YzRzdaemxaVXljbjNnNDdOS1NvbGR5T1FSMHlkdlJ4bVN6ZldTQWxvQ3hncExFR0wyMnc?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2027-01-02T10:03:39+00:00",
+      "id": "3769b6ec047e",
+      "titulo": "Guaíba terá redução nas viagens de ônibus a partir desta segunda-feira; veja a nova tabela horária",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-reducao-nas-viagens-de-onibus-a-partir-desta-segunda-feira-veja-a-nova-tabela-horaria",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Em filme de 1950, veja a travessia do Guaíba antes da ponte GZH"
+      "feed": "reporter_direto",
+      "resumo": "A redução atinge apenas os horários específicos destinados ao atendimento das escolas"
     },
     {
-      "id": "8913e2fcb03f",
-      "titulo": "Previsão do tempo hoje para Guaíba (RS): Tempo nublado pela manhã, com possibilidade de garoa; tarde de sol com diminuição de nuvens, noite com muita nebulosidade",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOZWtLNHBCczEwTzUwa0Mzb1BzNEV2UmxuQVFUMGhUUzVIVkNLZmJSY2x6UVRyMlNyTUJDeHFtdEdVX05mVUZxdHNKeWZORWRwUVpKWmVSTS1OQ0VrT2RiU0RXbjRraGdZT2gwTjdvV1RYdnFidWdtbUU2dGlrZTZjbVdMbEhlS3I4S05LOEVLbWtISmNCUlVYbVZwMTVodHZVakhqLW9JWkwwYW1WVHJXREtJeW9JRkNJUjMxQjZEYXB1eUw3dnU1SUkyUUFwTlNCYjB0eURIRkhYNVNlSnlVWWVhWEh6Z2JfcEFLYVhXYi12aFRYT3Q0TWRqSWRUdHBFdWVEejM5LWJTWWNWd3pvS0JHSm9xOHVIb3dFZGZyTDFUYmQ4YXNnMjJjQ2UzVHBIUjVHaXQ1VEYwQVo5bWJFWHFyZ2FSQW1ZUzMtQ0VkQmdNclFJVFBaY1VGU2lIQdIB7AJBVV95cUxOck9HOXpuc1FmMkpjdjRHUHlTYjB5SVNSNnBtTUg5RVh3VFVUeUZGdXBnamUxQk5FZnhselhOZDVrb3lMT001cGRkc3V0b3h6X254eXZGeHJBT1hnU3pkVEhIS2xLX2V2bU4yZTJwbTN4ek9pV282dm9OQVM0dTFIYzdfMVdYV0JpWTdaS25WYjRORHhzVEN6UTBSb1RSNEhFX2M3VUI2U1pFWkhha1N4akY0Y1NBY3VGMEI5REJDTFBoaTNKMk9wTS03aDFudF9aaDN1SG5QaVVycUlpUkJ3NjctU1FvM3NjSElmQnZqS2g5YVhpM0tGV3hkNkNpeTNJS2dwemNpT2RBb0g1RXNtdmZKd1dIcXVHNVV2TnJHWlY2YlhhemlfWE5zSS1SckZhN3hHeXJZMGtZdTdTUTE2WTdGX3dFYmM2NVU5ZnNXUF9iR1p1aF9TYmtPWnhGb195WWR1OG83QWJ1djhh?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2027-01-02T05:21:11+00:00",
+      "id": "114e74dc5bb1",
+      "titulo": "Com 35 mil reclamações em oito meses, Guaíba apresenta representação contra a CEEE Equatorial",
+      "url": "https://www.reporterguaibense.com.br/noticia/com-35-mil-reclamacoes-em-oito-meses-guaiba-apresenta-representacao-contra-a-ceee-equatorial",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Previsão do tempo hoje para Guaíba (RS): Tempo nublado pela manhã, com possibilidade de garoa; tarde de sol com diminuição de nuvens, noite com muita nebulosidade G1"
+      "feed": "reporter_direto",
+      "resumo": "O documento, assinado pela prefeita Claudinha Jardim, reúne as interrupções de energia em Guaíba e mais 16 municípios da Costa Doce"
     },
     {
-      "id": "774b2babb670",
-      "titulo": "Técnico de canoagem é preso por estupro de vulnerável em Guaíba",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWmF6NXlPclpRZ1Vqbld4UGI5NjI3ZDV5WVlJMEVRWkxVRXlTWnR4NTJ0T01ETkM0M2ctUFhmUmkxeGpJamhYTFFFQkJjdFVBMk5kRlpEZXVPb0JmeHBaODFMR0loTlV1bzB5UTU3MTN2bHd6dTB1UWJZdVBvNlFReGtIMmhUQ0xGanVRcGw4dEN3ZDkyM3FneFFSR2xLa1VFZWNqdkVhM3QwWkdnSEw4RHVWcy1oWkFUQVhScXNuU0s4RXRyeS1zd1Uzdl9sRWUyUm41MmdnNkrSAcwBQVVfeXFMTXhGY0RGeGQ5OVAxRHJuTjIyUFZURFdMWFIxaXNMQ0o1TkZxTnB3LUh4dTdDOWV0RlJYVFIxZ3RWbE9MVlg4Y284MTBqRmNhTDByeS1RbEtBZDdsV3daM050ekJLNmpCLVJjZzVXNnFnTFFhWXdLaDZnbDlKcEF2RmUwWGRYdkpkX1VMaERUNGpWWHdmYjRyXzFabTJJdUFyVUhxT29FNE11cGNpSHdlVjM1X09TMG04RjN3akxyczU4eDZxaWpra25vX2to?oc=5",
-      "fonte": "Jornal O Sul",
-      "publicado_em": "2027-01-01T12:54:51+00:00",
+      "id": "765ac2516b8d",
+      "titulo": "Instituto CMPC encerra 2026 com mais de 60% das obras concluídas em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/instituto-cmpc-encerra-2026-com-mais-de-60-das-obras-concluidas-em-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "metro_recentes",
-      "resumo": "Técnico de canoagem é preso por estupro de vulnerável em Guaíba Jornal O Sul"
+      "feed": "reporter_direto",
+      "resumo": "Além do avanço na construção, foram promovidas atividades inclusivas de educação e cultura nas cidades de Guaíba e Barra do Ribeiro"
     },
     {
-      "id": "d86a4f95469e",
-      "titulo": "Travessia pelo Guaíba, Beto Carrero e outras atrações com desconto do Clube do Assinante",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPYVJRUGZVVWJlQzRpOFVnZzdYbnd3VU5OWGFtbE9pcjl4bnVwR3I3aWFBZndRYzNFSnBvYXpCT2FFdDB5aW5Vd1NfT3RlLUl5MzlaMmpaUl9VRE83X096U3RNSkE2V1U2ZXJhTEJ0RVFPU3VKNWoybGdPaUxDZ1JHSzRQTVk2cXN0S2RjMzUxTV9DQVVVaDJSQ2w2OGxYR2pqNXZUeDc3WjBYLW5MU2Vpb3dRRm1JVHB6TVNqU0Q3cHlTRk5lZjJ3bzdaaUFXZFZkb1FLS3cxYWo1aGhXdmVNU294bkxiU2tUS2VSMEdTdVRYeklJNGZpQkFIeUY0UklUMko3QWt4SWtFUVRuVWJvV3pxaVVMZE1mZE10X1Q1N01FeGFZ?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2027-01-01T11:02:58+00:00",
+      "id": "5147931ee80b",
+      "titulo": "Gerente de Agronegócio de Guaíba apresenta resultados e ações desenvolvidas em 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/gerente-de-agronegocio-de-guaiba-apresenta-resultados-e-acoes-desenvolvidas-em-2026",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Travessia pelo Guaíba, Beto Carrero e outras atrações com desconto do Clube do Assinante GZH"
+      "feed": "reporter_direto",
+      "resumo": "Danky Ovalhe apresentou o relatório na última terça-feira (18), na Câmara de Vereadores"
     },
     {
-      "id": "a5bfa56b7d4c",
-      "titulo": "Guaíba No Ar #shorts",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUYTd1T0dTN2RfeWJkMHpkbGRtcUNrRThHNTFxMVBpT0lTZGpjLVJmY2FXdW9WOUthVEVySWh4Ul9jaTN6azNSZG5idXU0LXVuVGljZUZsZHh4NEVyU2prdnRFVGdUdzdweDRLa0ZOOVFfR1NHVHpxSGJwcw?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2027-01-01T11:00:55+00:00",
+      "id": "fa371b6d1fb9",
+      "titulo": "Guaíba registra mais de 1 mil consumidores sem luz neste Natal",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-registra-mais-de-1-mil-consumidores-sem-luz-neste-natal",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "recentes"
+      "feed": "reporter_direto",
+      "resumo": "Os moradores da região central registraram 19 interrupções em cinco meses"
     },
     {
-      "id": "3ee76dee6502",
-      "titulo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNTXAzVG9PaXVTWFRSRjN2NTEyMGVpMXNYMngwNUJ5WUFEa3hMeTFiXzFtQlUzTUl1cHRuMktQMnYxNmt2X3JFc3U1M2JmMEJRSUNFd1dqQnJUbV9qVlJzMzBoOXNpWTVQM3UteUljUXp6N1dsRWpjMk80RlR6YWM0UXFtVlkwZHdVZk8yMGg3ai1BYWRHTTRRNnpnSzBuX2Fzd0luT1FWNlJaMXEza2xWRm5iYVZBM2VnZkJRblRlU1Y0UlJOSVNIdkFyZFZ0T21fd3R3N2wtZEJyYm1fSDAya1dzSW9NVmZNekVScE1zZExGTmtfX3hVcVQ3OUtEaUIyZW54M0FKazdYZlFNUWZQY0ZTdWFSSXdyblN3anVMM2lpVFQ4Zk5DVXlCU21KQlhDMnfSAcACQVVfeXFMT0JZamN2OEJRV0FBc2RiX2RHVTVaRWRnaElHQ0xOU1FnbzZnSThkdkg5R0RZWFdJLU5VS2YwSEFVREJEdHVxbnY3dkR4UWd2eU0zLUhrXzhycXJxYUdieFJvbXZlWVRCRXJFU3FqXy1QdkhQc2ZiREpaRzhjTktOclRLbENNTENOUElMUHF5T0kycFRNX1kwMGkwSjBaZ2c1QlJGd21ERHFCNHhwWTRuUUxhU1ROS0txcUI5RlZ0X2t5Q0pZdVlaS2hQb3Y0RTNlLVRkaTZyaDFnLXRDMUl0Q1JES0JJZEJGOEE5MUt1UFNxV3RiOElyUXJfNXR2UENxMG5pcXlpejhUcXE5bnlqb1ZIRU15RDc3aXRaa0ZSUnk3cW8ycGlVVWgzOHVxV1hlMmg0XzVSUktHUWNGXzNDeGw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2027-01-01T05:20:42+00:00",
+      "id": "33e7d586ec8c",
+      "titulo": "Sine Guaíba realiza quase 6 mil atendimentos e encaminha 1,5 mil trabalhadores a empregos em 2026",
+      "url": "https://www.reporterguaibense.com.br/noticia/sine-guaiba-realiza-quase-6-mil-atendimentos-e-encaminha-1-5-mil-trabalhadores-a-empregos-em-2026",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Previsão do tempo hoje para Guaíba (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens G1"
+      "feed": "reporter_direto",
+      "resumo": "Os dados da agência foram apresentados pela gerente Carla Vargas nesta terça-feira, na Câmara"
     },
     {
-      "id": "514b70250766",
-      "titulo": "Guaíba registra queda de mais de 50 postes de luz",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRF9wemtKcUZuMENVa1RoMTlIS3F1V2RZdGJmOG1mRlhSMVVOYnotYnJlUmFGVTBPUnFrQlR3Ukd3N1hoR0pHeUp6bURlNnZzQTNnZmpzRnFwbGdIMnhVWC05c09lYVdHRjR0aVdZcFRRR0c0TjRQaXBac2VQS2pKU2ZfbWt0T1ZMZmtyOEFXRmxpUkotVFl1LWVlUGFZMUozaTlvSUZudkNOSGJTaURIQmI4ZUpLeThvR0E?oc=5",
-      "fonte": "Jornal do Comércio",
-      "publicado_em": "2026-12-31T14:59:27+00:00",
+      "id": "03ead577ac9a",
+      "titulo": "Guaíba terá a substituição de mais de 1 mil hidrômetros em 2027, afirma Corsan",
+      "url": "https://www.reporterguaibense.com.br/noticia/guaiba-tera-a-substituicao-de-mais-de-1-mil-hidrometros-em-2027-afirma-corsan",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Guaíba registra queda de mais de 50 postes de luz Jornal do Comércio"
+      "feed": "reporter_direto",
+      "resumo": "Ao todo, serão 78 mil em 317 municípios no Rio Grande do Sul"
     },
     {
-      "id": "529a9c8fb7fc",
-      "titulo": "Previsão do tempo hoje para Guaíba (RS): Tempo nublado com chuva de manhã; sol e diminuição de nuvens à tarde, noite com muitas nuvens",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNZjBKVncyQ09oNEtpVVFGQXFDZXV0NWFQam1wV0pPbXVGdTZZS1BDaWltZ2lvUzNIZGVOWktHSkhncnl4Yk9xUlM1VXR2UC1TYUFqMVZYQTgxY2hXMld1VXFwUVlSNElKRmxpWlEtRjlzRFYycUxIcU5oRFM1bW42UmstWFEtSXBjSWdRVDNfSnlDa0MyTmw5OVg1SVI4MFhkLTBRcG1MemdVMWw1RkVIZDVxOEg0N0RFeHVmdFowZG5pV1UwSVR2WndRb0VmT0JwMTgyLVJfWlE0eERfeDJqTjZnNmI5aTd1LUtoMVpSVmoybHAwaG45SHloenhSS002X3lEd0d2S19KdDRHaE5hcXhTRnZUYlJhVGVuNmlkUGdBWlRmWkhSak9xRDBoNlR1STlRdWpGNDBPd9IByAJBVV95cUxQNDZzRWN0bGdsWVYtSVRQTEZ2Q1dlRTFXZnJYX1RLY2FYazU1MmVkdnZlekg2MklleWxUTGZWeHJDam1Mb2dDaHVMYXpVdlR2ZkZKN2hnS0lJc0NFU3dfWTZVMHFiekNXd3NuQ0pSOHVhLWZOMW16TVZWeTdmWE5YcEp0UGNJNDZqVHI0ZU1TN1NYMEdlMGFmaHRoc3RDT0JtMTlieEZEZ3R4NmxlQWJmY09oRjRvV294SHoxdU1PVWhuMzFtZm1pazdfMm1OV0IzSXpjUHFvUzVDemoxX25aUmpiUTA3bkQ5UGlPSE11bU9rTTlERkptdi1aVW5HT0xTaVkyNEhkMEpDXzBabU95VVd6WnQ0SERydllrUkhrSFhRVGhxV3I3dHJyVVZFOGlzOVdjZzE2YXg3alBFV3JBNFJocV9oUlpL?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-31T05:21:23+00:00",
+      "id": "d8dce88ed93b",
+      "titulo": "Mulheres negras lançam livro sobre luta, resistência e superação em Guaíba",
+      "url": "https://www.reporterguaibense.com.br/noticia/mulheres-negras-lancam-livro-sobre-luta-resistencia-e-superacao-em-guaiba",
+      "fonte": "Repórter Guaibense",
+      "publicado_em": null,
       "categoria": null,
-      "feed": "recentes",
-      "resumo": "Previsão do tempo hoje para Guaíba (RS): Tempo nublado com chuva de manhã; sol e diminuição de nuvens à tarde, noite com muitas nuvens G1"
+      "feed": "reporter_direto",
+      "resumo": "A iniciativa foi idealizada pela professora Irlanda Gomes"
     }
   ]
 }
